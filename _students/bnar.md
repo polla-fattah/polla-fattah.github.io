@@ -19,9 +19,9 @@ permalink: /student/bnar
 research_projects:
   - "2023-05-15-machine-translation"  # Machine Translation Research
 publications:
-  - "tokenisation-free-machine-translation-kurdish-byt5"
-  - "domain-adaptation-kurdish-english-mt"
-  - "evaluation-metrics-low-resource-mt-kurdish"
+  -
+  -
+  -
 ---
 
 

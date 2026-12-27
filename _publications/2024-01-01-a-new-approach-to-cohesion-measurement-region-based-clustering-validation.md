@@ -10,6 +10,7 @@ publisher: "ZANCO Journal of Pure and Applied Sciences"
 page: "49-62"
 citation: "Salih, Sakar Salar, and Polla Fattah. \"A New Approach to Cohesion Measurement: Region-Based Clustering Validation.\" ZANCO Journal of Pure and Applied Sciences 36, no. 1 (2024): 49–62. doi:10.21271/zjpas.36.1.5."
 link: ""
+pdf: "/assets/publications/salih-2024-region-based-clustering-validation.pdf"
 
 # CROSS-REFERENCES - REMEMBER TO UPDATE THESE WHEN CHANGES OCCUR:
 # 1. When adding a student author, add their student ID here

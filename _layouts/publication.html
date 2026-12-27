@@ -28,6 +28,20 @@ layout: default
           <i class="fas fa-clock"></i> {% include read_time.html content=page.content %}
         </div>
       </div>
+      {% if page.pdf or (page.link and page.link != "") %}
+      <div class="hero-actions" style="margin-top: 1.25rem; display: flex; flex-wrap: wrap; gap: 0.75rem;">
+        {% if page.pdf %}
+        <a class="btn btn-primary" href="{{ page.pdf | relative_url }}" target="_blank" rel="noopener">
+          <i class="fas fa-file-pdf"></i> Download PDF
+        </a>
+        {% endif %}
+        {% if page.link and page.link != "" %}
+        <a class="btn btn-outline" href="{{ page.link }}" target="_blank" rel="noopener">
+          <i class="fas fa-external-link-alt"></i> {{ page.publisher | default: "Publisher Link" }}
+        </a>
+        {% endif %}
+      </div>
+      {% endif %}
     </div>
   </div>
 </div>

@@ -14,7 +14,7 @@ permalink: /academy/research/kurdish-ocr/
 # 3. Update the corresponding student files with this project ID
 students: ["isra"]  # Student IDs (lowercase, no spaces)
 publications:
-  - "kurdish-handwritten-character-recognition-deep-learning"
+  -
   - "kurdish-handwritten-character-recognition-deep-learning-techniques"
   - "extensive-dataset-handwritten-central-kurdish-characters"
   - "advancing-offline-handwritten-text-recognition-data-augmentation-generation-techniques"

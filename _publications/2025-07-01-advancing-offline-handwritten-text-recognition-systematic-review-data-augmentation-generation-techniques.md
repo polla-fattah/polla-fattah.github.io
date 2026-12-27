@@ -10,6 +10,7 @@ publisher: "arXiv"
 page: ""
 citation: "Rassul, Yassin Hussein, Aram M. Ahmed, Polla Fattah, Bryar A. Hassan, Arwaa W. Abdulkareem, Tarik A. Rashid, and Joan Lu. \"Advancing Offline Handwritten Text Recognition: A Systematic Review of Data Augmentation and Generation Techniques.\" arXiv preprint arXiv:2507.06275 (2025)."
 link: "https://arxiv.org/abs/2507.06275"
+pdf: "/assets/publications/rassul-2025-offline-htr-augmentation-review.pdf"
 
 # CROSS-REFERENCES - REMEMBER TO UPDATE THESE WHEN CHANGES OCCUR:
 # 1. When adding a student author, add their student ID here

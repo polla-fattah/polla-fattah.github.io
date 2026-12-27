@@ -10,6 +10,7 @@ publisher: "Publisher Name"
 page: ""
 citation: "Author1, Author2, Polla Fattah. 'Your Publication Title Here.' Publisher Name, YYYY."  # Replace YYYY with actual year
 link: ""
+pdf: ""  # e.g. "/assets/publications/author-yyyy-short-title.pdf"
 
 # CROSS-REFERENCES - REMEMBER TO UPDATE THESE WHEN CHANGES OCCUR:
 # 1. When adding a student author, add their student ID here

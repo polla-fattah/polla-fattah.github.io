@@ -14,7 +14,7 @@ permalink: /academy/research/general-medical/
 # 3. Update the corresponding student files with this project ID
 students: ["alaa"]  # Student IDs (lowercase, no spaces)
 publications:
-  - "age-gender-estimation-skeletal-radiographs-deep-learning"
+  -
   - "multi-factor-classification-deep-learning-xray-images"
   - "framework-integration-blockchain-healthcare-records-kurdistan"
 ---

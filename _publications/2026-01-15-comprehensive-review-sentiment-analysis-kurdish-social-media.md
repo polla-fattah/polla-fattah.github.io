@@ -9,7 +9,8 @@ type: "Conference Paper"
 publisher: "Springer Nature"
 page: "262–275"
 citation: "Rofoo, F. F. H., Shareef, S. M., & Fattah, P. (2026). A comprehensive review of sentiment analysis approaches and challenges in Kurdish social media texts. In International Conference on Breakthroughs in Artificial Intelligence (pp. 262–275). Springer Nature (Lecture Notes in Networks and Systems)."
-link: ""
+link: "https://doi.org/10.1007/978-3-032-21147-7_22"
+pdf: "/assets/publications/rofoo-2026-kurdish-sentiment-analysis-review.pdf"
 
 # CROSS-REFERENCES - REMEMBER TO UPDATE THESE WHEN CHANGES OCCUR:
 # 1. When adding a student author, add their student ID here

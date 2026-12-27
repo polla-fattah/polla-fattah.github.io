@@ -12,7 +12,7 @@ supervisor: "Dr. Polla Fattah"
 research_area: "Medical Data Analysis and Computational Medicine"
 permalink: /student/alaa
 publications:
-  - "age-gender-estimation-skeletal-radiographs-deep-learning"
+  -
   - "multi-factor-classification-deep-learning-xray-images"
 ---
 

@@ -10,6 +10,7 @@ publisher: "Academic Journal of International University of Erbil"
 page: "439–449"
 citation: "Alsaqi, I. M., & Fattah, P. (2025). Kurdish handwritten word recognition with CRNN using multi-backbone evaluation. Academic Journal of International University of Erbil, 2(4), 439–449. https://doi.org/10.63841/iue24539"
 link: "https://doi.org/10.63841/iue24539"
+pdf: "/assets/publications/alsaqi-2025-kurdish-handwritten-word-crnn.pdf"
 
 # CROSS-REFERENCES - REMEMBER TO UPDATE THESE WHEN CHANGES OCCUR:
 # 1. When adding a student author, add their student ID here

@@ -17,11 +17,12 @@ permalink: /academy/publications/
   <div class="container">
     <div class="section-header">
       <h2>Published Works</h2>
-      <p>A collection of my academic contributions to the field of computer science and artificial intelligence</p>
+      <p>A collection of my academic contributions to the field of computer science and artificial intelligence — <a href="{{ '/assets/publications/publications.bib' | relative_url }}" download><i class="fas fa-quote-right"></i> Download full BibTeX</a></p>
     </div>
 
     <div class="grid-layout columns-2">
-      {% for publication in site.publications reversed %}
+      {% assign pubs = site.publications | where_exp: "item", "item.published != false" | sort: "date" | reverse %}
+      {% for publication in pubs %}
       <div class="pub-card">
         <div class="pub-head">
           <div class="pub-icon"><i class="fas fa-file-alt"></i></div>
@@ -35,6 +36,9 @@ permalink: /academy/publications/
         <div class="pub-meta">
           <span class="pub-type">{{ publication.type }}</span>
           <span>{{ publication.date | date: '%B %d, %Y' }}</span>
+          {% if publication.pdf %}
+          <a class="pub-pdf" href="{{ publication.pdf | relative_url }}" target="_blank" rel="noopener" title="Download PDF"><i class="fas fa-file-pdf"></i> PDF</a>
+          {% endif %}
         </div>
       </div>
       {% endfor %}
