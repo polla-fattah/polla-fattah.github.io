@@ -584,7 +584,34 @@ html[data-theme="midnight"] {
 }
 
 // --------------------------------------------------------------------------
-// 5. Footer Theme Toggle (icon-only: sun / moon / chess-knight)
+// 5. Hairline Hero Action Buttons
+// --------------------------------------------------------------------------
+
+.hero .hero-actions {
+  gap: 12px;
+
+  .btn-pill--ghost {
+    border-radius: 6px !important;
+    padding: 9px 20px !important;
+    font-size: 0.9rem !important;
+    font-weight: 500 !important;
+    background: transparent !important;
+    border: 1px solid var(--t-hero-chip-border, rgba(255, 255, 255, 0.32)) !important;
+    backdrop-filter: none !important;
+    box-shadow: none !important;
+
+    &:hover,
+    &:focus {
+      border-color: var(--t-accent, #c9973f) !important;
+      color: var(--t-accent-text, #e0b25a) !important;
+      background: var(--t-accent-soft, rgba(201, 151, 63, 0.12)) !important;
+      transform: translateY(-1px);
+    }
+  }
+}
+
+// --------------------------------------------------------------------------
+// 6. Footer Theme Toggle (icon-only: sun / moon / chess-knight)
 // --------------------------------------------------------------------------
 
 .footer-bottom-left {
