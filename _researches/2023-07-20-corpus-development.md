@@ -14,7 +14,7 @@ permalink: /academy/research/corpus-development/
 # 3. Update the corresponding student files with this project ID
 students: ["fanar"]  # Student IDs (lowercase, no spaces)
 publications:
-  - "improving-kurdish-web-mining-tree-data-structure-porters-stemmer"
+  - "improving-kurdish-web-mining-tree-data-structure-porters-stemmer-algorithms-2018"
   - "comprehensive-review-sentiment-analysis-kurdish-social-media"
 ---
 

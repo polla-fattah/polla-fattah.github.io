@@ -1,0 +1,35 @@
+{% comment %}
+  Shared Hero Header for Collection & Post Entries
+  Params:
+    default_image: fallback SVG/image path when page.background is unset
+    subtitle: optional subtitle text (defaults to page.subtitle unless show_subtitle=false)
+    show_subtitle: boolean (default true)
+    byline_html: optional HTML rendered inside <p class="hero-byline">
+    meta_html: optional HTML rendered inside <div class="hero-meta">
+    actions_html: optional HTML rendered after hero-meta
+{% endcomment %}
+{% assign hero_bg = page.background | default: include.default_image %}
+{% assign hero_sub = include.subtitle | default: page.subtitle %}
+<div class="hero {% if page.background %}has-image{% else %}has-art{% endif %}"
+     style="--hero-image: url('{{ hero_bg }}')">
+  <div class="container">
+    <div class="hero-content">
+      <h1>{{ page.title }}</h1>
+      {% if include.byline_html and include.byline_html != "" %}
+      <p class="hero-byline">{{ include.byline_html }}</p>
+      {% elsif include.show_subtitle != false and hero_sub %}
+      <p class="subtitle">{{ hero_sub }}</p>
+      {% endif %}
+      {% assign trimmed_meta = include.meta_html | strip %}
+      {% if trimmed_meta != "" %}
+      <div class="hero-meta">
+        {{ include.meta_html }}
+      </div>
+      {% endif %}
+      {% assign trimmed_actions = include.actions_html | strip %}
+      {% if trimmed_actions != "" %}
+      {{ include.actions_html }}
+      {% endif %}
+    </div>
+  </div>
+</div>

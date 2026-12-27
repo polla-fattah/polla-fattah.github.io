@@ -2,120 +2,33 @@
 layout: default
 ---
 
-<div class="hero {% if page.background %}has-image{% else %}has-art{% endif %}"
-     style="--hero-image: url('{{ page.background | default: '/img/heroes/research.svg' }}')">
-  <div class="container">
-    <div class="hero-content">
-      <h1>{{ page.title }}</h1>
-      {% if page.subtitle %}
-      <p class="subtitle">{{ page.subtitle }}</p>
-      {% endif %}
-      <div class="hero-meta">
-        <div class="meta-item">
-          <i class="fas fa-calendar"></i> {{ page.date | date: '%B %d, %Y' }}
-        </div>
-        {% if page.category %}
-        <div class="meta-item">
-          <i class="fas fa-tag"></i> {{ page.category }}
-        </div>
-        {% endif %}
-        {% if page.status %}
-        <div class="meta-item">
-          <i class="fas fa-info-circle"></i> {{ page.status | capitalize }}
-        </div>
-        {% endif %}
-        {% if page.project_url %}
-        <div class="meta-item">
-          <a href="{{ page.project_url }}" target="_blank" rel="noopener" style="color: inherit;"><i class="fas fa-external-link-alt"></i> Project Site</a>
-        </div>
-        {% endif %}
-        {% if page.simulator_url %}
-        <div class="meta-item">
-          <a href="{{ page.simulator_url }}" target="_blank" rel="noopener" style="color: inherit;"><i class="fas fa-play-circle"></i> Live Simulator</a>
-        </div>
-        {% endif %}
-        <div class="meta-item">
-          <i class="fas fa-clock"></i> {% include read_time.html content=page.content %}
-        </div>
-      </div>
-    </div>
+{% capture hero_meta %}
+  <div class="meta-item"><i class="fas fa-calendar"></i> {{ page.date | date: '%B %d, %Y' }}</div>
+  {% if page.category %}
+  <div class="meta-item"><i class="fas fa-tag"></i> {{ page.category }}</div>
+  {% endif %}
+  {% if page.status %}
+  <div class="meta-item"><i class="fas fa-info-circle"></i> {{ page.status | capitalize }}</div>
+  {% endif %}
+  {% if page.project_url %}
+  <div class="meta-item">
+    <a href="{{ page.project_url }}" target="_blank" rel="noopener" style="color: inherit;"><i class="fas fa-external-link-alt"></i> Project Site</a>
   </div>
-</div>
+  {% endif %}
+  {% if page.simulator_url %}
+  <div class="meta-item">
+    <a href="{{ page.simulator_url }}" target="_blank" rel="noopener" style="color: inherit;"><i class="fas fa-play-circle"></i> Live Simulator</a>
+  </div>
+  {% endif %}
+  <div class="meta-item"><i class="fas fa-clock"></i> {% include read_time.html content=page.content %}</div>
+{% endcapture %}
+{% include entry-hero.html default_image="/img/heroes/research.svg" meta_html=hero_meta %}
 
 <div class="entry-content">
   <div class="container">
     {{ content }}
 
-    {% if page.students and page.students.size > 0 %}
-    <div class="related-section">
-      <h2><i class="fas fa-users"></i>Research Team</h2>
-      <div class="people-grid">
-        {% for student_id in page.students %}
-          {% assign student = site.students | where: "name", student_id | first %}
-          {% if student %}
-          <div class="person-card">
-            <div class="person-head">
-              <div class="person-avatar"><i class="fas fa-user-graduate"></i></div>
-              <div>
-                <h3><a href="{{ student.permalink | relative_url }}">{{ student.title }}</a></h3>
-                <p class="person-sub">{{ student.level }} &bull; {{ student.university }}</p>
-              </div>
-            </div>
-            {% if student.research_area %}
-            <p class="person-focus"><strong>Research Focus:</strong> {{ student.research_area }}</p>
-            {% endif %}
-            {% if student.status %}
-            <span class="status-badge {% if student.status == 'completed' %}completed{% else %}active{% endif %}">
-              {{ student.status | capitalize }}
-            </span>
-            {% endif %}
-          </div>
-          {% else %}
-          <div class="person-card is-missing">
-            <p><i class="fas fa-user"></i> Student: {{ student_id }}</p>
-          </div>
-          {% endif %}
-        {% endfor %}
-      </div>
-    </div>
-    {% endif %}
-
-    {% if page.publications and page.publications.size > 0 %}
-    <div class="related-section">
-      <h2><i class="fas fa-file-alt"></i>Publications</h2>
-      <div class="pub-list">
-        {% for publication_id in page.publications %}
-          {% assign publication = site.publications | where: "name", publication_id | first %}
-          {% if publication %}
-          <div class="pub-card">
-            <div class="pub-head">
-              <div class="pub-icon"><i class="fas fa-file-alt"></i></div>
-              <div>
-                <h3><a href="{{ publication.permalink | relative_url }}">{{ publication.title }}</a></h3>
-                {% if publication.authors %}
-                <p class="pub-authors">{% include author-list.html authors=publication.authors %}</p>
-                {% endif %}
-                {% if publication.date %}
-                <p class="pub-date"><i class="fas fa-calendar-alt"></i>{{ publication.date | date: '%B %Y' }}</p>
-                {% endif %}
-              </div>
-            </div>
-            {% if publication.abstract %}
-            <p class="pub-abstract">{{ publication.abstract | truncate: 120 }}</p>
-            {% endif %}
-            {% if publication.category %}
-            <span class="pub-tag">{{ publication.category }}</span>
-            {% endif %}
-          </div>
-          {% else %}
-          <div class="pub-card is-missing">
-            <p><i class="fas fa-file-alt"></i> Publication: {{ publication_id }}</p>
-          </div>
-          {% endif %}
-        {% endfor %}
-      </div>
-    </div>
-    {% endif %}
+    {% include related-academic.html type="research" %}
 
     {% include author-credit.html %}
   </div>

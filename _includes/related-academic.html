@@ -1,0 +1,199 @@
+{% comment %}
+  Unified Academic Cross-References Partial
+  Merges forward front-matter IDs AND reverse lookups so links stay consistent
+  even if only one side of a relationship was updated.
+  Params:
+    type: "student" | "research" | "publication"
+{% endcomment %}
+
+{% if include.type == "student" %}
+  {% assign sid = page.name | default: page.slug %}
+
+  {%- comment -%} Collect related researches (forward + reverse) {%- endcomment -%}
+  {% assign rel_researches = "" | split: "" %}
+  {% for r in site.researches %}
+    {% assign r_slug = r.path | split: "/" | last | split: "." | first %}
+    {% if page.research_projects contains r_slug or r.students contains sid %}
+      {% assign rel_researches = rel_researches | push: r %}
+    {% endif %}
+  {% endfor %}
+
+  {% if rel_researches.size > 0 %}
+  <div class="related-section">
+    <h2><i class="fas fa-flask"></i>Research Projects</h2>
+    <div class="pub-list">
+      {% for r in rel_researches %}
+      <div class="pub-card">
+        <div class="pub-head">
+          <div class="pub-icon"><i class="fas fa-flask"></i></div>
+          <div>
+            <h3><a href="{{ r.url | relative_url }}">{{ r.title }}</a></h3>
+            {% if r.subtitle %}<p class="pub-abstract">{{ r.subtitle }}</p>{% endif %}
+          </div>
+        </div>
+        {% if r.status %}<span class="pub-tag">{{ r.status | capitalize }}</span>{% endif %}
+      </div>
+      {% endfor %}
+    </div>
+  </div>
+  {% endif %}
+
+  {%- comment -%} Collect related publications (forward + reverse) {%- endcomment -%}
+  {% assign rel_pubs = "" | split: "" %}
+  {% for pub in site.publications %}
+    {% if pub.published != false %}
+      {% if page.publications contains pub.name or pub.students contains sid %}
+        {% assign rel_pubs = rel_pubs | push: pub %}
+      {% endif %}
+    {% endif %}
+  {% endfor %}
+
+  {% if rel_pubs.size > 0 %}
+  <div class="related-section">
+    <h2><i class="fas fa-file-alt"></i>Publications</h2>
+    <div class="pub-list">
+      {% for pub in rel_pubs %}
+      <div class="pub-card">
+        <div class="pub-head">
+          <div class="pub-icon"><i class="fas fa-file-alt"></i></div>
+          <div>
+            <h3><a href="{{ pub.url | relative_url }}">{{ pub.title }}</a></h3>
+            {% if pub.authors %}<p class="pub-authors">{% include author-list.html authors=pub.authors %}</p>{% endif %}
+            {% if pub.date %}<p class="pub-date"><i class="fas fa-calendar-alt"></i>{{ pub.date | date: '%B %Y' }}</p>{% endif %}
+          </div>
+        </div>
+        {% if pub.type %}<span class="pub-tag">{{ pub.type }}</span>{% endif %}
+      </div>
+      {% endfor %}
+    </div>
+  </div>
+  {% endif %}
+
+{% elsif include.type == "research" %}
+  {% assign r_slug = page.path | split: "/" | last | split: "." | first %}
+
+  {%- comment -%} Collect related students (forward + reverse) {%- endcomment -%}
+  {% assign rel_students = "" | split: "" %}
+  {% for s in site.students %}
+    {% if page.students contains s.name or s.research_projects contains r_slug %}
+      {% assign rel_students = rel_students | push: s %}
+    {% endif %}
+  {% endfor %}
+
+  {% if rel_students.size > 0 %}
+  <div class="related-section">
+    <h2><i class="fas fa-users"></i>Research Team</h2>
+    <div class="people-grid">
+      {% for student in rel_students %}
+      <div class="person-card">
+        <div class="person-head">
+          <div class="person-avatar"><i class="fas fa-user-graduate"></i></div>
+          <div>
+            <h3><a href="{{ student.url | relative_url }}">{{ student.title }}</a></h3>
+            <p class="person-sub">{{ student.level }} &bull; {{ student.university }}</p>
+          </div>
+        </div>
+        {% if student.research_area %}
+        <p class="person-focus"><strong>Research Focus:</strong> {{ student.research_area }}</p>
+        {% endif %}
+        {% if student.status %}
+        {% assign st_low = student.status | downcase %}
+        <span class="status-badge {% if st_low == 'completed' %}completed{% else %}active{% endif %}">
+          {{ student.status | capitalize }}
+        </span>
+        {% endif %}
+      </div>
+      {% endfor %}
+    </div>
+  </div>
+  {% endif %}
+
+  {%- comment -%} Collect related publications (forward + reverse) {%- endcomment -%}
+  {% assign rel_pubs = "" | split: "" %}
+  {% for pub in site.publications %}
+    {% if pub.published != false %}
+      {% if page.publications contains pub.name or pub.research_projects contains r_slug %}
+        {% assign rel_pubs = rel_pubs | push: pub %}
+      {% endif %}
+    {% endif %}
+  {% endfor %}
+
+  {% if rel_pubs.size > 0 %}
+  <div class="related-section">
+    <h2><i class="fas fa-file-alt"></i>Publications</h2>
+    <div class="pub-list">
+      {% for publication in rel_pubs %}
+      <div class="pub-card">
+        <div class="pub-head">
+          <div class="pub-icon"><i class="fas fa-file-alt"></i></div>
+          <div>
+            <h3><a href="{{ publication.url | relative_url }}">{{ publication.title }}</a></h3>
+            {% if publication.authors %}
+            <p class="pub-authors">{% include author-list.html authors=publication.authors %}</p>
+            {% endif %}
+            {% if publication.date %}
+            <p class="pub-date"><i class="fas fa-calendar-alt"></i>{{ publication.date | date: '%B %Y' }}</p>
+            {% endif %}
+          </div>
+        </div>
+        {% if publication.abstract %}
+        <p class="pub-abstract">{{ publication.abstract | truncate: 120 }}</p>
+        {% endif %}
+        {% if publication.type %}
+        <span class="pub-tag">{{ publication.type }}</span>
+        {% endif %}
+      </div>
+      {% endfor %}
+    </div>
+  </div>
+  {% endif %}
+
+{% elsif include.type == "publication" %}
+  {% assign pid = page.name %}
+
+  {%- comment -%} Collect related students (forward + reverse) {%- endcomment -%}
+  {% assign rel_students = "" | split: "" %}
+  {% for s in site.students %}
+    {% if page.students contains s.name or s.publications contains pid %}
+      {% assign rel_students = rel_students | push: s %}
+    {% endif %}
+  {% endfor %}
+
+  {% if rel_students.size > 0 %}
+  <div class="related-section">
+    <h2><i class="fas fa-users"></i>Research Team</h2>
+    <div class="chip-list">
+      {% for student in rel_students %}
+      <a class="chip" href="{{ student.url | relative_url }}">
+        <i class="fas fa-user-graduate"></i>
+        {{ student.title }}
+        {% if student.research_area %}<small>{{ student.research_area | truncate: 30 }}</small>{% endif %}
+      </a>
+      {% endfor %}
+    </div>
+  </div>
+  {% endif %}
+
+  {%- comment -%} Collect related researches (forward + reverse) {%- endcomment -%}
+  {% assign rel_researches = "" | split: "" %}
+  {% for r in site.researches %}
+    {% assign r_slug = r.path | split: "/" | last | split: "." | first %}
+    {% if page.research_projects contains r_slug or r.publications contains pid %}
+      {% assign rel_researches = rel_researches | push: r %}
+    {% endif %}
+  {% endfor %}
+
+  {% if rel_researches.size > 0 %}
+  <div class="related-section">
+    <h2><i class="fas fa-flask"></i>Related Research Projects</h2>
+    <div class="chip-list">
+      {% for r in rel_researches %}
+      <a class="chip" href="{{ r.url | relative_url }}">
+        <i class="fas fa-flask"></i>
+        {{ r.title }}
+      </a>
+      {% endfor %}
+    </div>
+  </div>
+  {% endif %}
+{% endif %}

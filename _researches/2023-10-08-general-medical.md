@@ -12,13 +12,13 @@ permalink: /academy/research/general-medical/
 # 1. When adding a student to this project, add their student ID here
 # 2. When this project produces a publication, add the publication ID here
 # 3. Update the corresponding student files with this project ID
-students: ["alaa"]  # Student IDs (lowercase, no spaces)
+students: ["alaa", "aveen"]  # Student IDs (lowercase, no spaces)
 publications:
-  -
   - "multi-factor-classification-deep-learning-xray-images"
   - "framework-integration-blockchain-healthcare-records-kurdistan"
+  - "evaluating-impact-layer-depth-data-availability-multi-output-dl"
+  - "framework-integration-blockchain-healthcare-records-kurdistan"
 ---
-
 <p>General medical research encompasses a broad range of computational approaches applied to various medical domains, including genetic analysis, disease prediction, and healthcare data analytics.</p>
 
 <h2 class="section-heading">Research Scope</h2>

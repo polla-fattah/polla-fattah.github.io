@@ -2,34 +2,18 @@
 layout: default
 ---
 
-<div class="hero {% if page.background %}has-image{% else %}has-art{% endif %}"
-     style="--hero-image: url('{{ page.background | default: '/img/heroes/education.svg' }}')">
-  <div class="container">
-    <div class="hero-content">
-      <h1>{{ page.title }}</h1>
-      {% if page.subtitle %}
-      <p class="subtitle">{{ page.subtitle }}</p>
-      {% endif %}
-      <div class="hero-meta">
-        {% if page.date %}
-        <div class="meta-item">
-          <i class="fas fa-calendar"></i> {{ page.date | date: '%B %d, %Y' }}
-        </div>
-        {% endif %}
-        {% if page.institution %}
-        <div class="meta-item">
-          <i class="fas fa-university"></i> {{ page.institution }}
-        </div>
-        {% endif %}
-        {% if page.degree %}
-        <div class="meta-item">
-          <i class="fas fa-graduation-cap"></i> {{ page.degree }}
-        </div>
-        {% endif %}
-      </div>
-    </div>
-  </div>
-</div>
+{% capture hero_meta %}
+  {% if page.date %}
+  <div class="meta-item"><i class="fas fa-calendar"></i> {{ page.date | date: '%B %d, %Y' }}</div>
+  {% endif %}
+  {% if page.institution %}
+  <div class="meta-item"><i class="fas fa-university"></i> {{ page.institution }}</div>
+  {% endif %}
+  {% if page.degree %}
+  <div class="meta-item"><i class="fas fa-graduation-cap"></i> {{ page.degree }}</div>
+  {% endif %}
+{% endcapture %}
+{% include entry-hero.html default_image="/img/heroes/education.svg" meta_html=hero_meta %}
 
 <div class="entry-content">
   <div class="container">

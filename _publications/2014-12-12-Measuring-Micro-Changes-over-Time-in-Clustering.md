@@ -16,11 +16,10 @@ link: "https://www.researchgate.net/profile/Polla-Fattah/publication/291830749_M
 # 2. When this publication comes from a research project, add the project ID here
 # 3. Update the corresponding student/research files with this publication ID
 students: []  # Student IDs (lowercase, no spaces)
-research_projects: []  # Research project IDs
+research_projects: ["2022-11-15-time-series"]  # Research project IDs
 abstract: |
   Does human behaviour change over time regarding to the public good? How it can be measured?
 ---
-
 ## Abstract
 
 {{ page.abstract }}

@@ -23,7 +23,7 @@ permalink: /developer/
       <h2 class="section-title">{{ skillSet.skillHead }}</h2>
       <div class="skill-tiles">
         {% for skill in skillSet.skills %}
-        <div class="skill-tile" data-skill-name="{{ skill.name | escape }}" onmouseover="showSkillName(this.dataset.skillName)" onmouseout="hideSkillName()">
+        <div class="skill-tile" tabindex="0" role="img" aria-label="{{ skill.name | escape }}" data-skill-name="{{ skill.name | escape }}" onmouseover="showSkillName(this.dataset.skillName)" onmouseout="hideSkillName()" onfocus="showSkillName(this.dataset.skillName)" onblur="hideSkillName()">
           {{ skill.icon }}
         </div>
         {% endfor %}
@@ -39,13 +39,13 @@ permalink: /developer/
   function showSkillName(skillName) {
     const skillNameElement = document.getElementById("skillName");
     if (skillNameElement) {
-      skillNameElement.innerHTML = skillName;
+      skillNameElement.textContent = skillName;
     }
   }
   function hideSkillName() {
     const skillNameElement = document.getElementById("skillName");
     if (skillNameElement) {
-      skillNameElement.innerHTML = "";
+      skillNameElement.textContent = "";
     }
   }
 </script>

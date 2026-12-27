@@ -18,8 +18,10 @@ publications:
   - "clustering-human-behaviour-public-good-experiment"
   - "measuring-micro-changes-over-time-clustering"
   - "new-approach-cohesion-measurement-region-based-clustering-validation"
+  - "predicting-spatiotemporal-changes-iraqis-displacement-shelters"
+  - "measuring-players-behaviour-change-over-time-public-goods-game-sai-2016"
+  - "new-approach-cohesion-measurement-region-based-clustering-validation"
 ---
-
 <p>Time series analysis research focuses on developing sophisticated methodologies for understanding temporal data patterns, enabling accurate forecasting and trend analysis across various domains.</p>
 
 <h2 class="section-heading">Research Objectives</h2>

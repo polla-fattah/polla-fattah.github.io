@@ -12,12 +12,9 @@ supervisor: "Dr. Polla Fattah"
 research_area: "Handwritten OCR (Optical Character Recognition) for Kurdish Language"
 permalink: /student/isra
 publications:
-  -
   - "kurdish-handwritten-word-recognition-crnn-multi-backbone"
+research_projects: ["2023-01-15-kurdish-ocr"]
 ---
-
-
-
 ## Research Focus
 
 Isra's research focused on comparative analysis of different Kurdish OCR methods and approaches, particularly for handwritten text recognition. The work involved evaluating various OCR techniques and optimizing performance for Kurdish text recognition.

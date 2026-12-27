@@ -13,8 +13,9 @@ link: "https://dl.acm.org/doi/abs/10.1145/3279996.3280024"
 pdf: "/assets/publications/alrashidagha-2018-sign-language-recognition.pdf"
 abstract: |
   The needs of communities and the new emerging technologies aspire researchers to come up with new and innovative ways to fulfil these needs. Sign languages are said to be a visual language that is used by the deaf community. Undoubtedly, there is a communication difficulty between the hearing-impaired people and the hearing community. To overcome this impediment between the two communities, various approaches were conducted to develop sign language recognition systems. An evaluation between some of these recent technologies is crucial to compare their methodologies and accuracy of their results. Therefore, this paper provides a comprehensive study on the different approaches and techniques used to develop a sign language study. On systems that were developed based on support vector machine (SVM), K-nearest neighbours (KNN) classifier, deep convolutional neural networks (CNN) and artificial neural networks (ANN).
+students: []
+research_projects: []
 ---
-
 ## Abstract
 
 {{ page.abstract }}

@@ -13,8 +13,9 @@ link: "https://doi.org/10.63841/iue34507"
 pdf: "/assets/publications/ramadan-2026-kurdish-asr-checkpoints.pdf"
 abstract: |
   This paper compares Persian-adapted speech checkpoints against general multilingual base checkpoints for low-resource Central Kurdish automatic speech recognition (ASR), quantifying cross-lingual transfer benefits under limited training data.
+students: ["moaiad"]
+research_projects: ["2023-04-01-kurdish-asr"]
 ---
-
 ## Abstract
 
 {{ page.abstract }}

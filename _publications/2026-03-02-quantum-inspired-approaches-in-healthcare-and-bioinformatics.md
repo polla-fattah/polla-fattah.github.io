@@ -13,8 +13,9 @@ link: "https://doi.org/10.1201/9781003682950-8"
 pdf: "/assets/publications/ali-2026-quantum-inspired-healthcare-bioinformatics.pdf"
 abstract: |
   This chapter reviews quantum-inspired machine learning methods in healthcare diagnostics and bioinformatics, covering medical imaging, genomic analysis, and clinical decision support pipelines.
+students: ["sara"]
+research_projects: ["2024-01-10-quantum-computing"]
 ---
-
 ## Abstract
 
 {{ page.abstract }}

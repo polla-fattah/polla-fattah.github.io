@@ -11,10 +11,9 @@ status: "Active"
 supervisor: "Dr. Polla Fattah"
 research_area: "Fuzzy Logic for Kurdish Terminology Development"
 permalink: /student/nida
+research_projects: ["2023-08-05-wishesazi"]
+publications: []
 ---
-
-
-
 ## Research Focus
 
 Nida's research focuses on developing systematic approaches for creating new words in the Kurdish language using fuzzy logic and computational linguistics techniques. The work aims to establish methodologies for Kurdish terminology development, particularly for technical and scientific terms.

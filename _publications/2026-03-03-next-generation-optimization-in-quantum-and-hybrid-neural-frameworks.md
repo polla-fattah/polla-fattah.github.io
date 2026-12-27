@@ -13,8 +13,9 @@ link: "https://doi.org/10.1201/9781003682950-10"
 pdf: "/assets/publications/ali-2026-quantum-hybrid-neural-optimization.pdf"
 abstract: |
   This chapter analyzes optimization techniques for variational quantum circuits and hybrid quantum-classical neural networks, addressing barren plateaus, gradient estimation, and metaheuristic parameter tuning.
+students: ["sara"]
+research_projects: ["2024-01-10-quantum-computing"]
 ---
-
 ## Abstract
 
 {{ page.abstract }}

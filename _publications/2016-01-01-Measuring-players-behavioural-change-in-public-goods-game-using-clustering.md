@@ -1,18 +1,20 @@
 ---
 layout: publication
-title: Improving Kurdish Web Mining through Tree Data Structure and Porter's Stemmer Algorithms
-name: "improving-kurdish-web-mining-tree-data-structure-porters-stemmer"
-authors: ["Ari M Saeed", "Tarik A Rashid", "Arazo M Mustafa", "Polla Fattah", "Birzo Ismael"]
-date: 2016-01-01
+title: "Measuring Player's Behaviour Change over Time in Public Goods Game"
+name: "measuring-players-behaviour-change-over-time-public-goods-game-sai-2016"
+authors: ["Polla Fattah", "Uwe Aickelin", "Christian Wagner"]
+date: 2016-09-20
 background: "/img/academy/publications/conference.jpg"
-type: Article
-citation: Saeed, Ari M., Tarik A. Rashid, Arazo M. Mustafa, Polla Fattah, and Birzo Ismael. "Improving Kurdish web mining through tree data structure and Porter’s Stemmer algorithms." UKH Journal of Science and Engineering 2, no. 1 (2018); 48-54.
-publisher: "UKH Journal of Science and Engineering"
-page: "48-54"
-link: https://journal.ukh.edu.krd/index.php/ukhjse/article/view/43
+type: "Conference Paper"
+publisher: "SAI Intelligent Systems Conference (IntelliSys 2016), IEEE"
+page: ""
+citation: "Fattah, Polla, Uwe Aickelin, and Christian Wagner. \"Measuring Player's Behaviour Change over Time in Public Goods Game.\" In Proceedings of the SAI Intelligent Systems Conference (IntelliSys), London, UK, September 20-22, 2016."
+link: ""
 pdf: "/assets/publications/fattah-2016-measuring-behaviour-change-pgg-sai.pdf"
+students: []
+research_projects: ["2022-11-15-time-series"]
 abstract: |
-  Stemming is one of the main important preprocessing techniques that can be used to enhance the accuracy of text classification. The key purpose of using the stemming is combining the number of words that have same stem to decrease high dimensionality of feature space. Reducing feature space cause to decline time to construct a model and minimize the memory space. In this paper, a new stemming approach is explored for enhancing Kurdish text classification performance. Tree data structure and Porter’s stemmer algorithms are incorporated for building the proposed approach. The system is assessed through using Support Vector Machine (SVM) and Decision Tree (C4. 5) to illustrate the performance of the suggested stemmer after and before applying it. Furthermore, the usefulness of using stop words are considered before and after implementing the suggested approach.
+  An important issue in public goods game is whether player's behaviour changes over time, and if so, how significant it is. In this game players can be classified into different groups according to the level of their participation in the public good. This problem can be considered as a concept drift problem by asking the amount of change that happens to the clusters of players over a sequence of game rounds. In this study we present a method for measuring changes in clusters with the same items over discrete time points using external clustering validation indices and area under the curve. External clustering indices were originally used to measure the difference between suggested clusters in terms of clustering algorithms and ground truth labels for items provided by experts. Instead of different cluster label comparison, we use these indices to compare between clusters of any two consecutive time points or between the first time point and the remaining time points to measure the difference between clusters through time points. In theory, any external clustering indices can be used to measure changes for any traditional (non-temporal) clustering algorithm, due to the fact that any time point alone is not carrying any temporal information. For the public goods game, our results indicate that the players are changing over time but the change is smooth and relatively constant between any two time points.
 ---
 
 ## Abstract
@@ -26,4 +28,4 @@ abstract: |
 ## Extra info
 
 - Type: {{ page.type }}
-{% if page.link != "" %} - Link: [ {{ page.publisher }} ]({{page.link}}){: target="\_blank" }{% endif %}
+{% if page.link != "" %} - Link: [ {{ page.publisher }} ]({{page.link}}){: target="_blank" }{% endif %}

@@ -31,6 +31,22 @@ permalink: /academy/publications/
             {% if publication.authors %}
             <p class="pub-authors">{% include author-list.html authors=publication.authors %}</p>
             {% endif %}
+            {% assign pub_researches = "" | split: "" %}
+            {% for r in site.researches %}
+              {% assign r_slug = r.path | split: "/" | last | split: "." | first %}
+              {% if publication.research_projects contains r_slug or r.publications contains publication.name %}
+                {% assign pub_researches = pub_researches | push: r %}
+              {% endif %}
+            {% endfor %}
+            {% if pub_researches.size > 0 %}
+            <div class="pub-projects">
+              {% for r in pub_researches %}
+              <a class="pub-project-link" href="{{ r.url | relative_url }}" title="Research project: {{ r.title }}">
+                <i class="fas fa-flask"></i> {{ r.title }}
+              </a>
+              {% endfor %}
+            </div>
+            {% endif %}
           </div>
         </div>
         <div class="pub-meta">

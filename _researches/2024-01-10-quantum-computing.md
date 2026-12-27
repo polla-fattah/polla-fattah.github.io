@@ -13,9 +13,8 @@ permalink: /academy/research/quantum-computing/
 # 2. When this project produces a publication, add the publication ID here
 # 3. Update the corresponding student files with this project ID
 students: ["sara"]  # Student IDs (lowercase, no spaces)
-publications: []  # Add publication IDs when available
+publications: ["quantum-inspired-approaches-computer-vision", "quantum-inspired-approaches-healthcare-bioinformatics", "next-generation-optimization-quantum-hybrid-neural"]  # Add publication IDs when available
 ---
-
 <p>Quantum Computing & AI research explores the intersection of quantum mechanics and artificial intelligence, developing novel approaches that leverage quantum principles to enhance machine learning and optimization algorithms.</p>
 
 <h2 class="section-heading">Research Vision</h2>

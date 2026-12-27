@@ -13,8 +13,9 @@ link: "https://doi.org/10.1201/9781003682950-7"
 pdf: "/assets/publications/ali-2026-quantum-inspired-computer-vision.pdf"
 abstract: |
   This chapter surveys quantum-inspired and hybrid quantum-classical neural architectures for computer vision, examining representation encoding, feature extraction, and practical limitations on current simulators and NISQ hardware.
+students: ["sara"]
+research_projects: ["2024-01-10-quantum-computing"]
 ---
-
 ## Abstract
 
 {{ page.abstract }}

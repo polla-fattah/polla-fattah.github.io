@@ -13,10 +13,7 @@ permalink: /academy/research/machine-translation/
 # 2. When this project produces a publication, add the publication ID here
 # 3. Update the corresponding student files with this project ID
 students: ["bnar"]  # Student IDs (lowercase, no spaces)
-publications:
-  -
-  -
-  -
+publications: []
 ---
 
 <p>Machine Translation for Kurdish language represents a breakthrough in cross-linguistic communication, enabling seamless translation between Kurdish and major world languages using advanced neural machine translation techniques.</p>

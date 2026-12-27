@@ -12,12 +12,10 @@ supervisor: "Dr. Polla Fattah"
 research_area: "Medical Data Analysis and Computational Medicine"
 permalink: /student/alaa
 publications:
-  -
   - "multi-factor-classification-deep-learning-xray-images"
+  - "evaluating-impact-layer-depth-data-availability-multi-output-dl"
+research_projects: ["2023-10-08-general-medical"]
 ---
-
-
-
 ## Research Focus
 
 Alaa's research focused on medical data analysis and computational medicine, including age and gender estimation from skeletal radiographs using deep learning. The work involved developing multi-factor classification systems for medical imaging.

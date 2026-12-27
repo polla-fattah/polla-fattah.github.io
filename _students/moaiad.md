@@ -11,10 +11,9 @@ status: "Active"
 supervisor: "Dr. Polla Fattah"
 research_area: "Automatic Speech Recognition (ASR) for Kurdish Language"
 permalink: /student/moaiad
+research_projects: ["2023-04-01-kurdish-asr"]
+publications: ["evaluating-persian-adapted-multilingual-checkpoints-kurdish-asr"]
 ---
-
-
-
 ## Research Focus
 
 Moaiad's research focuses on developing modern Automatic Speech Recognition systems for the Kurdish language. The work involves implementing state-of-the-art ASR architectures and optimizing them for Kurdish speech recognition.

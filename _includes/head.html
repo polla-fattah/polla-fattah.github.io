@@ -14,7 +14,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
 
-  <script src="https://use.fontawesome.com/releases/v5.15.3/js/all.js" crossorigin="anonymous"></script>
+  <script defer src="https://use.fontawesome.com/releases/v5.15.3/js/all.js" crossorigin="anonymous"></script>
 
   <link rel="stylesheet" href="{{"/assets/main.css" | relative_url }}">
   <link rel="canonical" href="{{ page.url | replace:'index.html','' | absolute_url }}">
@@ -28,8 +28,14 @@
   <meta property="og:url" content="{{ page.url | absolute_url }}">
   <meta property="og:title" content="{{ page.title | escape }} - {{ site.title | escape }}">
   <meta property="og:description" content="{{ page.excerpt | strip_html | normalize_whitespace | truncate: 160 | escape }}">
-  <meta property="og:image" content="{% if page.background %}{{ page.background | absolute_url }}{% else %}{{ '/img/brand/og/p.png' | absolute_url }}{% endif %}" itemprop="image">
-  <meta property="og:image:type" content="image/jpeg">
+  {% assign og_img = page.background | default: '/img/brand/og/p.png' %}
+  {% assign og_img_lower = og_img | downcase %}
+  {% if og_img_lower contains '.png' %}{% assign og_img_type = 'image/png' %}
+  {% elsif og_img_lower contains '.webp' %}{% assign og_img_type = 'image/webp' %}
+  {% elsif og_img_lower contains '.svg' %}{% assign og_img_type = 'image/svg+xml' %}
+  {% else %}{% assign og_img_type = 'image/jpeg' %}{% endif %}
+  <meta property="og:image" content="{{ og_img | absolute_url }}" itemprop="image">
+  <meta property="og:image:type" content="{{ og_img_type }}">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:site_name" content="{{ site.title | escape }}">

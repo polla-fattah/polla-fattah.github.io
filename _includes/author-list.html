@@ -10,7 +10,7 @@
   {%- for student in site.students -%}
     {%- if student.title == author or student.name == author -%}
       {%- assign is_student = true -%}
-      {%- assign student_link = student.permalink -%}
+      {%- assign student_link = student.url -%}
       {%- assign student_title = student.title -%}
       {%- break -%}
     {%- endif -%}

@@ -1,9 +1,9 @@
 title: Polla Fattah
 email: polla.fattah@gmail.com
-description: 
+description: "Academic researcher, software engineer, and lecturer specializing in Artificial Intelligence, Data Mining, and Kurdish NLP."
 author: Polla Fattah
 baseurl: ""
-url: "https://polla-fattah.github.io"
+url: "https://polla.dev"
 
 # Social Profiles
 twitter_username: FattahPolla
@@ -34,8 +34,25 @@ exclude:
   - vendor/cache/
   - vendor/gems/
   - vendor/ruby/
-  # Kept in the repo for reference, but not published to the built site.
-  - unused-images
+  # Repo / tooling files excluded from the published site
+  - .agents/
+  - .claude/
+  - .cspell/
+  - .github/
+  - .idea/
+  - .vscode/
+  - bin/
+  - cspell.json
+  - gemini.md
+  - jekyll-theme-clean-blog.gemspec
+  - LICENSE
+  - MAINTENANCE_CHECKLIST.md
+  - package.json
+  - package-lock.json
+  - README.md
+  - scripts/
+  - static/
+  - TODO
 
 collections:
   awards:

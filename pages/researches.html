@@ -86,7 +86,7 @@ permalink: /academy/researches/
 
           <div class="grid-layout columns-auto">
             {% for research in category_research %}
-            <a href="{{ research.permalink | relative_url }}" class="mini-card">
+            <a href="{{ research.url | relative_url }}" class="mini-card">
               <div class="card-title">{{ research.title }}</div>
               <div class="card-text">{{ research.subtitle }}</div>
             </a>

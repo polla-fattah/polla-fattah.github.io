@@ -13,8 +13,9 @@ link: ""
 pdf: "/assets/publications/abduljabbar-2019-dots-and-boxes-heuristics.pdf"
 abstract: |
   This paper evaluates and visualizes the performance of heuristic search algorithms applied to the classic combinatorial game Dots-and-Boxes, comparing strategic decision quality and computational trade-offs across game states.
+students: []
+research_projects: []
 ---
-
 ## Abstract
 
 {{ page.abstract }}

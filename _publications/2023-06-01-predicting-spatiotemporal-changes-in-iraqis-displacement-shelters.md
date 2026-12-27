@@ -14,8 +14,8 @@ pdf: "/assets/publications/abdulkareem-2023-iraqis-displacement-shelters.pdf"
 students: ["arwa"]
 abstract: |
   This study models and predicts spatiotemporal dynamics in internally displaced persons (IDP) shelters across Iraq using data-driven temporal analysis to support humanitarian resource planning and camp management.
+research_projects: ["2022-11-15-time-series"]
 ---
-
 ## Abstract
 
 {{ page.abstract }}

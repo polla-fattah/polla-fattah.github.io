@@ -2,34 +2,18 @@
 layout: default
 ---
 
-<div class="hero {% if page.background %}has-image{% else %}has-art{% endif %}"
-     style="--hero-image: url('{{ page.background | default: '/img/heroes/jobs.svg' }}')">
-  <div class="container">
-    <div class="hero-content">
-      <h1>{{ page.title }}</h1>
-      {% if page.organization %}
-      <p class="subtitle">{{ page.organization }}</p>
-      {% endif %}
-      <div class="hero-meta">
-        {% if page.start_date %}
-        <div class="meta-item">
-          <i class="fas fa-calendar-alt"></i> {{ page.start_date }}{% if page.end_date %} - {{ page.end_date }}{% endif %}
-        </div>
-        {% endif %}
-        {% if page.category %}
-        <div class="meta-item">
-          <i class="fas fa-briefcase"></i> {{ page.category | capitalize }}
-        </div>
-        {% endif %}
-        {% if page.organization-short %}
-        <div class="meta-item">
-          <i class="fas fa-building"></i> {{ page.organization-short }}
-        </div>
-        {% endif %}
-      </div>
-    </div>
-  </div>
-</div>
+{% capture hero_meta %}
+  {% if page.start_date %}
+  <div class="meta-item"><i class="fas fa-calendar-alt"></i> {{ page.start_date }}{% if page.end_date %} - {{ page.end_date }}{% endif %}</div>
+  {% endif %}
+  {% if page.category %}
+  <div class="meta-item"><i class="fas fa-briefcase"></i> {{ page.category | capitalize }}</div>
+  {% endif %}
+  {% if page.organization-short %}
+  <div class="meta-item"><i class="fas fa-building"></i> {{ page.organization-short }}</div>
+  {% endif %}
+{% endcapture %}
+{% include entry-hero.html default_image="/img/heroes/jobs.svg" subtitle=page.organization meta_html=hero_meta %}
 
 <div class="entry-content">
   <div class="container">

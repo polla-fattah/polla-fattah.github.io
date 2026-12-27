@@ -199,6 +199,40 @@
     }
   }
 
+  .pub-projects {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin: 2px 0 4px;
+  }
+
+  .pub-project-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 0.76rem;
+    color: $text-muted;
+    background: $surface;
+    border: 1px solid $border;
+    border-radius: 999px;
+    padding: 2px 9px;
+    text-decoration: none;
+    transition: color 0.2s ease, border-color 0.2s ease, background-color 0.2s ease;
+
+    i,
+    svg {
+      font-size: 0.68rem;
+      opacity: 0.75;
+    }
+
+    &:hover {
+      color: $ink-800;
+      border-color: rgba($accent-dark, 0.45);
+      background: rgba($accent, 0.08);
+      text-decoration: none;
+    }
+  }
+
   .pub-date {
     margin: 0 0 8px;
     color: $ink-600;

@@ -74,7 +74,7 @@ permalink: /academy/
       <div class="grid-layout rows-3">
         {% assign sorted_researches = site.researches | sort: 'date' | reverse %}
         {% for research in sorted_researches limit:3 %}
-        <a href="{{ research.permalink | relative_url }}" class="card-item card-item--link panel--bar">
+        <a href="{{ research.url | relative_url }}" class="card-item card-item--link panel--bar">
           <div class="card-content">
             <div class="card-icon"><i class="fas fa-flask"></i></div>
             <h3 class="card-title">{{ research.title }}</h3>

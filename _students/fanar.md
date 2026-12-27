@@ -13,8 +13,8 @@ research_area: "Sentiment Analysis for Central Kurdish (Sorani) Social Media Tex
 permalink: /student/fanar
 publications:
   - "comprehensive-review-sentiment-analysis-kurdish-social-media"
+research_projects: ["2023-07-20-corpus-development", "2025-09-01-kurdish-sentiment-analysis"]
 ---
-
 ## Research Focus
 
 Fanar's PhD research focused on sentiment analysis for Kurdish, particularly Central Kurdish (Sorani) social media texts. The work examines lexicon-based, machine learning, and deep learning approaches for a low-resource language, including dialectal variation, dual script systems, data scarcity, and informal short-text preprocessing.

@@ -13,9 +13,8 @@ permalink: /academy/research/kurdish-asr/
 # 2. When this project produces a publication, add the publication ID here
 # 3. Update the corresponding student files with this project ID
 students: ["moaiad"]  # Student IDs (lowercase, no spaces)
-publications: []  # Add publication IDs when available
+publications: ["evaluating-persian-adapted-multilingual-checkpoints-kurdish-asr"]  # Add publication IDs when available
 ---
-
 <p>Automatic Speech Recognition (ASR) for Kurdish language focuses on developing advanced systems that can accurately convert spoken Kurdish into written text. This research addresses the unique phonetic characteristics and dialectal variations of Kurdish speech.</p>
 
 <h2 class="section-heading">Research Objectives</h2>

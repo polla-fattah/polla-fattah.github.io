@@ -18,13 +18,8 @@ permalink: /student/bnar
 # 3. Update the corresponding research/publication files with this student's ID
 research_projects:
   - "2023-05-15-machine-translation"  # Machine Translation Research
-publications:
-  -
-  -
-  -
+publications: []
 ---
-
-
 
 ## Research Focus
 

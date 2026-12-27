@@ -2,45 +2,23 @@
 layout: default
 ---
 
-<div class="hero {% if page.background %}has-image{% else %}has-art{% endif %}"
-     style="--hero-image: url('{{ page.background | default: '/img/heroes/lectures.svg' }}')">
-  <div class="container">
-    <div class="hero-content">
-      <h1>{{ page.title }}</h1>
-      {% if page.subtitle %}
-      <p class="subtitle">{{ page.subtitle }}</p>
-      {% endif %}
-      <div class="hero-meta">
-        <div class="meta-item">
-          <i class="fas fa-calendar"></i> {{ page.date | date: '%B %d, %Y' }}
-        </div>
-        {% if page.university %}
-        <div class="meta-item">
-          <i class="fas fa-university"></i> {{ page.university }}
-        </div>
-        {% endif %}
-        {% if page.department %}
-        <div class="meta-item">
-          <i class="fas fa-graduation-cap"></i> {{ page.department }}
-        </div>
-        {% endif %}
-        {% if page.level %}
-        <div class="meta-item">
-          <i class="fas fa-level-up-alt"></i> {{ page.level }}
-        </div>
-        {% endif %}
-        {% if page.year %}
-        <div class="meta-item">
-          <i class="fas fa-calendar-alt"></i> {{ page.year }}
-        </div>
-        {% endif %}
-        <div class="meta-item">
-          <i class="fas fa-clock"></i> {% include read_time.html content=page.content %}
-        </div>
-      </div>
-    </div>
-  </div>
-</div>
+{% capture hero_meta %}
+  <div class="meta-item"><i class="fas fa-calendar"></i> {{ page.date | date: '%B %d, %Y' }}</div>
+  {% if page.university %}
+  <div class="meta-item"><i class="fas fa-university"></i> {{ page.university }}</div>
+  {% endif %}
+  {% if page.department %}
+  <div class="meta-item"><i class="fas fa-graduation-cap"></i> {{ page.department }}</div>
+  {% endif %}
+  {% if page.level %}
+  <div class="meta-item"><i class="fas fa-level-up-alt"></i> {{ page.level }}</div>
+  {% endif %}
+  {% if page.year %}
+  <div class="meta-item"><i class="fas fa-calendar-alt"></i> {{ page.year }}</div>
+  {% endif %}
+  <div class="meta-item"><i class="fas fa-clock"></i> {% include read_time.html content=page.content %}</div>
+{% endcapture %}
+{% include entry-hero.html default_image="/img/heroes/lectures.svg" meta_html=hero_meta %}
 
 <div class="entry-content">
   <div class="container">

@@ -11,10 +11,9 @@ status: "Active"
 supervisor: "Dr. Polla Fattah"
 research_area: "Kurdish Spell Checking and Language Processing"
 permalink: /student/azhin
+research_projects: ["2023-06-10-spell-checking"]
+publications: []
 ---
-
-
-
 ## Research Focus
 
 Azhin's research focuses on developing spell checking systems for the Kurdish language, including error detection and correction algorithms. The work involves creating comprehensive dictionaries and morphological analyzers for Kurdish.

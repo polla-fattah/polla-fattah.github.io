@@ -14,10 +14,9 @@ permalink: /student/arwa
 publications:
   - "advancing-offline-handwritten-text-recognition-data-augmentation-generation-techniques"
   - "framework-integration-blockchain-healthcare-records-kurdistan"
+  - "predicting-spatiotemporal-changes-iraqis-displacement-shelters"
+research_projects: ["2022-11-15-time-series"]
 ---
-
-
-
 ## Research Focus
 
 Arwa's research focused on time series data analysis of displaced people, examining patterns and trends in migration and displacement data. The work involved analyzing temporal patterns in humanitarian data and developing predictive models for displacement scenarios.

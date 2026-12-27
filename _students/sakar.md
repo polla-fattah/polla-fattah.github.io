@@ -11,10 +11,9 @@ status: "Completed"
 supervisor: "Dr. Polla Fattah"
 research_area: "Data Analysis in Public Goods Game Research"
 permalink: /student/sakar
+research_projects: ["2022-11-15-time-series"]
+publications: []
 ---
-
-
-
 ## Research Focus
 
 Sakar's research focused on data analysis in Public Goods Game research, similar to the supervisor's PhD work. The research involved analyzing behavioral patterns and decision-making processes in economic game theory contexts.

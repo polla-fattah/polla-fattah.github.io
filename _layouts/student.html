@@ -2,30 +2,14 @@
 layout: default
 ---
 
-<div class="hero {% if page.background %}has-image{% else %}has-art{% endif %}"
-     style="--hero-image: url('{{ page.background | default: '/img/heroes/students.svg' }}')">
-  <div class="container">
-    <div class="hero-content">
-      <h1>{{ page.title }}</h1>
-      {% if page.university %}
-      <p class="hero-byline">{{ page.university }}</p>
-      {% endif %}
-      <div class="hero-meta">
-        <div class="meta-item">
-          <i class="fas fa-graduation-cap"></i> {{ page.level }}
-        </div>
-        {% if page.subject %}
-        <div class="meta-item">
-          <i class="fas fa-book"></i> {{ page.subject }}
-        </div>
-        {% endif %}
-        <div class="meta-item">
-          <i class="fas fa-calendar"></i> {{ page.start_date }} - {{ page.end_date }}
-        </div>
-      </div>
-    </div>
-  </div>
-</div>
+{% capture hero_meta %}
+  <div class="meta-item"><i class="fas fa-graduation-cap"></i> {{ page.level }}</div>
+  {% if page.subject %}
+  <div class="meta-item"><i class="fas fa-book"></i> {{ page.subject }}</div>
+  {% endif %}
+  <div class="meta-item"><i class="fas fa-calendar"></i> {{ page.start_date }} - {{ page.end_date }}</div>
+{% endcapture %}
+{% include entry-hero.html default_image="/img/heroes/students.svg" byline_html=page.university show_subtitle=false meta_html=hero_meta %}
 
 <div class="entry-content entry-content--justify">
   <div class="container">
@@ -44,22 +28,7 @@ layout: default
 
     {{ content }}
 
-    {% if page.publications %}
-    <div class="publications-list">
-      <h4>Publications</h4>
-      <ul>
-        {% for pub_id in page.publications %}
-          {% assign publication = site.publications | where: "name", pub_id | first %}
-          {% if publication %}
-          <li>
-            <a href="{{ publication.permalink | relative_url }}">{{ publication.title }}</a>
-            <br><small>{{ publication.date | date: '%Y' }} - {{ publication.type }}</small>
-          </li>
-          {% endif %}
-        {% endfor %}
-      </ul>
-    </div>
-    {% endif %}
+    {% include related-academic.html type="student" %}
   </div>
 </div>
 

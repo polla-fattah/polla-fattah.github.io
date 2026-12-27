@@ -11,10 +11,9 @@ status: "Active"
 supervisor: "Dr. Polla Fattah"
 research_area: "Autism Spectrum Disorder Detection using Machine Learning"
 permalink: /student/sizan
+research_projects: ["2023-02-10-autism-detection"]
+publications: []
 ---
-
-
-
 ## Research Focus
 
 Sizan's research focuses on developing machine learning approaches for early detection and screening of Autism Spectrum Disorder. The work involves analyzing growth patterns and behavioral data to create reliable diagnostic tools.

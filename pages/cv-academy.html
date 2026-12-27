@@ -80,7 +80,7 @@ permalink: /academy/cv/
     <div class="element hang">
       <strong>{{ r.date | date: '%Y' }}: </strong>
       "{{ r.title }} &mdash; {{ r.subtitle }}";
-      {% if r.permalink %}<a href="{{ r.permalink | relative_url }}" target="_blank">Project Details</a>;{% endif %}
+      {% if r.url %}<a href="{{ r.url | relative_url }}" target="_blank" rel="noopener">Project Details</a>;{% endif %}
       <em>Status: {{ r.status | capitalize }}</em>
     </div>
     {% endfor %}

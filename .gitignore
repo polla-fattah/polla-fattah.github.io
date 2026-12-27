@@ -9,3 +9,12 @@ Gemfile.lock
 .jekyll-cache/Jekyll/Cache/*
 Cache/
 .codegpt
+
+# IDE & local tool state
+.idea/
+.vscode/
+.claude/
+
+# Python tooling cache
+__pycache__/
+*.pyc
