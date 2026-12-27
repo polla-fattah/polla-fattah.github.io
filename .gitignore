@@ -7,6 +7,7 @@ Gemfile.lock
 .jekyll-cache/*
 .jekyll-cache/Jekyll/Cache
 .jekyll-cache/Jekyll/Cache/*
+.jekyll-metadata
 Cache/
 .codegpt
 
