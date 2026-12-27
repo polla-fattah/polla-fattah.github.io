@@ -1,0 +1,40 @@
+<!-- Footer Theme Toggle (icon-only: sun = Cobalt Light, moon = Midnight Dark, knight = Classic) -->
+<div class="theme-toggle" role="group" aria-label="Theme mode">
+  <button type="button" class="theme-toggle__btn" data-set-theme="cobalt" aria-label="Light mode (Cobalt)" title="Light (Cobalt)">
+    <i class="fas fa-sun"></i>
+  </button>
+  <button type="button" class="theme-toggle__btn" data-set-theme="midnight" aria-label="Dark mode (Midnight)" title="Dark (Midnight)">
+    <i class="fas fa-moon"></i>
+  </button>
+  <button type="button" class="theme-toggle__btn" data-set-theme="classic" aria-label="Classic mode" title="Classic">
+    <i class="fas fa-chess-knight"></i>
+  </button>
+</div>
+
+<script>
+  (function () {
+    var KEY = 'polla-theme';
+    var ALLOWED = { cobalt: true, midnight: true, classic: true };
+    var root = document.documentElement;
+    var btns = document.querySelectorAll('[data-set-theme]');
+
+    function apply(theme) {
+      var next = ALLOWED[theme] ? theme : 'cobalt';
+      root.setAttribute('data-theme', next);
+      try { localStorage.setItem(KEY, next); } catch (e) {}
+      btns.forEach(function (b) {
+        var active = b.getAttribute('data-set-theme') === next;
+        b.classList.toggle('is-active', active);
+        b.setAttribute('aria-pressed', active ? 'true' : 'false');
+      });
+    }
+
+    apply(root.getAttribute('data-theme') || 'cobalt');
+
+    btns.forEach(function (b) {
+      b.addEventListener('click', function () {
+        apply(b.getAttribute('data-set-theme'));
+      });
+    });
+  })();
+</script>
