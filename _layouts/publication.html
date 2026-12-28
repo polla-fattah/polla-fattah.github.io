@@ -2,49 +2,59 @@
 layout: default
 ---
 
-{% capture hero_byline %}{% if page.authors %}{% include author-list.html authors=page.authors %}{% endif %}{% endcapture %}
-{% capture hero_meta %}
-  <div class="meta-item"><i class="fas fa-calendar"></i> {{ page.date | date: '%B %d, %Y' }}</div>
-  {% if page.type %}
-  <div class="meta-item"><i class="fas fa-file-alt"></i> {{ page.type }}</div>
-  {% endif %}
-  {% if page.publisher and page.publisher != "" %}
-  <div class="meta-item"><i class="fas fa-building"></i> {{ page.publisher }}</div>
-  {% endif %}
-  {% for r in site.researches %}
-    {% assign r_slug = r.path | split: "/" | last | split: "." | first %}
-    {% if page.research_projects contains r_slug or r.publications contains page.name %}
-    <div class="meta-item">
-      <a href="{{ r.url | relative_url }}" style="color: inherit; text-decoration: none;" title="Related research project"><i class="fas fa-flask"></i> {{ r.title }}</a>
+{% assign pub_bg = page.background | default: '/img/heroes/publications.svg' %}
+<div class="hero hero--pub {% if page.background %}has-image{% else %}has-art{% endif %}"
+     style="--hero-image: url('{{ pub_bg }}')">
+  <div class="container">
+    <div class="hero-content">
+      <h1>{{ page.title }}</h1>
+      {% if page.authors %}
+      <p class="hero-byline">{% include author-list.html authors=page.authors %}</p>
+      {% endif %}
+      <p class="pub-meta-line">
+        {%- if page.date %}{{ page.date | date: '%B %Y' }}{% endif -%}
+        {%- if page.type %} &middot; {{ page.type }}{% endif -%}
+        {%- if page.publisher and page.publisher != "" %} &middot; {{ page.publisher }}{% endif -%}
+        {%- if page.page and page.page != "" %} &middot; pp. {{ page.page }}{% endif -%}
+      </p>
+    </div>
+  </div>
+</div>
+
+<div class="entry-content entry-content--justify pub-detail">
+  <div class="container">
+    {% if page.abstract and page.abstract != "" %}
+    <section class="pub-section">
+      <h2>Abstract</h2>
+      <p>{{ page.abstract }}</p>
+    </section>
+    {% endif %}
+
+    {% if page.citation and page.citation != "" %}
+    <section class="pub-section">
+      <h2>Citation</h2>
+      <blockquote class="pub-citation">{{ page.citation }}</blockquote>
+    </section>
+    {% endif %}
+
+    {% assign has_pub_link = false %}
+    {% if page.link and page.link != "" %}{% assign has_pub_link = true %}{% endif %}
+    {% assign has_pub_pdf = false %}
+    {% if page.pdf and page.pdf != "" %}{% assign has_pub_pdf = true %}{% endif %}
+    {% if has_pub_pdf or has_pub_link %}
+    <div class="pub-actions">
+      {% if has_pub_pdf %}
+      <a class="btn-pill" href="{{ page.pdf | relative_url }}" target="_blank" rel="noopener">
+        <i class="fas fa-file-pdf"></i> Download PDF
+      </a>
+      {% endif %}
+      {% if has_pub_link %}
+      <a class="pub-action-outline" href="{{ page.link }}" target="_blank" rel="noopener">
+        <i class="fas fa-external-link-alt"></i> {{ page.publisher | default: "Publisher Link" }}
+      </a>
+      {% endif %}
     </div>
     {% endif %}
-  {% endfor %}
-  <div class="meta-item"><i class="fas fa-clock"></i> {% include read_time.html content=page.content %}</div>
-{% endcapture %}
-{% capture hero_actions %}
-  {% assign has_pub_link = false %}
-  {% if page.link and page.link != "" %}{% assign has_pub_link = true %}{% endif %}
-  {% if page.pdf and page.pdf != "" %}{% assign has_pub_pdf = true %}{% else %}{% assign has_pub_pdf = false %}{% endif %}
-  {% if has_pub_pdf or has_pub_link %}
-  <div class="hero-actions" style="margin-top: 1.25rem; display: flex; flex-wrap: wrap; gap: 0.75rem;">
-    {% if has_pub_pdf %}
-    <a class="btn btn-primary" href="{{ page.pdf | relative_url }}" target="_blank" rel="noopener">
-      <i class="fas fa-file-pdf"></i> Download PDF
-    </a>
-    {% endif %}
-    {% if has_pub_link %}
-    <a class="btn btn-outline" href="{{ page.link }}" target="_blank" rel="noopener">
-      <i class="fas fa-external-link-alt"></i> {{ page.publisher | default: "Publisher Link" }}
-    </a>
-    {% endif %}
-  </div>
-  {% endif %}
-{% endcapture %}
-{% include entry-hero.html default_image="/img/heroes/publications.svg" byline_html=hero_byline show_subtitle=false meta_html=hero_meta actions_html=hero_actions %}
-
-<div class="entry-content entry-content--justify">
-  <div class="container">
-    {{ content }}
 
     {% include related-academic.html type="publication" %}
 
