@@ -663,15 +663,16 @@ html[data-theme="midnight"] {
 }
 
 // --------------------------------------------------------------------------
-// 7. Clean Publication Cards (locked in)
+// 7. Soft Flat Publication Cards (locked in)
 // --------------------------------------------------------------------------
 
 .pub-card {
+  background: var(--t-card-subtle, #f8fafc) !important;
+  border: 1px solid transparent !important;
+  border-radius: 10px;
   box-shadow: none !important;
-  border-radius: 8px;
   padding: 22px 24px;
-  border: 1px solid var(--t-border, #e9ecef);
-  transition: border-color 0.2s ease, transform 0.2s ease;
+  transition: background-color 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
 
   &::before { display: none !important; }
   .pub-icon { display: none !important; }
@@ -684,6 +685,7 @@ html[data-theme="midnight"] {
     align-items: center;
     flex-wrap: wrap;
     gap: 8px 10px;
+    border-top-color: var(--t-border, #d1dae6);
   }
 
   .pub-meta .pub-project-link {
@@ -692,6 +694,7 @@ html[data-theme="midnight"] {
     gap: 5px;
     padding: 2px 9px;
     border-radius: 4px;
+    background: var(--t-card, #ffffff);
     font-size: 0.72rem;
     text-decoration: none;
   }
@@ -704,7 +707,7 @@ html[data-theme="midnight"] {
     padding: 3px 9px;
     border-radius: 5px;
     border: 1px solid var(--t-border, #d1dae6);
-    background: var(--t-card-subtle, #f8fafc);
+    background: var(--t-card, #ffffff);
     font-size: 0.70rem;
     text-decoration: none;
 
@@ -716,8 +719,8 @@ html[data-theme="midnight"] {
   }
 
   &:hover {
-    border-color: var(--t-accent, #c9973f);
-    transform: translateY(-2px);
+    background: var(--t-card, #ffffff) !important;
+    border-color: var(--t-accent, #c9973f) !important;
     box-shadow: var(--t-shadow-sm, 0 2px 6px rgba(0, 0, 0, 0.06)) !important;
   }
 }
