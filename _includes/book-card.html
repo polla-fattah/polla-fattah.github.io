@@ -10,7 +10,12 @@
   <a class="card-image book-card__cover" href="{{ include.book.external_url }}" target="_blank" rel="noopener noreferrer">
     <img src="{{ include.book.cover | relative_url }}" alt="Front cover of {{ include.book.title }}">
   </a>
-  <div class="card-content">
+  <div class="card-content book-card__body">
+    <div class="book-card__info">
+      <h3 class="card-title"><a href="{{ include.book.external_url }}" target="_blank" rel="noopener noreferrer">{{ include.book.title }}</a></h3>
+      {% if include.book.subtitle %}<p class="book-card__sub">{{ include.book.subtitle }}</p>{% endif %}
+      {% if include.book.description %}<p class="book-card__desc">{{ include.book.description }}</p>{% endif %}
+    </div>
     <div class="card-footer card-footer--split">
       <a class="card-link" href="{{ include.book.external_url }}" target="_blank" rel="noopener noreferrer">Read the book</a>
       {% if book_post %}
