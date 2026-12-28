@@ -1945,30 +1945,50 @@ html[data-theme="midnight"] #mainNav.is-visible {
 }
 
 // --------------------------------------------------------------------------
-// TEMP: Jobs Page Redesign & Preview Options (Directory / Flat Grid / Icon Cards)
-// Remove unused variants & floating dock once Dr. Polla locks a choice.
+// 18. Unified Directory List System (shared by Jobs & Awards; matches Students)
 // --------------------------------------------------------------------------
 
-.jobs-header-row {
+.jobs-intro {
+  max-width: 760px;
+  margin-bottom: 24px;
+
+  p {
+    font-size: 0.96rem;
+    line-height: 1.65;
+    color: var(--t-text-soft, #334155);
+    margin: 0;
+  }
+}
+
+.dir-header-row {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
   gap: 14px;
-  margin: 34px 0 18px;
+  max-width: 880px;
+  margin: 10px 0 6px;
   padding-bottom: 12px;
   border-bottom: 1px solid var(--t-border, #d1dae6);
 
   .section-title {
     margin: 0 !important;
     padding: 0 !important;
-    font-size: 1.5rem;
+    font-size: 1.45rem;
+    text-align: left !important;
 
     &::after { display: none !important; }
   }
 }
 
-.jobs-tabs {
+.dir-count {
+  font-family: "JetBrains Mono", ui-monospace, monospace;
+  font-size: 0.74rem;
+  color: var(--t-muted, #64748b);
+  font-variant-numeric: tabular-nums;
+}
+
+.dir-tabs {
   display: inline-flex;
   align-items: center;
   gap: 4px;
@@ -1977,7 +1997,7 @@ html[data-theme="midnight"] #mainNav.is-visible {
   border: 1px solid var(--t-border, #d1dae6);
   background: var(--t-card, #ffffff);
 
-  .jobs-tab {
+  .dir-tab {
     appearance: none;
     border: none;
     background: transparent;
@@ -2003,11 +2023,11 @@ html[data-theme="midnight"] #mainNav.is-visible {
   }
 }
 
-html[data-theme="midnight"] .jobs-tabs {
+html[data-theme="midnight"] .dir-tabs {
   background: rgba(15, 23, 42, 0.65);
   border-color: rgba(148, 163, 184, 0.22);
 
-  .jobs-tab {
+  .dir-tab {
     color: #94a3b8;
     &:hover { color: #f1f5f9; }
     &.is-active {
@@ -2017,126 +2037,136 @@ html[data-theme="midnight"] .jobs-tabs {
   }
 }
 
-// Shared clean resets inside .jobs-root
-.jobs-root {
-  .job-card {
-    margin: 0 !important;
-    min-width: 0 !important;
-    max-width: none !important;
-    min-height: 0 !important;
-    padding: 0 !important;
-    border-radius: 0 !important;
-    box-shadow: none !important;
-    transform: none !important;
+.dir-list {
+  display: flex;
+  flex-direction: column;
+  max-width: 880px;
 
-    .job-card__link {
-      text-decoration: none !important;
-      color: inherit;
-    }
-
-    .post-title {
-      margin: 0;
-      font-size: 1.04rem;
-      line-height: 1.35;
-      color: var(--t-heading, #0f172a) !important;
-      transition: color 0.18s ease;
-    }
-
-    .job-org {
-      margin: 2px 0 0;
-      font-size: 0.85rem;
-      color: var(--t-muted, #64748b);
-    }
-
-    .job-num {
-      font-family: "JetBrains Mono", ui-monospace, monospace;
-      font-size: 0.78rem;
-      font-weight: 600;
-      font-variant-numeric: tabular-nums;
-      color: var(--t-muted, #64748b);
-    }
-
-    .job-cat {
-      font-family: "JetBrains Mono", ui-monospace, monospace;
-      font-size: 0.68rem;
-      font-weight: 600;
-      text-transform: uppercase;
-      letter-spacing: 0.04em;
-    }
-
-    .job-years {
-      font-family: "JetBrains Mono", ui-monospace, monospace;
-      font-size: 0.76rem;
-      font-variant-numeric: tabular-nums;
-      color: var(--t-muted, #64748b);
-    }
-
-    &.academy .job-cat { color: #2b5c8a; }
-    &.business .job-cat { color: #247864; }
-
-    &:hover .post-title {
-      color: var(--t-accent-text, #946a1f) !important;
-    }
-  }
-}
-
-html[data-theme="midnight"] .jobs-root .job-card {
-  .post-title { color: #f1f5f9 !important; }
-  .job-org, .job-years, .job-num { color: #94a3b8; }
-  &.academy .job-cat { color: #8ab8e6; }
-  &.business .job-cat { color: #67c7ae; }
-  &:hover .post-title { color: #e5b869 !important; }
-}
-
-// --- Option 1: Directory List (default, matches Students) ---
-.jobs-root[data-jobs-style="directory"] {
-  .job-container {
-    display: flex;
-    flex-direction: column;
-    max-width: 880px;
-  }
-
-  .job-card {
+  .dir-row {
     background: transparent !important;
     border: none !important;
     border-bottom: 1px solid var(--t-border, #d1dae6) !important;
     border-left: 3px solid transparent !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+    transform: none !important;
+    transition: border-color 0.2s ease;
+
+    &.is-hidden { display: none !important; }
 
     &.academy { border-left-color: rgba(43, 92, 138, 0.55) !important; }
     &.business { border-left-color: rgba(36, 120, 100, 0.55) !important; }
+    &.dir-row--honor { border-left-color: rgba(201, 151, 63, 0.72) !important; }
+    &.dir-row--letter { border-left-color: rgba(100, 116, 139, 0.35) !important; }
 
-    &:hover {
-      background: transparent !important;
-    }
-
-    .icon-style { display: none; }
-
-    .job-card__link {
+    &__link {
       display: grid;
       grid-template-columns: 38px minmax(0, 1fr) auto;
       column-gap: 18px;
       align-items: center;
       padding: 16px 14px;
-      text-align: left;
+      text-decoration: none !important;
+      color: inherit;
     }
 
-    .job-meta {
-      display: flex;
-      flex-direction: column;
-      align-items: flex-end;
-      gap: 3px;
-      white-space: nowrap;
+    &:hover .dir-title {
+      color: var(--t-accent-text, #946a1f) !important;
+    }
+  }
+
+  .dir-num {
+    font-family: "JetBrains Mono", ui-monospace, monospace;
+    font-size: 0.78rem;
+    font-weight: 600;
+    font-variant-numeric: tabular-nums;
+    color: var(--t-muted, #64748b);
+  }
+
+  .dir-main { min-width: 0; }
+
+  .dir-title {
+    margin: 0 0 2px;
+    font-size: 1.04rem;
+    line-height: 1.35;
+    color: var(--t-heading, #0f172a);
+    transition: color 0.18s ease;
+  }
+
+  .dir-sub {
+    margin: 0 0 3px;
+    font-size: 0.82rem;
+    font-weight: 500;
+    color: var(--t-muted, #64748b);
+  }
+
+  .dir-desc {
+    margin: 0;
+    font-size: 0.88rem;
+    line-height: 1.48;
+    color: var(--t-text-soft, #334155);
+  }
+
+  .dir-meta {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 4px;
+    white-space: nowrap;
+  }
+
+  .dir-tag {
+    font-family: "JetBrains Mono", ui-monospace, monospace;
+    font-size: 0.68rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+
+    &--academy { color: #2b5c8a; }
+    &--business { color: #247864; }
+    &--honor { color: #946a1f; }
+    &--muted { color: var(--t-muted, #64748b); }
+  }
+
+  .dir-date {
+    font-family: "JetBrains Mono", ui-monospace, monospace;
+    font-size: 0.74rem;
+    font-variant-numeric: tabular-nums;
+    color: var(--t-muted, #64748b);
+  }
+}
+
+html[data-theme="midnight"] {
+  .jobs-intro p { color: #cbd5e1; }
+
+  .dir-list {
+    .dir-row {
+      &:hover .dir-title { color: #e5b869 !important; }
+      &.academy { border-left-color: rgba(138, 184, 230, 0.55) !important; }
+      &.business { border-left-color: rgba(103, 199, 174, 0.55) !important; }
+      &.dir-row--honor { border-left-color: rgba(229, 184, 105, 0.72) !important; }
+      &.dir-row--letter { border-left-color: rgba(148, 163, 184, 0.30) !important; }
+    }
+
+    .dir-title { color: #f1f5f9; }
+    .dir-sub, .dir-date, .dir-num { color: #94a3b8; }
+    .dir-desc { color: #cbd5e1; }
+
+    .dir-tag {
+      &--academy { color: #8ab8e6; }
+      &--business { color: #67c7ae; }
+      &--honor { color: #e5b869; }
     }
   }
 }
 
-@media (max-width: 600px) {
-  .jobs-root[data-jobs-style="directory"] .job-card {
-    .job-card__link {
+@media (max-width: 640px) {
+  .dir-list .dir-row {
+    &__link {
       grid-template-columns: 30px minmax(0, 1fr);
-      row-gap: 6px;
+      row-gap: 8px;
     }
-    .job-meta {
+
+    .dir-meta {
       grid-column: 2;
       flex-direction: row;
       align-items: center;
@@ -2145,144 +2175,602 @@ html[data-theme="midnight"] .jobs-root .job-card {
   }
 }
 
-// --- Option 2: Flat Grid (matches Research) ---
-.jobs-root[data-jobs-style="flat-grid"] {
-  .job-container {
-    display: grid !important;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 16px;
+// --------------------------------------------------------------------------
+// 19. Projects Flat Grid Grouped by Year (locked in)
+// --------------------------------------------------------------------------
+
+.proj-page-header {
+  max-width: none !important;
+}
+
+.projects-group-root {
+  .proj-era-group {
+    margin-top: 28px;
   }
 
-  .job-card {
-    background: var(--t-card, #ffffff) !important;
-    border: 1px solid var(--t-border, #d1dae6) !important;
-    border-radius: 8px !important;
+  .proj-group-head {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 14px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid var(--t-border, #d1dae6);
+  }
+
+  .proj-group-num {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 52px;
+    height: 30px;
+    padding: 0 10px;
+    border-radius: 6px;
+    font-family: "JetBrains Mono", ui-monospace, monospace;
+    font-size: 0.80rem;
+    font-weight: 600;
+    font-variant-numeric: tabular-nums;
+    background: var(--t-btn-bg, #1f2530);
+    color: var(--t-accent, #c9973f);
+  }
+
+  .proj-group-meta {
+    margin-left: auto;
+    font-family: "JetBrains Mono", ui-monospace, monospace;
+    font-size: 0.74rem;
+    color: var(--t-muted, #64748b);
+  }
+
+  .proj-flat-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+    margin-top: 14px;
+
+    &:has(> .proj-item:only-child) {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  .proj-item {
+    background: var(--t-card, #ffffff);
+    border: 1px solid var(--t-border, #d1dae6);
+    border-radius: 8px;
+    box-shadow: none !important;
+    transform: none !important;
+    transition: border-color 0.2s ease;
 
     &:hover {
-      border-color: rgba(201, 151, 63, 0.6) !important;
+      border-color: rgba(201, 151, 63, 0.6);
+
+      .proj-title {
+        color: var(--t-accent-text, #946a1f) !important;
+      }
     }
 
-    .icon-style,
-    .job-num { display: none; }
-
-    .job-card__link {
+    &__link {
       display: flex;
       flex-direction: column;
-      align-items: flex-start;
+      height: 100%;
       padding: 20px 22px;
-      text-align: left;
-      gap: 10px;
+      gap: 14px;
+      text-decoration: none !important;
+      color: inherit;
+    }
+  }
+
+  .proj-title {
+    margin: 0 0 6px;
+    font-size: 1.06rem;
+    line-height: 1.35;
+    color: var(--t-heading, #0f172a);
+    transition: color 0.18s ease;
+  }
+
+  .proj-desc {
+    margin: 0;
+    font-size: 0.90rem;
+    line-height: 1.55;
+    color: var(--t-text-soft, #334155);
+  }
+
+  .proj-meta {
+    margin-top: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding-top: 10px;
+    border-top: 1px solid var(--t-border, #e2e8f0);
+  }
+
+  .proj-date {
+    font-family: "JetBrains Mono", ui-monospace, monospace;
+    font-size: 0.74rem;
+    font-variant-numeric: tabular-nums;
+    color: var(--t-muted, #64748b);
+    white-space: nowrap;
+  }
+
+  .proj-techs {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: var(--t-muted, #64748b);
+    font-size: 0.92rem;
+  }
+}
+
+html[data-theme="midnight"] .projects-group-root {
+  .proj-title { color: #f1f5f9; }
+  .proj-desc { color: #cbd5e1; }
+  .proj-date, .proj-techs, .proj-group-meta { color: #94a3b8; }
+  .proj-item:hover .proj-title { color: #e5b869 !important; }
+}
+
+@media (max-width: 720px) {
+  .projects-group-root .proj-flat-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+// --------------------------------------------------------------------------
+// 20. Technical Stack Page (/developer/) — unified numbered headers + chips
+// --------------------------------------------------------------------------
+
+.stack-group {
+  margin-bottom: 34px;
+
+  &:last-child {
+    margin-bottom: 0;
+  }
+
+  &__head {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 14px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid var(--t-border, #d1dae6);
+
+    h3 {
+      margin: 0;
+      font-size: 1.2rem;
+      color: var(--t-heading, #0f172a);
     }
 
-    .job-meta {
-      display: flex;
+    .proj-group-num {
+      display: inline-flex;
       align-items: center;
-      gap: 14px;
-      margin-top: auto;
+      justify-content: center;
+      min-width: 34px;
+      height: 30px;
+      padding: 0 8px;
+      border-radius: 6px;
+      font-family: "JetBrains Mono", ui-monospace, monospace;
+      font-size: 0.78rem;
+      font-weight: 600;
+      font-variant-numeric: tabular-nums;
+      background: var(--t-btn-bg, #1f2530);
+      color: var(--t-accent, #c9973f);
     }
+
+    .proj-group-meta {
+      margin-left: auto;
+      font-family: "JetBrains Mono", ui-monospace, monospace;
+      font-size: 0.74rem;
+      color: var(--t-muted, #64748b);
+    }
+  }
+}
+
+.stack-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(175px, 1fr));
+  gap: 10px;
+}
+
+.stack-chip {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  padding: 10px 13px;
+  border-radius: 8px;
+  background: var(--t-card, #ffffff);
+  border: 1px solid var(--t-border, #d1dae6);
+  text-decoration: none !important;
+  color: var(--t-heading, #0f172a);
+  transition: border-color 0.18s ease, color 0.18s ease;
+
+  &:hover {
+    border-color: rgba(201, 151, 63, 0.65);
+    color: var(--t-accent-text, #946a1f);
+  }
+
+  &__icon {
+    width: 28px;
+    height: 28px;
+    padding: 4px;
+    border-radius: 6px;
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+
+    svg {
+      width: 100%;
+      height: 100%;
+      display: block;
+    }
+  }
+
+  &__name {
+    font-size: 0.88rem;
+    font-weight: 500;
+    line-height: 1.2;
+    min-width: 0;
+  }
+}
+
+html[data-theme="midnight"] {
+  .stack-group__head h3 { color: #f1f5f9; }
+  .stack-group__head .proj-group-meta { color: #94a3b8; }
+
+  .stack-chip {
+    background: var(--t-card, #162030);
+    border-color: var(--t-border, #263449);
+    color: #e2e8f0;
+
+    &:hover {
+      border-color: rgba(229, 184, 105, 0.65);
+      color: #e5b869;
+    }
+
+    &__icon {
+      background: #f1f5f9;
+      border-color: #cbd5e1;
+    }
+  }
+}
+
+// --------------------------------------------------------------------------
+// 21. Balanced 6-logo Universities Strip (replaces 4+2 blazing white boxes)
+// --------------------------------------------------------------------------
+
+.uni-logo-strip {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.uni-tile {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  padding: 14px 10px 12px;
+  border-radius: 8px;
+  background: var(--t-card, #ffffff);
+  border: 1px solid var(--t-border, #d1dae6);
+  text-decoration: none !important;
+  color: var(--t-muted, #64748b);
+  transition: border-color 0.18s ease, color 0.18s ease;
+
+  &:hover {
+    border-color: rgba(201, 151, 63, 0.65);
+    color: var(--t-accent-text, #946a1f);
+  }
+
+  &__img {
+    width: 68px;
+    height: 68px;
+    padding: 8px;
+    border-radius: 8px;
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    img {
+      max-width: 100%;
+      max-height: 100%;
+      width: auto;
+      height: auto;
+      object-fit: contain;
+    }
+  }
+
+  &__name {
+    font-family: "JetBrains Mono", ui-monospace, monospace;
+    font-size: 0.72rem;
+    font-weight: 500;
+    letter-spacing: 0.02em;
+    text-align: center;
+  }
+}
+
+html[data-theme="midnight"] .uni-tile {
+  background: var(--t-card, #162030);
+  border-color: var(--t-border, #263449);
+  color: #cbd5e1;
+
+  &:hover {
+    border-color: rgba(229, 184, 105, 0.65);
+    color: #e5b869;
+  }
+
+  &__img {
+    background: #eef2f6;
+    border-color: #cbd5e1;
+  }
+}
+
+@media (max-width: 900px) {
+  .uni-logo-strip {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 520px) {
+  .uni-logo-strip {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+// --------------------------------------------------------------------------
+// 22. Modern Editorial CV Polish (/academy/cv/ & /business/cv/)
+// Keeps distinct print-friendly CV identity while fixing floats, collisions & dark mode.
+// --------------------------------------------------------------------------
+
+.cv-page {
+  #page-wrap {
+    max-width: 860px !important;
+    margin: 28px auto 64px !important;
+    padding: 40px 48px !important;
+    background: var(--t-card, #ffffff);
+    border: 1px solid var(--t-border, #d1dae6);
+    border-radius: 10px;
+    box-shadow: none;
+  }
+
+  #cv-export-actions {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    gap: 10px;
+    margin-bottom: 24px;
+    padding-bottom: 18px;
+    border-bottom: 1px solid var(--t-border, #e2e8f0);
+  }
+
+  #cv-download-word-btn {
+    margin: 0 !important;
+    padding: 7px 16px !important;
+    font-family: "JetBrains Mono", ui-monospace, monospace !important;
+    font-size: 0.76rem !important;
+    font-weight: 600 !important;
+    letter-spacing: 0.02em;
+    background: var(--t-card, #ffffff) !important;
+    color: var(--t-heading, #0f172a) !important;
+    border: 1px solid var(--t-border, #cbd5e1) !important;
+    border-radius: 6px !important;
+    transition: border-color 0.18s ease, color 0.18s ease;
+
+    &:hover {
+      background: var(--t-card, #ffffff) !important;
+      border-color: var(--t-accent, #c9973f) !important;
+      color: var(--t-accent-text, #946a1f) !important;
+    }
+  }
+
+  .fn {
+    font-size: 1.95rem !important;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    color: var(--t-heading, #0f172a) !important;
+    margin: 0 0 8px;
+  }
+
+  .cv-objective p {
+    font-family: "Inter", sans-serif !important;
+    font-style: normal !important;
+    font-size: 0.96rem;
+    line-height: 1.65;
+    color: var(--t-text-soft, #334155) !important;
+    text-align: left !important;
+    margin: 0 0 24px;
+  }
+
+  // Modern section headings (academic CV)
+  .cvh1 {
+    margin: 28px 0 14px !important;
+    padding: 0 0 6px !important;
+    font-family: "JetBrains Mono", ui-monospace, monospace !important;
+    font-size: 0.78rem !important;
+    font-weight: 700 !important;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--t-accent-text, #946a1f) !important;
+    border-bottom: 1px solid var(--t-border, #d1dae6) !important;
+  }
+
+  // Flex headings so dates NEVER collide with titles
+  h2 {
+    display: flex !important;
+    flex-wrap: wrap;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 4px 16px;
+    font-size: 1.04rem !important;
+    font-weight: 600;
+    color: var(--t-heading, #0f172a) !important;
+    margin: 0 0 4px !important;
+
+    span {
+      position: static !important;
+      font-family: "JetBrains Mono", ui-monospace, monospace !important;
+      font-style: normal !important;
+      font-size: 0.74rem !important;
+      font-weight: 500 !important;
+      color: var(--t-muted, #64748b) !important;
+      white-space: nowrap;
+    }
+  }
+
+  .element {
+    margin: 0 0 10px !important;
+    padding: 0 0 6px !important;
+    font-size: 0.92rem !important;
+    line-height: 1.55;
+    color: var(--t-text-soft, #334155);
+
+    strong {
+      color: var(--t-heading, #0f172a) !important;
+    }
+  }
+
+  .hang,
+  .hang-lg {
+    text-indent: -24px !important;
+    margin-left: 24px !important;
+  }
+
+  ul {
+    margin: 4px 0 18px 18px !important;
+    font-size: 0.92rem;
+    line-height: 1.6;
+    color: var(--t-text-soft, #334155);
+  }
+
+  .job {
+    margin: 0 0 20px 0 !important;
+    padding-bottom: 16px;
+    border-bottom: 1px dashed var(--t-border, #e2e8f0);
+
+    &:last-child {
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+  }
+
+  // Modern CSS Grid for business CV <dl> (replaces broken floats & fixed height:100px)
+  dl {
+    display: grid !important;
+    grid-template-columns: 150px minmax(0, 1fr);
+    column-gap: 28px;
+    row-gap: 24px;
+    margin: 0 !important;
+  }
+
+  dt {
+    float: none !important;
+    width: auto !important;
+    height: auto !important;
+    padding: 2px 18px 0 0 !important;
+    border-right: 1px solid var(--t-border, #d1dae6) !important;
+    text-align: right;
+    font-family: "JetBrains Mono", ui-monospace, monospace !important;
+    font-style: normal !important;
+    font-size: 0.74rem !important;
+    font-weight: 700 !important;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--t-accent-text, #946a1f) !important;
+  }
+
+  dd {
+    float: none !important;
+    width: auto !important;
+    margin: 0 !important;
+    font-size: 0.92rem;
+    line-height: 1.6;
+    color: var(--t-text-soft, #334155);
+
+    &.clear {
+      display: none !important;
+    }
+
+    strong,
+    div h2 {
+      color: var(--t-heading, #0f172a) !important;
+    }
+  }
+
+  .clear {
+    display: none !important;
+  }
+}
+
+html[data-theme="midnight"] .cv-page {
+  #page-wrap {
+    background: var(--t-card, #111b2b) !important;
+    border-color: var(--t-border, #263449) !important;
+  }
+
+  #cv-download-word-btn {
+    background: var(--t-card, #162030) !important;
+    color: #e2e8f0 !important;
+    border-color: #334155 !important;
+
+    &:hover {
+      border-color: #e5b869 !important;
+      color: #e5b869 !important;
+    }
+  }
+
+  .fn,
+  h2,
+  .element strong,
+  dd strong,
+  dd div h2 {
+    color: #f8fafc !important;
+  }
+
+  .cvh1,
+  dt {
+    color: #e5b869 !important;
+  }
+
+  .cv-objective p,
+  .element,
+  ul,
+  dd {
+    color: #cbd5e1 !important;
+  }
+
+  h2 span {
+    color: #94a3b8 !important;
   }
 }
 
 @media (max-width: 720px) {
-  .jobs-root[data-jobs-style="flat-grid"] .job-container {
-    grid-template-columns: 1fr;
-  }
-}
-
-// --- Option 3: Icon Cards (original refined) ---
-.jobs-root[data-jobs-style="icon-cards"] {
-  .job-container {
-    display: grid !important;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 18px;
-  }
-
-  .job-card {
-    background: var(--t-card, #ffffff) !important;
-    border: 1px solid var(--t-border, #d1dae6) !important;
-    border-radius: 8px !important;
-
-    .job-num,
-    .job-cat { display: none; }
-
-    .job-card__link {
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      padding: 24px 18px;
-      text-align: center;
-      gap: 8px;
+  .cv-page {
+    #page-wrap {
+      padding: 24px 20px !important;
     }
 
-    .icon-style {
-      margin: 0 !important;
-      font-size: 2rem;
+    dl {
+      grid-template-columns: 1fr !important;
+      row-gap: 8px;
+    }
+
+    dt {
+      border-right: none !important;
+      border-bottom: 1px solid var(--t-border, #d1dae6);
+      padding: 12px 0 4px !important;
+      text-align: left !important;
     }
   }
 }
 
-@media (max-width: 820px) {
-  .jobs-root[data-jobs-style="icon-cards"] .job-container {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+@media print {
+  .cv-page #page-wrap {
+    border: none !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    background: #ffffff !important;
+    max-width: 100% !important;
   }
-}
-@media (max-width: 520px) {
-  .jobs-root[data-jobs-style="icon-cards"] .job-container {
-    grid-template-columns: 1fr;
-  }
-}
-
-// Temporary right-edge floating preview switcher
-.jobs-preview-dock {
-  position: fixed;
-  right: 16px;
-  top: 50%;
-  transform: translateY(-50%);
-  z-index: 1050;
-  display: flex;
-  flex-direction: column;
-  gap: 5px;
-  padding: 10px;
-  border-radius: 10px;
-  background: rgba(15, 23, 42, 0.92);
-  border: 1px solid rgba(148, 163, 184, 0.25);
-  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.28);
-  backdrop-filter: blur(8px);
-
-  &__title {
-    font-family: "JetBrains Mono", ui-monospace, monospace;
-    font-size: 0.62rem;
-    text-transform: uppercase;
-    letter-spacing: 0.08em;
-    color: #94a3b8;
-    text-align: center;
-    margin-bottom: 1px;
-  }
-
-  button {
-    appearance: none;
-    border: 1px solid rgba(148, 163, 184, 0.25);
-    background: rgba(30, 41, 59, 0.8);
-    color: #e2e8f0;
-    font-family: "Inter", sans-serif;
-    font-size: 0.72rem;
-    font-weight: 500;
-    padding: 5px 10px;
-    border-radius: 6px;
-    cursor: pointer;
-    white-space: nowrap;
-    transition: border-color 0.15s ease, background-color 0.15s ease, color 0.15s ease;
-
-    &:hover { border-color: #c9973f; color: #f8fafc; }
-    &.is-active {
-      background: #c9973f;
-      border-color: #c9973f;
-      color: #0f172a;
-      font-weight: 600;
-    }
-  }
-}
-
-@media (max-width: 640px) {
-  .jobs-preview-dock { display: none; }
 }

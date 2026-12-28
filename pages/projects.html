@@ -15,32 +15,25 @@ permalink: /business/projects
 <!-- Projects Content -->
 <section class="content-section content-section--alt">
   <div class="container">
-    <div class="section-header">
-      <h2>Portfolio</h2>
-      <p>A collection of projects demonstrating my skills in software development, web technologies, and problem-solving</p>
+    <div class="dir-header-row proj-page-header">
+      <h2 class="section-title">Portfolio</h2>
+      <span class="dir-count">{{ site.projects.size }} projects</span>
     </div>
 
-    <div class="grid-layout columns-auto">
-      {% for item in site.projects reversed %}
-      <div class="card-item">
-        <div class="card-content">
-          <span class="card-badge">{{ item.date | date: '%B %Y' }}</span>
-          <h3 class="card-title"><a href="{{ item.url | relative_url }}">{{ item.title }}</a></h3>
-          <p class="card-text">{{ item.description }}</p>
-          <div class="card-footer">
-            <div class="technologies-label">Technologies</div>
-            <div class="tech-icons">
-              {% for tech in item.technologies %}
-              <span class="tech" title="{{ tech.name }}">
-                {% if tech.fa %}
-                <i class="{{ tech.icon }}"></i>
-                {% else %}
-                {{ tech.icon }}
-                {% endif %}
-              </span>
-              {% endfor %}
-            </div>
-          </div>
+    {% assign sorted_projects = site.projects | sort: 'date' | reverse %}
+    {% assign by_year = sorted_projects | group_by_exp: "item", "item.date | date: '%Y'" %}
+
+    <div class="projects-group-root">
+      {% for grp in by_year %}
+      <div class="proj-era-group">
+        <div class="proj-group-head">
+          <span class="proj-group-num">{{ grp.name }}</span>
+          <span class="proj-group-meta">{{ grp.items.size }} project{% if grp.items.size != 1 %}s{% endif %}</span>
+        </div>
+        <div class="proj-flat-grid">
+          {% for item in grp.items %}
+            {% include project-flat-card.html item=item %}
+          {% endfor %}
         </div>
       </div>
       {% endfor %}

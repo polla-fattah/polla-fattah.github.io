@@ -5,7 +5,7 @@ organization: "Personal"
 description: "This webpage"
 date: 2022-01-15
 background: "/img/business/projects/personal.png"
-category: application # application, webapp, website,
+category: application
 my-role: "Supervisor"
 source: "https://github.com/polla-fattah/polla-fattah.github.io"
 technologies:

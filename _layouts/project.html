@@ -2,20 +2,24 @@
 layout: default
 ---
 
-{% capture hero_meta %}
-  <div class="meta-item"><i class="fas fa-calendar"></i> {{ page.date | date: '%B %d, %Y' }}</div>
-  {% if page.category %}
-  <div class="meta-item"><i class="fas fa-tag"></i> {{ page.category | capitalize }}</div>
-  {% endif %}
-  {% if page.organization %}
-  <div class="meta-item"><i class="fas fa-building"></i> {{ page.organization }}</div>
-  {% endif %}
-  {% if page.my-role %}
-  <div class="meta-item"><i class="fas fa-user"></i> {{ page.my-role }}</div>
-  {% endif %}
-  <div class="meta-item"><i class="fas fa-clock"></i> {% include read_time.html content=page.content %}</div>
-{% endcapture %}
-{% include entry-hero.html default_image="/img/heroes/projects.svg" meta_html=hero_meta %}
+{% assign proj_bg = page.background | default: '/img/heroes/projects.svg' %}
+<div class="hero hero--pub {% if page.background %}has-image{% else %}has-art{% endif %}"
+     style="--hero-image: url('{{ proj_bg }}')">
+  <div class="container">
+    <div class="hero-content">
+      <h1>{{ page.title }}</h1>
+      {% if page.organization and page.organization != "" %}
+      <p class="hero-byline">{{ page.organization }}</p>
+      {% endif %}
+      <p class="pub-meta-line">
+        {%- if page.date %}{{ page.date | date: '%B %Y' }}{% endif -%}
+        {%- if page.category and page.category != "" %} &middot; {{ page.category | upcase }}{% endif -%}
+        {%- if page.my-role and page.my-role != "" %} &middot; {{ page.my-role }}{% endif -%}
+        &middot; {% include read_time.html content=page.content %}
+      </p>
+    </div>
+  </div>
+</div>
 
 <div class="entry-content">
   <div class="container">

@@ -5,7 +5,7 @@ organization: "University of Salahaddin-Erbil, Software Engineering"
 description: "Creating Library Management System using C++."
 date: 2002-06-01
 background: "/img/business/projects/library.jpg"
-category: application # application, webapp, website, game
+category: application
 my-role: "Development Team Leader"
 source: "https://github.com/polla-fattah/Library"
 technologies:

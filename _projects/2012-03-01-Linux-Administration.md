@@ -5,7 +5,7 @@ organization: "7NetLayers"
 description: "Install and admin multiple Linux based servers for 7NetLayers company."
 date: 2012-03-01
 background: "/img/business/projects/library.jpg"
-category: application # application, webapp, website,
+category: application
 my-role: "IT Administrator"
 source: ""
 technologies:

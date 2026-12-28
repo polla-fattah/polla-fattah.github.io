@@ -5,7 +5,7 @@ organization: "7NetLayers"
 description: "Develop a video management web based system for 7NetLayers company."
 date: 2012-05-01
 background: "/img/business/projects/library.jpg"
-category: application # application, webapp, website,
+category: application
 my-role: "Developer"
 source: "https://github.com/polla-fattah/Web-Portal"
 technologies:

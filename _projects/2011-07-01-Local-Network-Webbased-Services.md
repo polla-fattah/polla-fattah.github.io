@@ -5,7 +5,7 @@ organization: "University of Salahaddin-Erbil, Electrical Engineering"
 description: "Design and manage an internal network infrastructure and website for Electrical Engineering Dept. at Salahaddin University-Erbil."
 date: 2011-07-01
 background: "/img/business/projects/library.jpg"
-category: application # application, webapp, website,
+category: application
 my-role: "Developer & IT"
 source: ""
 technologies:

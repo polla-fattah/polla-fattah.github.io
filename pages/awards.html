@@ -15,43 +15,46 @@ permalink: /academy/awards/
 <!-- Content Section -->
 <section class="content-section content-section--alt">
   <div class="container">
-    <div class="section-header">
-      <h2>Achievements &amp; Recognition</h2>
-      <p>
-        A collection of honors and awards received throughout my academic and professional journey,
-        recognizing contributions to education, research, and community service.
-      </p>
+    <div class="dir-header-row">
+      <h2 class="section-title">Achievements &amp; Recognition</h2>
+      <span class="dir-count">{{ site.awards.size }} records</span>
     </div>
 
-    <div class="grid-layout columns-auto">
-      {% for item in site.awards reversed %}
-      <div class="card-item">
-        <div class="card-content">
-          <div class="card-icon">
-            {% if item.title contains 'Grant' or item.title contains 'grant' %}
-              <i class="fas fa-hand-holding-usd"></i>
-            {% elsif item.title contains 'Scholarship' or item.title contains 'scholarship' %}
-              <i class="fas fa-graduation-cap"></i>
-            {% elsif item.title contains 'Certificate' or item.title contains 'certificate' %}
-              <i class="fas fa-certificate"></i>
-            {% elsif item.title contains 'Thanks' or item.title contains 'thanks' or item.title contains 'Appreciation' or item.title contains 'appreciation' %}
-              <i class="fas fa-handshake"></i>
-            {% else %}
-              <i class="fas fa-trophy"></i>
-            {% endif %}
+    <div class="dir-list awards-directory">
+      {% assign sorted_awards = site.awards | sort: 'date' | reverse %}
+      {% for item in sorted_awards %}
+      {% assign num = forloop.index %}
+      {% if num < 10 %}{% assign num_pad = "0" | append: num %}{% else %}{% assign num_pad = num %}{% endif %}
+      {% assign t_low = item.title | downcase %}
+      {% assign kind_mod = 'dir-row--letter' %}
+      {% assign kind_lbl = 'Letter' %}
+      {% if t_low contains 'grant' %}
+        {% assign kind_mod = 'dir-row--honor' %}
+        {% assign kind_lbl = 'Grant' %}
+      {% elsif t_low contains 'scholarship' %}
+        {% assign kind_mod = 'dir-row--honor' %}
+        {% assign kind_lbl = 'Scholarship' %}
+      {% elsif t_low contains 'ranked' or t_low contains 'excellence' %}
+        {% assign kind_mod = 'dir-row--honor' %}
+        {% assign kind_lbl = 'Honor' %}
+      {% elsif t_low contains 'certificate' %}
+        {% assign kind_mod = 'dir-row--honor' %}
+        {% assign kind_lbl = 'Certificate' %}
+      {% endif %}
+      <article class="dir-row {{ kind_mod }}">
+        <a href="{{ item.url | relative_url }}" class="dir-row__link">
+          <span class="dir-num">{{ num_pad }}</span>
+          <div class="dir-main">
+            <h3 class="dir-title">{{ item.title }}</h3>
+            {% if item.awardingBody %}<p class="dir-sub">{{ item.awardingBody }}</p>{% endif %}
+            {% if item.subtitle %}<p class="dir-desc">{{ item.subtitle }}</p>{% endif %}
           </div>
-          <h3 class="card-title"><a href="{{ item.url | relative_url }}">{{ item.title }}</a></h3>
-          {% if item.subtitle %}
-          <p class="card-text">{{ item.subtitle }}</p>
-          {% else %}
-          <p class="card-text">{{ item.excerpt | strip_html | truncatewords: 15 }}</p>
-          {% endif %}
-          <div class="card-footer card-footer--split">
-            <span class="card-date">{{ item.date | date: '%B %d, %Y' }}</span>
-            <span class="card-org">{{ item.awardingBody }}</span>
+          <div class="dir-meta">
+            <span class="dir-tag {% if kind_mod == 'dir-row--honor' %}dir-tag--honor{% else %}dir-tag--muted{% endif %}">{{ kind_lbl }}</span>
+            <span class="dir-date">{{ item.date | date: '%b %Y' }}</span>
           </div>
-        </div>
-      </div>
+        </a>
+      </article>
       {% endfor %}
     </div>
   </div>

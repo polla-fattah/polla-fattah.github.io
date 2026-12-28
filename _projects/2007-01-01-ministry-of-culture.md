@@ -5,7 +5,7 @@ organization: "Ministry of Culture, KRG"
 description: "Design and implement a website for Ministry of Culture"
 date: 2007-01-01
 background: "/img/business/projects/library.jpg"
-category: application # application, webapp, website,
+category: application
 my-role: "Developer"
 source: ""
 technologies:

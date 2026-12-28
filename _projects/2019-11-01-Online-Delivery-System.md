@@ -5,7 +5,7 @@ organization: "For FRM Delivery Services"
 description: "Manage a development team Create an application for facilitating online deliveries."
 date: 2019-11-01
 background: "/img/business/projects/library.jpg"
-category: application # application, webapp, website,
+category: application
 my-role: "Developer & and development team manager"
 source: "https://github.com/polla-fattah/FRM_Delivery"
 technologies:

@@ -5,7 +5,7 @@ organization: "TU Berlin"
 description: "Create a web-based interface for linux commands using GWT."
 date: 2004-10-01
 background: "/img/business/projects/library.jpg"
-category: application # application, webapp, website,
+category: application
 my-role: "Developer"
 source: ""
 technologies:

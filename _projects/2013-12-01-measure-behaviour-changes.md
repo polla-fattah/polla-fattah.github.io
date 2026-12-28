@@ -5,7 +5,7 @@ organization: "University of Nottingham"
 description: "Measure changes in behavior of users of public good simulation for researchers of economic school at the University of Nottingham using customized algorithm"
 date: 2013-12-01
 background: "/img/business/projects/library.jpg"
-category: application # application, webapp, website,
+category: application
 my-role: "Data Analyst"
 source: ""
 technologies:

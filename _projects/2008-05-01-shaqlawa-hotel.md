@@ -5,7 +5,7 @@ organization: "Shaqlawa Hotel"
 description: "Design web based database system for 'Shaqlawa Hotel'."
 date: 2008-05-01
 background: "/img/business/projects/library.jpg"
-category: application # application, webapp, website,
+category: application
 my-role: "Developer"
 source: ""
 technologies:

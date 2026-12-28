@@ -1,20 +1,17 @@
-<!-- Theme Toggle (Ghost Icons: sun = Cobalt Light, moon = Midnight Dark, knight = Classic) -->
+<!-- Theme Toggle (Ghost Icons: sun = Cobalt Light, moon = Midnight Dark) -->
 <div class="theme-toggle" role="group" aria-label="Theme mode">
-  <button type="button" class="theme-toggle__btn" data-set-theme="cobalt" aria-label="Light mode (Cobalt)" title="Light (Cobalt)">
+  <button type="button" class="theme-toggle__btn" data-set-theme="cobalt" aria-label="Light mode" title="Light mode">
     <i class="fas fa-sun"></i>
   </button>
-  <button type="button" class="theme-toggle__btn" data-set-theme="midnight" aria-label="Dark mode (Midnight)" title="Dark (Midnight)">
+  <button type="button" class="theme-toggle__btn" data-set-theme="midnight" aria-label="Dark mode" title="Dark mode">
     <i class="fas fa-moon"></i>
-  </button>
-  <button type="button" class="theme-toggle__btn" data-set-theme="classic" aria-label="Classic mode" title="Classic">
-    <i class="fas fa-chess-knight"></i>
   </button>
 </div>
 
 <script>
   (function () {
     var KEY = 'polla-theme';
-    var ALLOWED = { cobalt: true, midnight: true, classic: true };
+    var ALLOWED = { cobalt: true, midnight: true };
     var root = document.documentElement;
     var btns = document.querySelectorAll('[data-set-theme]');
 

@@ -5,7 +5,7 @@ organization: "Kurdish Chemists Syndicate"
 description: "Design and implement a website for Kurdish Chemists Syndicate."
 date: 2009-02-01
 background: "/img/business/projects/library.jpg"
-category: application # application, webapp, website,
+category: application
 my-role: "Developer"
 source: ""
 technologies:

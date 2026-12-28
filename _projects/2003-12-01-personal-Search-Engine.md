@@ -5,7 +5,7 @@ organization: "University of Salahaddin-Erbil, Software Engineering"
 description: "Creating Personal Search Engine using Java."
 date: 2003-12-01
 background: "/img/business/projects/search.jpg"
-category: application # application, webapp, website,
+category: application
 my-role: "Developer"
 source: "https://github.com/polla-fattah/SearchEngine"
 technologies:

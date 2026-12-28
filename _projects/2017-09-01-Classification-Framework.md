@@ -5,7 +5,7 @@ organization: "University of Nottingham"
 description: "Create a framework to compare different methods of classification."
 date: 2017-09-01
 background: "/img/business/projects/library.jpg"
-category: application # application, webapp, website,
+category: application
 my-role: "Data Analyst"
 source: "https://github.com/polla-fattah/RuleBased_Classification"
 technologies:

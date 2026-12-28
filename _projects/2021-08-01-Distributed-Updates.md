@@ -5,7 +5,7 @@ organization: "SmartGate"
 description: "A small system to distribute software updates using command line"
 date: 2021-08-01
 background: "/img/business/projects/commandline.jpg"
-category: Command line application # application, webapp, website,
+category: Command line application
 my-role: "Developer"
 source: ""
 technologies:

@@ -5,7 +5,7 @@ organization: "Ministry of Higher Education, KRG"
 description: "Design and implement a website for Ministry of Higher Education"
 date: 2007-04-01
 background: "/img/business/projects/library.jpg"
-category: application # application, webapp, website,
+category: application
 my-role: "Developer"
 source: ""
 technologies:

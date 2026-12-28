@@ -6,7 +6,7 @@ description: "Creating Dots-and-Boxes Game using Visual Basic."
 date: 2002-03-01
 finish-date: 2003
 background: "/img/business/jobs/business.jpg" # business.jpg academy.jpg
-category: game # application, webapp, website, game
+category: game
 my-role: "Developer"
 source: "https://github.com/polla-fattah/Dot-and-Box-The-Game"
 technologies:

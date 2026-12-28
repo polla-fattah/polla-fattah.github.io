@@ -5,7 +5,7 @@ organization: "Tishk International University"
 description: " Supervise a project for university staff management system"
 date: 2018-05-01
 background: "/img/business/projects/library.jpg"
-category: application # application, webapp, website,
+category: application
 my-role: "Supervisor"
 source: ""
 technologies:

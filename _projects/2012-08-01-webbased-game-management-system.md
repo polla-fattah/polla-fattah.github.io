@@ -5,7 +5,7 @@ organization: "7NetLayers"
 description: "Develop a game management web based system for 7NetLayers company."
 date: 2012-08-01
 background: "/img/business/projects/library.jpg"
-category: application # application, webapp, website,
+category: application
 my-role: "Developer"
 source: "https://github.com/polla-fattah/Game-Portal"
 technologies:

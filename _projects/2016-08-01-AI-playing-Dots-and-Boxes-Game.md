@@ -5,7 +5,7 @@ organization: "University of Nottingham"
 description: " Leading a team for creating an AI method for playing Dots-and-Boxes game."
 date: 2016-08-01
 background: "/img/business/projects/library.jpg"
-category: application # application, webapp, website,
+category: application
 my-role: "Developer"
 source: "https://github.com/polla-fattah/DotsBoxs"
 technologies:

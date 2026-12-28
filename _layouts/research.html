@@ -2,27 +2,26 @@
 layout: default
 ---
 
-{% capture hero_meta %}
-  <div class="meta-item"><i class="fas fa-calendar"></i> {{ page.date | date: '%B %d, %Y' }}</div>
-  {% if page.category %}
-  <div class="meta-item"><i class="fas fa-tag"></i> {{ page.category }}</div>
-  {% endif %}
-  {% if page.status %}
-  <div class="meta-item"><i class="fas fa-info-circle"></i> {{ page.status | capitalize }}</div>
-  {% endif %}
-  {% if page.project_url %}
-  <div class="meta-item">
-    <a href="{{ page.project_url }}" target="_blank" rel="noopener" style="color: inherit;"><i class="fas fa-external-link-alt"></i> Project Site</a>
+{% assign res_bg = page.background | default: '/img/heroes/research.svg' %}
+<div class="hero hero--pub {% if page.background %}has-image{% else %}has-art{% endif %}"
+     style="--hero-image: url('{{ res_bg }}')">
+  <div class="container">
+    <div class="hero-content">
+      <h1>{{ page.title }}</h1>
+      {% if page.subtitle and page.subtitle != "" %}
+      <p class="hero-byline">{{ page.subtitle }}</p>
+      {% endif %}
+      <p class="pub-meta-line">
+        {%- if page.date %}{{ page.date | date: '%B %Y' }}{% endif -%}
+        {%- if page.category and page.category != "" %} &middot; {{ page.category }}{% endif -%}
+        {%- if page.status and page.status != "" %} &middot; {{ page.status | capitalize }}{% endif -%}
+        {%- if page.project_url %} &middot; <a href="{{ page.project_url }}" target="_blank" rel="noopener">Project Site &#8599;</a>{% endif -%}
+        {%- if page.simulator_url %} &middot; <a href="{{ page.simulator_url }}" target="_blank" rel="noopener">Live Simulator &#8599;</a>{% endif -%}
+        &middot; {% include read_time.html content=page.content %}
+      </p>
+    </div>
   </div>
-  {% endif %}
-  {% if page.simulator_url %}
-  <div class="meta-item">
-    <a href="{{ page.simulator_url }}" target="_blank" rel="noopener" style="color: inherit;"><i class="fas fa-play-circle"></i> Live Simulator</a>
-  </div>
-  {% endif %}
-  <div class="meta-item"><i class="fas fa-clock"></i> {% include read_time.html content=page.content %}</div>
-{% endcapture %}
-{% include entry-hero.html default_image="/img/heroes/research.svg" meta_html=hero_meta %}
+</div>
 
 <div class="entry-content">
   <div class="container">

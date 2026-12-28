@@ -1,51 +1,39 @@
 ---
 layout: default
-title: Development Skills
-background: '/img/backgrounds/developer-bg.jpg'
+title: Technical Stack
 permalink: /developer/
-
 ---
 
-<div class="hero has-art" style="--hero-image: url('/img/heroes/developer.svg')">
-  <div class="container">
-    <div class="hero-content">
-      <h1>{{ page.title }}</h1>
-      <p class="hero-subtitle">Crafting digital solutions with cutting-edge technologies and innovative approaches</p>
-    </div>
+<!-- Hero Section -->
+<section class="hero has-art" style="--hero-image: url('/img/heroes/developer.svg')">
+  <div class="hero-content">
+    <h1>Technical Stack</h1>
+    <p class="hero-subtitle">Languages, frameworks, databases, and tools across research and software engineering</p>
   </div>
-</div>
+</section>
 
-<div class="content-section">
+<!-- Content Section -->
+<section class="content-section content-section--alt">
   <div class="container">
-
     {% for skillSet in site.data.developerSkills %}
-    <div class="skills-section">
-      <h2 class="section-title">{{ skillSet.skillHead }}</h2>
-      <div class="skill-tiles">
+    {% assign num = forloop.index %}
+    {% if num < 10 %}{% assign num_pad = "0" | append: num %}{% else %}{% assign num_pad = num %}{% endif %}
+    <div class="stack-group">
+      <div class="proj-group-head stack-group__head">
+        <span class="proj-group-num">{{ num_pad }}</span>
+        <h3>{{ skillSet.skillHead }}</h3>
+        <span class="proj-group-meta">{{ skillSet.skills.size }} tools</span>
+      </div>
+
+      <div class="stack-grid">
         {% for skill in skillSet.skills %}
-        <div class="skill-tile" tabindex="0" role="img" aria-label="{{ skill.name | escape }}" data-skill-name="{{ skill.name | escape }}" onmouseover="showSkillName(this.dataset.skillName)" onmouseout="hideSkillName()" onfocus="showSkillName(this.dataset.skillName)" onblur="hideSkillName()">
-          {{ skill.icon }}
-        </div>
+        <a class="stack-chip" href="{{ skill.link }}" target="_blank" rel="noopener">
+          <span class="stack-chip__icon" aria-hidden="true">{{ skill.icon }}</span>
+          <span class="stack-chip__name">{{ skill.name }}</span>
+        </a>
         {% endfor %}
       </div>
     </div>
     {% endfor %}
-
-    <div class="skillName" id="skillName"></div>
   </div>
-</div>
-
-<script>
-  function showSkillName(skillName) {
-    const skillNameElement = document.getElementById("skillName");
-    if (skillNameElement) {
-      skillNameElement.textContent = skillName;
-    }
-  }
-  function hideSkillName() {
-    const skillNameElement = document.getElementById("skillName");
-    if (skillNameElement) {
-      skillNameElement.textContent = "";
-    }
-  }
-</script>
+</section>
