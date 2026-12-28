@@ -662,6 +662,66 @@ html[data-theme="midnight"] {
   }
 }
 
+// --------------------------------------------------------------------------
+// 7. Clean Publication Cards (locked in)
+// --------------------------------------------------------------------------
+
+.pub-card {
+  box-shadow: none !important;
+  border-radius: 8px;
+  padding: 22px 24px;
+  border: 1px solid var(--t-border, #e9ecef);
+  transition: border-color 0.2s ease, transform 0.2s ease;
+
+  &::before { display: none !important; }
+  .pub-icon { display: none !important; }
+
+  .pub-head { margin-bottom: 12px; }
+  h3 { font-size: 1.06rem; }
+
+  .pub-meta {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px 10px;
+  }
+
+  .pub-meta .pub-project-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    padding: 2px 9px;
+    border-radius: 4px;
+    font-size: 0.72rem;
+    text-decoration: none;
+  }
+
+  .pub-meta .pub-pdf {
+    margin-left: auto;
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    padding: 3px 9px;
+    border-radius: 5px;
+    border: 1px solid var(--t-border, #d1dae6);
+    background: var(--t-card-subtle, #f8fafc);
+    font-size: 0.70rem;
+    text-decoration: none;
+
+    &:hover {
+      border-color: var(--t-accent, #c9973f);
+      background: var(--t-accent-soft, rgba(201, 151, 63, 0.12));
+      color: var(--t-accent-text, #946a1f);
+    }
+  }
+
+  &:hover {
+    border-color: var(--t-accent, #c9973f);
+    transform: translateY(-2px);
+    box-shadow: var(--t-shadow-sm, 0 2px 6px rgba(0, 0, 0, 0.06)) !important;
+  }
+}
+
 @media print {
   .theme-toggle {
     display: none !important;

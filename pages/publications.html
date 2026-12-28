@@ -31,26 +31,23 @@ permalink: /academy/publications/
             {% if publication.authors %}
             <p class="pub-authors">{% include author-list.html authors=publication.authors %}</p>
             {% endif %}
-            {% assign pub_researches = "" | split: "" %}
-            {% for r in site.researches %}
-              {% assign r_slug = r.path | split: "/" | last | split: "." | first %}
-              {% if publication.research_projects contains r_slug or r.publications contains publication.name %}
-                {% assign pub_researches = pub_researches | push: r %}
-              {% endif %}
-            {% endfor %}
-            {% if pub_researches.size > 0 %}
-            <div class="pub-projects">
-              {% for r in pub_researches %}
-              <a class="pub-project-link" href="{{ r.url | relative_url }}" title="Research project: {{ r.title }}">
-                <i class="fas fa-flask"></i> {{ r.title }}
-              </a>
-              {% endfor %}
-            </div>
-            {% endif %}
           </div>
         </div>
+        {% assign pub_researches = "" | split: "" %}
+        {% for r in site.researches %}
+          {% assign r_slug = r.path | split: "/" | last | split: "." | first %}
+          {% if publication.research_projects contains r_slug or r.publications contains publication.name %}
+            {% assign pub_researches = pub_researches | push: r %}
+          {% endif %}
+        {% endfor %}
         <div class="pub-meta">
-          <span class="pub-type">{{ publication.type }}</span>
+          {% if pub_researches.size > 0 %}
+            {% for r in pub_researches %}
+            <a class="pub-project-link" href="{{ r.url | relative_url }}" title="Research project: {{ r.title }}">
+              <i class="fas fa-flask"></i> {{ r.title }}
+            </a>
+            {% endfor %}
+          {% endif %}
           <span>{{ publication.date | date: '%B %d, %Y' }}</span>
           {% if publication.pdf %}
           <a class="pub-pdf" href="{{ publication.pdf | relative_url }}" target="_blank" rel="noopener" title="Download PDF"><i class="fas fa-file-pdf"></i> PDF</a>
