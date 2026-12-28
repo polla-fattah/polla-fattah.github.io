@@ -9,6 +9,7 @@
 {% if include.type == "student" %}
   {% assign sid = page.name | default: page.slug %}
 
+  {% unless include.skip_researches %}
   {%- comment -%} Collect related researches (forward + reverse) {%- endcomment -%}
   {% assign rel_researches = "" | split: "" %}
   {% for r in site.researches %}
@@ -37,6 +38,7 @@
     </div>
   </div>
   {% endif %}
+  {% endunless %}
 
   {%- comment -%} Collect related publications (forward + reverse) {%- endcomment -%}
   {% assign rel_pubs = "" | split: "" %}

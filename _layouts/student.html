@@ -2,33 +2,80 @@
 layout: default
 ---
 
-{% capture hero_meta %}
-  <div class="meta-item"><i class="fas fa-graduation-cap"></i> {{ page.level }}</div>
-  {% if page.subject %}
-  <div class="meta-item"><i class="fas fa-book"></i> {{ page.subject }}</div>
+{% assign stu_bg = page.background | default: '/img/heroes/students.svg' %}
+{% assign uni_low = page.university | default: '' | downcase %}
+{% assign uni_mod = '' %}
+{% if uni_low contains 'kurdistan' or uni_low contains 'ukh' %}
+  {% assign uni_mod = 'student-uni--ukh' %}
+{% elsif uni_low contains 'salahaddin' or uni_low contains 'sue' %}
+  {% assign uni_mod = 'student-uni--sue' %}
+{% endif %}
+
+{% assign sid = page.name | default: page.slug %}
+{% assign rel_researches = "" | split: "" %}
+{% for r in site.researches %}
+  {% assign r_slug = r.path | split: "/" | last | split: "." | first %}
+  {% if page.research_projects contains r_slug or r.students contains sid %}
+    {% assign rel_researches = rel_researches | push: r %}
   {% endif %}
-  <div class="meta-item"><i class="fas fa-calendar"></i> {{ page.start_date }} - {{ page.end_date }}</div>
-{% endcapture %}
-{% include entry-hero.html default_image="/img/heroes/students.svg" byline_html=page.university show_subtitle=false meta_html=hero_meta %}
+{% endfor %}
 
-<div class="entry-content entry-content--justify">
+<div class="hero hero--student {% if page.background %}has-image{% else %}has-art{% endif %}"
+     style="--hero-image: url('{{ stu_bg }}')">
   <div class="container">
-    <h2 class="section-heading">Student Information</h2>
+    <div class="hero-content">
+      <h1>{{ page.title }}</h1>
+      {% if page.university and page.university != "" %}
+      <p class="hero-byline {{ uni_mod }}">{{ page.university }}</p>
+      {% endif %}
+      <p class="pub-meta-line">
+        {%- if page.level and page.level != "" %}{{ page.level }}{% endif -%}
+        {%- if page.subject and page.subject != "" %} &middot; {{ page.subject }}{% endif -%}
+        {%- if page.start_date %} &middot; {{ page.start_date }}{% if page.end_date %}–{{ page.end_date }}{% endif %}{% endif -%}
+        {%- if page.status and page.status != "" %} &middot; {{ page.status }}{% endif -%}
+      </p>
+    </div>
+  </div>
+</div>
 
-    <ul class="info-list">
-      <li><i class="fas fa-user"></i><strong>Name:</strong> {{ page.title }}</li>
-      <li><i class="fas fa-graduation-cap"></i><strong>Level:</strong> {{ page.level }}</li>
-      <li><i class="fas fa-university"></i><strong>University:</strong> {{ page.university }}</li>
-      <li><i class="fas fa-book"></i><strong>Subject:</strong> {{ page.subject }}</li>
-      <li><i class="fas fa-search"></i><strong>Research Area:</strong> {{ page.research_area }}</li>
-      <li><i class="fas fa-info-circle"></i><strong>Status:</strong> {{ page.status }}</li>
-      <li><i class="fas fa-user-tie"></i><strong>Supervisor:</strong> {{ page.supervisor }}</li>
-      <li><i class="fas fa-calendar"></i><strong>Duration:</strong> {{ page.start_date }} - {{ page.end_date }}</li>
-    </ul>
+<div class="entry-content entry-content--justify student-detail">
+  <div class="container">
+    {% assign show_supervisor = false %}
+    {% if page.supervisor and page.supervisor != "" %}
+      {% assign sup_low = page.supervisor | downcase %}
+      {% unless sup_low contains "polla" %}
+        {% assign show_supervisor = true %}
+      {% endunless %}
+    {% endif %}
+
+    {% if rel_researches.size > 0 or page.research_area or show_supervisor %}
+    <div class="student-meta-strip">
+      {% if rel_researches.size > 0 %}
+      <div class="student-meta-strip__item">
+        <span class="student-meta-strip__label">{% if rel_researches.size == 1 %}Research Project{% else %}Research Projects{% endif %}</span>
+        <span class="student-meta-strip__value">
+          {% for r in rel_researches %}<a href="{{ r.url | relative_url }}">{{ r.title }}</a>{% unless forloop.last %}, {% endunless %}{% endfor %}
+        </span>
+      </div>
+      {% elsif page.research_area and page.research_area != "" %}
+      <div class="student-meta-strip__item">
+        <span class="student-meta-strip__label">Research Area</span>
+        <span class="student-meta-strip__value">{{ page.research_area }}</span>
+      </div>
+      {% endif %}
+
+      {% if show_supervisor %}
+      <div class="student-meta-strip__item">
+        <span class="student-meta-strip__label">Supervisor</span>
+        <span class="student-meta-strip__value">{{ page.supervisor }}</span>
+      </div>
+      {% endif %}
+    </div>
+    {% endif %}
 
     {{ content }}
 
-    {% include related-academic.html type="student" %}
+    {% include related-academic.html type="student" skip_researches=true %}
   </div>
 </div>
 

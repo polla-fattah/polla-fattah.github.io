@@ -1422,3 +1422,207 @@ html[data-theme="midnight"] .students-grid .student-card {
     gap: 12px;
   }
 }
+
+// --------------------------------------------------------------------------
+// 13. Individual Student Detail Page (calm hero + linked project strip)
+// --------------------------------------------------------------------------
+
+.hero.hero--student {
+  .hero-byline.student-uni--ukh {
+    color: #2b5c8a !important;
+  }
+
+  .hero-byline.student-uni--sue {
+    color: #7a263a !important;
+  }
+}
+
+html[data-theme="midnight"] .hero.hero--student {
+  .hero-byline.student-uni--ukh {
+    color: #8ab8e6 !important;
+  }
+
+  .hero-byline.student-uni--sue {
+    color: #d47a8e !important;
+  }
+}
+
+.student-meta-strip {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 28px;
+  margin-bottom: 28px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--t-border, #d1dae6);
+
+  &__item {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+  }
+
+  &__label {
+    font-family: "JetBrains Mono", ui-monospace, monospace;
+    font-size: 0.70rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--t-muted, #64748b);
+  }
+
+  &__value {
+    font-size: 0.96rem;
+    color: var(--t-heading, #0f172a);
+    line-height: 1.45;
+
+    a {
+      color: var(--t-link, #2c4a6e);
+      font-weight: 500;
+      text-decoration: none;
+      border-bottom: 1px solid transparent;
+      transition: color 0.2s ease, border-color 0.2s ease;
+
+      &:hover {
+        color: var(--t-accent-text, #946a1f);
+        border-bottom-color: var(--t-accent, #c9973f);
+      }
+    }
+  }
+}
+
+html[data-theme="midnight"] .student-meta-strip__value a {
+  color: var(--t-hero-fg, #e2e8f0);
+
+  &:hover {
+    color: var(--t-accent, #d4a654);
+    border-bottom-color: var(--t-accent, #d4a654);
+  }
+}
+
+.student-detail .related-section {
+  margin-top: 32px;
+  padding-top: 0;
+  border-top: none !important;
+
+  > h2 {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    font-size: 1.15rem;
+    margin-top: 0;
+    margin-bottom: 4px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid var(--t-border, #d1dae6);
+
+    i,
+    svg {
+      margin-right: 0;
+      font-size: 0.96rem;
+      color: var(--t-accent-text, #946a1f);
+      flex-shrink: 0;
+    }
+  }
+
+  .pub-list {
+    display: flex;
+    flex-direction: column;
+    gap: 0 !important;
+  }
+
+  .pub-card {
+    background: transparent !important;
+    border: none !important;
+    border-bottom: 1px solid var(--t-border, #d1dae6) !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+    padding: 18px 2px !important;
+    transform: none !important;
+
+    &:last-child {
+      border-bottom: none !important;
+    }
+
+    &:hover {
+      border-color: var(--t-border, #d1dae6) !important;
+      box-shadow: none !important;
+    }
+  }
+
+  .pub-head {
+    gap: 0;
+
+    h3 {
+      font-size: 1.02rem;
+      line-height: 1.38;
+      margin: 0 0 6px;
+      padding-bottom: 0 !important;
+      border-bottom: none !important;
+
+      a {
+        color: var(--t-heading, #0f172a) !important;
+        text-decoration: none;
+        transition: color 0.2s ease;
+
+        &:hover {
+          color: var(--t-accent-text, #946a1f) !important;
+        }
+      }
+    }
+  }
+
+  .pub-icon {
+    display: none !important;
+  }
+
+  .pub-authors {
+    font-size: 0.88rem;
+    font-style: italic;
+    color: var(--t-text-soft, #334155);
+    margin: 0 0 6px;
+  }
+
+  .pub-date {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    font-family: "JetBrains Mono", ui-monospace, monospace;
+    font-size: 0.76rem;
+    color: var(--t-muted, #64748b);
+    margin: 0;
+
+    i,
+    svg {
+      margin-right: 0 !important;
+      font-size: 0.72rem;
+    }
+  }
+
+  .pub-tag {
+    display: inline-block;
+    margin-top: 8px;
+    padding: 2px 8px !important;
+    border-radius: 4px !important;
+    background: transparent !important;
+    border: 1px solid var(--t-border, #d1dae6) !important;
+    font-family: "JetBrains Mono", ui-monospace, monospace;
+    font-size: 0.68rem !important;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: var(--t-muted, #64748b) !important;
+  }
+}
+
+html[data-theme="midnight"] .student-detail .related-section {
+  .pub-head h3 a {
+    color: var(--t-hero-fg, #f1f5f9) !important;
+
+    &:hover {
+      color: var(--t-accent, #d4a654) !important;
+    }
+  }
+
+  .pub-authors {
+    color: #cbd5e1;
+  }
+}
