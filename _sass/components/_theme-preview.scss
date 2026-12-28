@@ -1943,3 +1943,346 @@ html[data-theme="midnight"] #mainNav.is-visible {
     margin: 16px 0 14px !important;
   }
 }
+
+// --------------------------------------------------------------------------
+// TEMP: Jobs Page Redesign & Preview Options (Directory / Flat Grid / Icon Cards)
+// Remove unused variants & floating dock once Dr. Polla locks a choice.
+// --------------------------------------------------------------------------
+
+.jobs-header-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  margin: 34px 0 18px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--t-border, #d1dae6);
+
+  .section-title {
+    margin: 0 !important;
+    padding: 0 !important;
+    font-size: 1.5rem;
+
+    &::after { display: none !important; }
+  }
+}
+
+.jobs-tabs {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 3px;
+  border-radius: 7px;
+  border: 1px solid var(--t-border, #d1dae6);
+  background: var(--t-card, #ffffff);
+
+  .jobs-tab {
+    appearance: none;
+    border: none;
+    background: transparent;
+    color: var(--t-muted, #64748b);
+    font-family: "JetBrains Mono", ui-monospace, monospace;
+    font-size: 0.74rem;
+    font-weight: 500;
+    padding: 6px 14px;
+    border-radius: 5px;
+    cursor: pointer;
+    outline: none !important;
+    transition: color 0.15s ease, background-color 0.15s ease;
+
+    &:hover {
+      color: var(--t-heading, #0f172a);
+    }
+
+    &.is-active {
+      background: rgba(201, 151, 63, 0.16);
+      color: var(--t-accent-text, #946a1f);
+      font-weight: 600;
+    }
+  }
+}
+
+html[data-theme="midnight"] .jobs-tabs {
+  background: rgba(15, 23, 42, 0.65);
+  border-color: rgba(148, 163, 184, 0.22);
+
+  .jobs-tab {
+    color: #94a3b8;
+    &:hover { color: #f1f5f9; }
+    &.is-active {
+      background: rgba(201, 151, 63, 0.20);
+      color: #e5b869;
+    }
+  }
+}
+
+// Shared clean resets inside .jobs-root
+.jobs-root {
+  .job-card {
+    margin: 0 !important;
+    min-width: 0 !important;
+    max-width: none !important;
+    min-height: 0 !important;
+    padding: 0 !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+    transform: none !important;
+
+    .job-card__link {
+      text-decoration: none !important;
+      color: inherit;
+    }
+
+    .post-title {
+      margin: 0;
+      font-size: 1.04rem;
+      line-height: 1.35;
+      color: var(--t-heading, #0f172a) !important;
+      transition: color 0.18s ease;
+    }
+
+    .job-org {
+      margin: 2px 0 0;
+      font-size: 0.85rem;
+      color: var(--t-muted, #64748b);
+    }
+
+    .job-num {
+      font-family: "JetBrains Mono", ui-monospace, monospace;
+      font-size: 0.78rem;
+      font-weight: 600;
+      font-variant-numeric: tabular-nums;
+      color: var(--t-muted, #64748b);
+    }
+
+    .job-cat {
+      font-family: "JetBrains Mono", ui-monospace, monospace;
+      font-size: 0.68rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+
+    .job-years {
+      font-family: "JetBrains Mono", ui-monospace, monospace;
+      font-size: 0.76rem;
+      font-variant-numeric: tabular-nums;
+      color: var(--t-muted, #64748b);
+    }
+
+    &.academy .job-cat { color: #2b5c8a; }
+    &.business .job-cat { color: #247864; }
+
+    &:hover .post-title {
+      color: var(--t-accent-text, #946a1f) !important;
+    }
+  }
+}
+
+html[data-theme="midnight"] .jobs-root .job-card {
+  .post-title { color: #f1f5f9 !important; }
+  .job-org, .job-years, .job-num { color: #94a3b8; }
+  &.academy .job-cat { color: #8ab8e6; }
+  &.business .job-cat { color: #67c7ae; }
+  &:hover .post-title { color: #e5b869 !important; }
+}
+
+// --- Option 1: Directory List (default, matches Students) ---
+.jobs-root[data-jobs-style="directory"] {
+  .job-container {
+    display: flex;
+    flex-direction: column;
+    max-width: 880px;
+  }
+
+  .job-card {
+    background: transparent !important;
+    border: none !important;
+    border-bottom: 1px solid var(--t-border, #d1dae6) !important;
+    border-left: 3px solid transparent !important;
+
+    &.academy { border-left-color: rgba(43, 92, 138, 0.55) !important; }
+    &.business { border-left-color: rgba(36, 120, 100, 0.55) !important; }
+
+    &:hover {
+      background: transparent !important;
+    }
+
+    .icon-style { display: none; }
+
+    .job-card__link {
+      display: grid;
+      grid-template-columns: 38px minmax(0, 1fr) auto;
+      column-gap: 18px;
+      align-items: center;
+      padding: 16px 14px;
+      text-align: left;
+    }
+
+    .job-meta {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      gap: 3px;
+      white-space: nowrap;
+    }
+  }
+}
+
+@media (max-width: 600px) {
+  .jobs-root[data-jobs-style="directory"] .job-card {
+    .job-card__link {
+      grid-template-columns: 30px minmax(0, 1fr);
+      row-gap: 6px;
+    }
+    .job-meta {
+      grid-column: 2;
+      flex-direction: row;
+      align-items: center;
+      gap: 12px;
+    }
+  }
+}
+
+// --- Option 2: Flat Grid (matches Research) ---
+.jobs-root[data-jobs-style="flat-grid"] {
+  .job-container {
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+  }
+
+  .job-card {
+    background: var(--t-card, #ffffff) !important;
+    border: 1px solid var(--t-border, #d1dae6) !important;
+    border-radius: 8px !important;
+
+    &:hover {
+      border-color: rgba(201, 151, 63, 0.6) !important;
+    }
+
+    .icon-style,
+    .job-num { display: none; }
+
+    .job-card__link {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      padding: 20px 22px;
+      text-align: left;
+      gap: 10px;
+    }
+
+    .job-meta {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      margin-top: auto;
+    }
+  }
+}
+
+@media (max-width: 720px) {
+  .jobs-root[data-jobs-style="flat-grid"] .job-container {
+    grid-template-columns: 1fr;
+  }
+}
+
+// --- Option 3: Icon Cards (original refined) ---
+.jobs-root[data-jobs-style="icon-cards"] {
+  .job-container {
+    display: grid !important;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+  }
+
+  .job-card {
+    background: var(--t-card, #ffffff) !important;
+    border: 1px solid var(--t-border, #d1dae6) !important;
+    border-radius: 8px !important;
+
+    .job-num,
+    .job-cat { display: none; }
+
+    .job-card__link {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 24px 18px;
+      text-align: center;
+      gap: 8px;
+    }
+
+    .icon-style {
+      margin: 0 !important;
+      font-size: 2rem;
+    }
+  }
+}
+
+@media (max-width: 820px) {
+  .jobs-root[data-jobs-style="icon-cards"] .job-container {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 520px) {
+  .jobs-root[data-jobs-style="icon-cards"] .job-container {
+    grid-template-columns: 1fr;
+  }
+}
+
+// Temporary right-edge floating preview switcher
+.jobs-preview-dock {
+  position: fixed;
+  right: 16px;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 1050;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  padding: 10px;
+  border-radius: 10px;
+  background: rgba(15, 23, 42, 0.92);
+  border: 1px solid rgba(148, 163, 184, 0.25);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.28);
+  backdrop-filter: blur(8px);
+
+  &__title {
+    font-family: "JetBrains Mono", ui-monospace, monospace;
+    font-size: 0.62rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: #94a3b8;
+    text-align: center;
+    margin-bottom: 1px;
+  }
+
+  button {
+    appearance: none;
+    border: 1px solid rgba(148, 163, 184, 0.25);
+    background: rgba(30, 41, 59, 0.8);
+    color: #e2e8f0;
+    font-family: "Inter", sans-serif;
+    font-size: 0.72rem;
+    font-weight: 500;
+    padding: 5px 10px;
+    border-radius: 6px;
+    cursor: pointer;
+    white-space: nowrap;
+    transition: border-color 0.15s ease, background-color 0.15s ease, color 0.15s ease;
+
+    &:hover { border-color: #c9973f; color: #f8fafc; }
+    &.is-active {
+      background: #c9973f;
+      border-color: #c9973f;
+      color: #0f172a;
+      font-weight: 600;
+    }
+  }
+}
+
+@media (max-width: 640px) {
+  .jobs-preview-dock { display: none; }
+}

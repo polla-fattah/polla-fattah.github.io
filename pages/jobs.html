@@ -31,37 +31,47 @@ permalink: /jobs/
       </p>
     </div>
 
-    <h2 id="jobsTitle" class="section-title">All Jobs</h2>
-    <div class="filter-container">
-      <button class="filter-button" id="academy" onClick="filterSelection('academy')" title="Academic jobs"><i class="fas fa-user-graduate"></i></button>
-      <button class="filter-button is-active" id="all" onClick="filterSelection('all')" title="All jobs"><i class="fas fa-user"></i></button>
-      <button class="filter-button" id="business" onClick="filterSelection('business')" title="Business jobs"><i class="fas fa-user-tie"></i></button>
+    <div class="jobs-header-row">
+      <h2 id="jobsTitle" class="section-title">All Jobs</h2>
+      <div class="jobs-tabs" role="tablist" aria-label="Filter jobs by category">
+        <button type="button" class="jobs-tab is-active" id="all" onClick="filterSelection('all')">All</button>
+        <button type="button" class="jobs-tab" id="academy" onClick="filterSelection('academy')">Academy</button>
+        <button type="button" class="jobs-tab" id="business" onClick="filterSelection('business')">Business</button>
+      </div>
     </div>
 
-    <div class="job-container">
-      {% for item in site.jobs reversed %}
-      <article class="job-card post-preview {{ item.category }}">
-        <a href="{{ item.url | relative_url }}">
-          <div class="icon-style">
-            {% if item.category == 'academy' %}
-            <i class="fas fa-user-graduate"></i>
-            {% else %}
-            <i class="fas fa-user-tie"></i>
-            {% endif %}
-          </div>
-          <h2 class="post-title">{{ item.title }}</h2>
-          <h3 class="post-subtitle">At {{ item.organization-short }}</h3>
-          <h3 class="post-subtitle">
-            From {{ item.start_date }}
-            {% if item.end_date == 'Now' %}till{% else %}to{% endif %}
-            {{ item.end_date }}
-          </h3>
-        </a>
-      </article>
-      {% endfor %}
+    <div id="jobsRoot" class="jobs-root" data-jobs-style="directory">
+      <div class="job-container">
+        {% for item in site.jobs reversed %}
+        {% assign num = forloop.index %}
+        {% if num < 10 %}{% assign num_pad = "0" | append: num %}{% else %}{% assign num_pad = num %}{% endif %}
+        <article class="job-card post-preview {{ item.category }}">
+          <a href="{{ item.url | relative_url }}" class="job-card__link">
+            <span class="job-num">{{ num_pad }}</span>
+            <div class="icon-style">
+              {% if item.category == 'academy' %}
+              <i class="fas fa-user-graduate"></i>
+              {% else %}
+              <i class="fas fa-user-tie"></i>
+              {% endif %}
+            </div>
+            <div class="job-main">
+              <h3 class="post-title">{{ item.title }}</h3>
+              <p class="job-org">{{ item.organization-short }}</p>
+            </div>
+            <div class="job-meta">
+              <span class="job-cat">{% if item.category == 'academy' %}Academic{% else %}Business{% endif %}</span>
+              <span class="job-years">{{ item.start_date }}–{% if item.end_date == 'Now' %}Present{% else %}{{ item.end_date }}{% endif %}</span>
+            </div>
+          </a>
+        </article>
+        {% endfor %}
+      </div>
     </div>
   </div>
 </section>
+
+{% include jobs-preview-dock.html %}
 
 <script>
   function getParameterByName(name, url = window.location.href) {
@@ -82,6 +92,12 @@ permalink: /jobs/
   function displayCategory(showAcademy, showBusiness) {
     for (let el of document.querySelectorAll('.job-card.academy')) el.classList.toggle('is-hidden', !showAcademy);
     for (let el of document.querySelectorAll('.job-card.business')) el.classList.toggle('is-hidden', !showBusiness);
+    // Re-number visible items dynamically
+    let idx = 1;
+    for (let el of document.querySelectorAll('.job-card:not(.is-hidden) .job-num')) {
+      el.textContent = (idx < 10 ? '0' : '') + idx;
+      idx++;
+    }
   }
 
   function changeTitle(category) {
@@ -102,7 +118,6 @@ permalink: /jobs/
   }
 
   var category = getParameterByName('category');
-
   if (category === "academy" || category === "business")
     filterSelection(category);
 </script>

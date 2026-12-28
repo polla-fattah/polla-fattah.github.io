@@ -1,0 +1,30 @@
+<div class="jobs-preview-dock" id="jobsPreviewDock" aria-label="Jobs layout preview options">
+  <span class="jobs-preview-dock__title">Jobs Layout</span>
+  <button type="button" data-jobs="directory">Directory</button>
+  <button type="button" data-jobs="flat-grid">Flat Grid</button>
+  <button type="button" data-jobs="icon-cards">Icon Cards</button>
+</div>
+<script>
+(function () {
+  var root = document.getElementById('jobsRoot');
+  var dock = document.getElementById('jobsPreviewDock');
+  if (!root || !dock) return;
+  var key = 'polla-jobs-style';
+  function apply(val) {
+    var v = val || 'directory';
+    root.setAttribute('data-jobs-style', v);
+    try { localStorage.setItem(key, v); } catch (e) {}
+    dock.querySelectorAll('button[data-jobs]').forEach(function (b) {
+      b.classList.toggle('is-active', b.getAttribute('data-jobs') === v);
+    });
+  }
+  dock.addEventListener('click', function (e) {
+    var btn = e.target.closest('button[data-jobs]');
+    if (!btn) return;
+    apply(btn.getAttribute('data-jobs'));
+  });
+  var saved = 'directory';
+  try { saved = localStorage.getItem(key) || 'directory'; } catch (e) {}
+  apply(saved);
+})();
+</script>
