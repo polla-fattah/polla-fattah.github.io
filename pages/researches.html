@@ -53,34 +53,9 @@ permalink: /academy/researches/
           {% assign total_students = total_students | plus: research.students.size %}
         {% endfor %}
 
-        <div class="panel panel--bar">
+        <div class="panel panel--bar research-cat-panel">
           <div class="panel-head">
-            <div class="panel-icon">
-              {% comment %} Dynamic icon selection based on category keywords {% endcomment %}
-              {% if category contains "Language" or category contains "Kurdish" %}
-                <i class="fas fa-language"></i>
-              {% elsif category contains "Medical" or category contains "Health" %}
-                <i class="fas fa-heartbeat"></i>
-              {% elsif category contains "Data" or category contains "Analysis" %}
-                <i class="fas fa-chart-line"></i>
-              {% elsif category contains "Religious" or category contains "Hadith" %}
-                <i class="fas fa-book-open"></i>
-              {% elsif category contains "Technology" or category contains "AI" or category contains "Machine Learning" %}
-                <i class="fas fa-atom"></i>
-              {% elsif category contains "Computer" or category contains "Software" %}
-                <i class="fas fa-laptop-code"></i>
-              {% elsif category contains "Vision" or category contains "Image" %}
-                <i class="fas fa-eye"></i>
-              {% elsif category contains "Network" or category contains "Communication" %}
-                <i class="fas fa-network-wired"></i>
-              {% elsif category contains "Security" or category contains "Privacy" %}
-                <i class="fas fa-shield-alt"></i>
-              {% elsif category contains "Database" or category contains "Storage" %}
-                <i class="fas fa-database"></i>
-              {% else %}
-                <i class="fas fa-flask"></i>
-              {% endif %}
-            </div>
+            <div class="panel-icon panel-icon--num">{% if forloop.index < 10 %}0{% endif %}{{ forloop.index }}</div>
             <h3>{{ category }}</h3>
           </div>
 

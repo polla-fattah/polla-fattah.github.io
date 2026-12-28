@@ -1135,3 +1135,101 @@ html[data-theme="cobalt"] {
 
   .nav-link-item--next { justify-self: end; }
 }
+
+// --------------------------------------------------------------------------
+// 11. Flat Grid Research Categories with Dynamic Sequence Numbers (locked in)
+// --------------------------------------------------------------------------
+
+.research-cat-panel {
+  background: transparent !important;
+  border: none !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  padding: 0 !important;
+  margin-bottom: 44px !important;
+
+  &::before { display: none !important; }
+
+  .panel-head {
+    margin-bottom: 16px !important;
+    gap: 12px;
+
+    .panel-icon--num {
+      width: 36px !important;
+      height: 36px !important;
+      border-radius: 7px !important;
+      margin-right: 0 !important;
+      font-family: "JetBrains Mono", ui-monospace, monospace !important;
+      font-size: 0.85rem !important;
+      font-weight: 600 !important;
+      font-variant-numeric: tabular-nums;
+      background: var(--t-btn-bg, #1f2530) !important;
+      color: var(--t-accent, #c9973f) !important;
+    }
+
+    h3 {
+      font-size: 1.35rem !important;
+    }
+  }
+
+  .grid-layout {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 16px !important;
+  }
+
+  .mini-card {
+    background: var(--t-card, #ffffff) !important;
+    border: 1px solid var(--t-border, #d1dae6) !important;
+    border-radius: 8px !important;
+    box-shadow: none !important;
+    padding: 20px 22px !important;
+    transform: none !important;
+    transition: border-color 0.2s ease;
+
+    &:hover {
+      border-color: rgba(201, 151, 63, 0.55) !important;
+    }
+  }
+
+  .stat-row {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    gap: 6px 18px;
+    border-top: none !important;
+    margin-top: 10px;
+    padding-top: 0;
+  }
+
+  .stat-box {
+    flex: 0 0 auto;
+    display: inline-flex;
+    align-items: baseline;
+    gap: 5px;
+    padding: 0 !important;
+    background: transparent !important;
+    border: none !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+    text-align: left;
+
+    .number {
+      font-family: "JetBrains Mono", ui-monospace, monospace;
+      font-size: 0.78rem !important;
+      font-weight: 600 !important;
+      color: var(--t-heading, #0f172a) !important;
+    }
+
+    .label {
+      font-family: "JetBrains Mono", ui-monospace, monospace;
+      font-size: 0.72rem !important;
+      color: var(--t-muted, #64748b) !important;
+    }
+  }
+}
+
+@media (max-width: 767px) {
+  .research-cat-panel .grid-layout {
+    grid-template-columns: 1fr !important;
+  }
+}
