@@ -3,6 +3,11 @@ layout: default
 ---
 
 {% assign pub_bg = page.background | default: '/img/heroes/publications.svg' %}
+{% assign has_pub_link = false %}
+{% if page.link and page.link != "" %}{% assign has_pub_link = true %}{% endif %}
+{% assign has_pub_pdf = false %}
+{% if page.pdf and page.pdf != "" %}{% assign has_pub_pdf = true %}{% endif %}
+
 <div class="hero hero--pub {% if page.background %}has-image{% else %}has-art{% endif %}"
      style="--hero-image: url('{{ pub_bg }}')">
   <div class="container">
@@ -37,10 +42,6 @@ layout: default
     </section>
     {% endif %}
 
-    {% assign has_pub_link = false %}
-    {% if page.link and page.link != "" %}{% assign has_pub_link = true %}{% endif %}
-    {% assign has_pub_pdf = false %}
-    {% if page.pdf and page.pdf != "" %}{% assign has_pub_pdf = true %}{% endif %}
     {% if has_pub_pdf or has_pub_link %}
     <div class="pub-actions">
       {% if has_pub_pdf %}

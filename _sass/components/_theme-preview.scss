@@ -849,13 +849,62 @@ html[data-theme="midnight"] {
   }
 
   .related-section {
-    margin-top: 32px;
-    padding-top: 24px;
-    border-top: 1px solid var(--t-border, #e9ecef);
+    margin-top: 28px;
+    padding-top: 0;
+    border-top: none;
 
     > h2 {
+      display: flex;
+      align-items: center;
+      gap: 9px;
       font-size: 1.15rem;
+      margin-top: 0;
       margin-bottom: 14px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid var(--t-border, #e9ecef);
+
+      i,
+      svg {
+        margin-right: 0;
+        font-size: 0.98rem;
+        color: var(--t-accent-text, #946a1f);
+        flex-shrink: 0;
+      }
+    }
+
+    .chip-list {
+      gap: 10px;
+    }
+
+    .chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 6px 13px;
+      border-radius: 6px;
+      font-size: 0.85rem;
+      font-weight: 500;
+      background: var(--t-card, #ffffff);
+      border: 1px solid var(--t-border, #d1dae6);
+      color: var(--t-heading, #0f172a);
+      transition: border-color 0.2s ease, color 0.2s ease;
+
+      i,
+      svg {
+        font-size: 0.78rem;
+        color: var(--t-muted, #4b5c73);
+        flex-shrink: 0;
+      }
+
+      small {
+        display: none;
+      }
+
+      &:hover {
+        border-color: var(--t-accent, #c9973f);
+        color: var(--t-accent-text, #946a1f);
+        background: var(--t-card, #ffffff);
+      }
     }
   }
 }
