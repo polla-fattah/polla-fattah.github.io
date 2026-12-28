@@ -1,18 +1,24 @@
-<!-- Navigation -->
-<nav class="navbar navbar-expand-lg navbar-light fixed-top" id="mainNav">
-  <ul class="navbar-nav">
-    <li class="nav-item">
-      <a class="nav-link" href="{{"/" | relative_url }}">Home&nbsp;|&nbsp;</a>
-    </li>
-    <li class="nav-item">
-      <a class="nav-link" href="{{"/academy" | relative_url }}">Academy&nbsp;|&nbsp;</a>
-    </li>
-    <li class="nav-item">
-      <a class="nav-link" href="{{"/business" | relative_url }}">Business&nbsp;|&nbsp;</a>
-    </li>
-    <li class="nav-item">
-      <a class="nav-link" href="{{"/about" | relative_url }}">About</a>
-    </li>
+<!-- Navigation (Centered Pill + Ghost Icons theme switcher) -->
+{% assign cur_url = page.url | default: '/' %}
+<nav class="navbar fixed-top" id="mainNav" aria-label="Primary navigation">
+  <div class="nav-inner">
+    <ul class="navbar-nav">
+      <li class="nav-item">
+        <a class="nav-link{% if cur_url == '/' %} is-active{% endif %}" href="{{ '/' | relative_url }}">Home</a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link{% if cur_url contains '/academy' %} is-active{% endif %}" href="{{ '/academy' | relative_url }}">Academy</a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link{% if cur_url contains '/business' %} is-active{% endif %}" href="{{ '/business' | relative_url }}">Business</a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link{% if cur_url contains '/about' %} is-active{% endif %}" href="{{ '/about' | relative_url }}">About</a>
+      </li>
+    </ul>
 
-  </ul>
+    <div class="nav-switch-wrap">
+      {% include theme-switcher.html %}
+    </div>
+  </div>
 </nav>
