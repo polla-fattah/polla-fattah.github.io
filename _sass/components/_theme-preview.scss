@@ -663,16 +663,16 @@ html[data-theme="midnight"] {
 }
 
 // --------------------------------------------------------------------------
-// 7. Soft Flat Publication Cards (locked in)
+// 7. Clean Publication Cards (subtle hover, no lift)
 // --------------------------------------------------------------------------
 
 .pub-card {
-  background: var(--t-card-subtle, #f8fafc) !important;
-  border: 1px solid transparent !important;
-  border-radius: 10px;
+  background: var(--t-card, #ffffff) !important;
+  border: 1px solid var(--t-border, #d1dae6) !important;
+  border-radius: 8px;
   box-shadow: none !important;
   padding: 22px 24px;
-  transition: background-color 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+  transition: border-color 0.2s ease;
 
   &::before { display: none !important; }
   .pub-icon { display: none !important; }
@@ -694,7 +694,7 @@ html[data-theme="midnight"] {
     gap: 5px;
     padding: 2px 9px;
     border-radius: 4px;
-    background: var(--t-card, #ffffff);
+    background: var(--t-card-subtle, #f8fafc);
     font-size: 0.72rem;
     text-decoration: none;
   }
@@ -707,21 +707,19 @@ html[data-theme="midnight"] {
     padding: 3px 9px;
     border-radius: 5px;
     border: 1px solid var(--t-border, #d1dae6);
-    background: var(--t-card, #ffffff);
+    background: var(--t-card-subtle, #f8fafc);
     font-size: 0.70rem;
     text-decoration: none;
 
     &:hover {
       border-color: var(--t-accent, #c9973f);
-      background: var(--t-accent-soft, rgba(201, 151, 63, 0.12));
       color: var(--t-accent-text, #946a1f);
     }
   }
 
   &:hover {
-    background: var(--t-card, #ffffff) !important;
-    border-color: var(--t-accent, #c9973f) !important;
-    box-shadow: var(--t-shadow-sm, 0 2px 6px rgba(0, 0, 0, 0.06)) !important;
+    border-color: rgba(201, 151, 63, 0.55) !important;
+    box-shadow: none !important;
   }
 }
 
