@@ -605,8 +605,23 @@ html[data-theme="midnight"] {
       border-color: var(--t-accent, #c9973f) !important;
       color: var(--t-accent-text, #e0b25a) !important;
       background: var(--t-accent-soft, rgba(201, 151, 63, 0.12)) !important;
-      transform: translateY(-1px);
+      transform: none !important;
+      box-shadow: none !important;
     }
+  }
+}
+
+// Global calm button hover: color/border transition only, no lift or jump
+.btn-pill,
+.nav-btn,
+.download-btn,
+.hero-nav-btn,
+.btn,
+.blog-card .description .read-more a {
+  &:hover,
+  &:focus {
+    transform: none !important;
+    box-shadow: none !important;
   }
 }
 
