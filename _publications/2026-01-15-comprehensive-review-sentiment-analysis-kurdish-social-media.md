@@ -18,8 +18,7 @@ pdf: "/assets/publications/rofoo-2026-kurdish-sentiment-analysis-review.pdf"
 # 3. Update the corresponding student/research files with this publication ID
 students: ["fanar"]
 research_projects: ["2025-09-01-kurdish-sentiment-analysis", "2023-07-20-corpus-development"]
-abstract: |
-  This paper provides a comprehensive review of sentiment analysis (opinion mining) approaches and challenges in Kurdish social media texts. It systematically explores lexicon-based, machine learning, and deep learning architectures tailored for low-resource languages, addressing Kurdish dialectal variations (Sorani, Kurmanji), dual script systems (Arabic-based and Latin-based), data scarcity, and informal short-text preprocessing on digital platforms.
+abstract: "The ease of use of social media platforms has enabled everyone to express their feelings and share their experience with products, leading to the creation of massive amounts of data. Analysing, understanding or even labelling the accumulated data is almost an impossible task to be achieved by a simple program due to the complexity of expressions or understanding the language. This challenge led researchers to develop tools that will automatically analyse the data and hence help businesses enhance their products and services based on the analysis of the data collected via different natural language processing techniques. In this paper, a broad introduction is written on sentiment analysis and text generated in social media, the tools used to extract and analyze data, and where such tools can be implemented, and applied specifically to the Kurdish language. The articles covered in this paper were published in the period from 2020 – 2024."
 ---
 ## Abstract
 
