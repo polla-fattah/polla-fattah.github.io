@@ -1,52 +1,44 @@
-<!-- Footer -->
-
-
-
-
-
-
-
-
-
-
 <!-- Site footer -->
 <footer class="site-footer">
   <div class="container">
     <div class="row">
       <div class="col-sm-12 col-md-6">
         <h6>About</h6>
-        <p class="text-justify">
-          I am a software engineer and data mining expert with a PhD in the field. With extensive experience in both academia and industry consulting, 
-          I am passionate about using my skills to drive business growth and help organizations make better decisions. 
-          My expertise includes programming languages, database management, statistical modeling, and machine learning techniques. 
-          I am committed to staying up-to-date with the latest trends and advancements in the field to ensure that my clients receive the most effective solutions.
+        <p class="footer-bio">
+          Lecturer in Software &amp; Informatics Engineering at <strong>Salahaddin University-Erbil</strong>,
+          founding member of the <strong>AI &amp; Innovation Centre (UKH)</strong>, and Software Development
+          Team Manager at <strong>SmartGate</strong>. My work focuses on data mining, machine learning,
+          digital preservation of the Kurdish language, and software architecture.
         </p>
+        <p class="footer-location">Erbil, Kurdistan Region, Iraq</p>
       </div>
 
       <div class="col-6 col-md-3">
-        <h6>Main Links</h6>
+        <h6>Academy</h6>
         <ul class="footer-links">
-          <li><a href="{{"/" | relative_url }}">Home</a></li>
-          <li><a href="{{ "/posts" | relative_url }}">Posts</a></li>
-          <li><a href="{{"/academy" | relative_url }}">Academy</a></li>
-          <li><a href="{{"/business" | relative_url }}">Business</a></li>
-          <li><a href="{{"/business/projects" | relative_url }}">Projects</a></li>
-          <li><a href="{{"/academy/publications/" | relative_url }}">Publications</a></li>
-          <li><a href="{{"/academy/lectures/" | relative_url }}">Lectures</a></li>
-          <li><a href="{{"/jobs" | relative_url }}">Jobs</a></li>
+          <li><a href="{{ '/academy/researches/' | relative_url }}">Research</a></li>
+          <li><a href="{{ '/academy/publications/' | relative_url }}">Publications</a></li>
+          <li><a href="{{ '/academy/students/' | relative_url }}">Students</a></li>
+          <li><a href="{{ '/academy/lectures/' | relative_url }}">Lectures</a></li>
+          <li><a href="{{ '/academy/books/' | relative_url }}">Books</a></li>
+          <li><a href="{{ '/academy/awards/' | relative_url }}">Awards</a></li>
+          <li><a href="{{ '/academy/educations/' | relative_url }}">Education</a></li>
         </ul>
       </div>
 
       <div class="col-6 col-md-3">
-        <h6>About Me</h6>
+        <h6>Explore</h6>
         <ul class="footer-links">
-          <li><a href="{{ "/about" | relative_url }}">About</a></li>
-          <li><a href="{{"/contacts" | relative_url }}">Contact</a></li>
-          <li><a href="{{"/developer" | relative_url }}">Dev Skills</a></li>
-          <li><a href="{{"/academy/educations/" | relative_url }}">Education</a></li>
-          <li><a href="{{"/academy/awards/" | relative_url }}">Awards</a></li>
-          <li><a href="{{"/academy/cv/" | relative_url }}">Academic CV</a></li>
-          <li><a href="{{"/business/cv/" | relative_url }}">Business CV</a></li>
+          <li><a href="{{ '/' | relative_url }}">Home</a></li>
+          <li><a href="{{ '/posts' | relative_url }}">Posts</a></li>
+          <li><a href="{{ '/business' | relative_url }}">Business</a></li>
+          <li><a href="{{ '/business/projects' | relative_url }}">Projects</a></li>
+          <li><a href="{{ '/jobs' | relative_url }}">Jobs</a></li>
+          <li><a href="{{ '/developer' | relative_url }}">Dev Skills</a></li>
+          <li><a href="{{ '/about' | relative_url }}">About</a></li>
+          <li><a href="{{ '/contacts' | relative_url }}">Contact</a></li>
+          <li><a href="{{ '/academy/cv/' | relative_url }}">Academic CV</a></li>
+          <li><a href="{{ '/business/cv/' | relative_url }}">Business CV</a></li>
         </ul>
       </div>
     </div>
@@ -54,38 +46,33 @@
   </div>
   <div class="container">
     <div class="row">
-      <div class="col-md-8 col-sm-6 col-12 footer-bottom-left">
-        <p class="copyright-text">Copyright &copy; {{ 'now' | date: "%Y" }} All Rights Reserved by
-          <a href="https://polla.dev">Polla Fattah</a>.
-        </p>
+      <div class="col-md-7 col-sm-6 col-12 footer-bottom-left">
+        <p class="copyright-text">Copyright &copy; {{ 'now' | date: "%Y" }} <a href="https://polla.dev">Polla Fattah</a>. All rights reserved.</p>
       </div>
 
-      <div class="col-md-4 col-sm-6 col-12">
-        <ul class="list-inline text-center">
-          {% if site.twitter_username %}
+      <div class="col-md-5 col-sm-6 col-12">
+        <ul class="list-inline text-center text-md-right">
           <li class="list-inline-item">
-            <a target="twitter" href="https://twitter.com/{{ site.twitter_username }}">
+            <a target="_blank" rel="noopener" href="https://scholar.google.com/citations?user=z1VwmhsAAAAJ&amp;hl=en" aria-label="Google Scholar" title="Google Scholar">
               <span class="fa-stack fa-lg">
                 <i class="fas fa-circle fa-stack-2x"></i>
-                <i class="fab fa-twitter fa-stack-1x fa-inverse"></i>
+                <i class="fas fa-graduation-cap fa-stack-1x fa-inverse"></i>
               </span>
             </a>
           </li>
-          {% endif %}
-
-          {% if site.linkedin_username %}
+          {% if site.researchgate_username %}
           <li class="list-inline-item">
-            <a target="linkedin" href="https://www.linkedin.com/in/{{ site.linkedin_username }}">
+            <a target="_blank" rel="noopener" href="https://www.researchgate.net/profile/{{ site.researchgate_username }}" aria-label="ResearchGate" title="ResearchGate">
               <span class="fa-stack fa-lg">
                 <i class="fas fa-circle fa-stack-2x"></i>
-                <i class="fab fa-linkedin fa-stack-1x fa-inverse"></i>
+                <i class="fab fa-researchgate fa-stack-1x fa-inverse"></i>
               </span>
             </a>
           </li>
           {% endif %}
           {% if site.github_username %}
           <li class="list-inline-item">
-            <a target="github" href="https://github.com/{{ site.github_username }}">
+            <a target="_blank" rel="noopener" href="https://github.com/{{ site.github_username }}" aria-label="GitHub" title="GitHub">
               <span class="fa-stack fa-lg">
                 <i class="fas fa-circle fa-stack-2x"></i>
                 <i class="fab fa-github fa-stack-1x fa-inverse"></i>
@@ -93,12 +80,22 @@
             </a>
           </li>
           {% endif %}
-          {% if site.researchgate_username %}
+          {% if site.linkedin_username %}
           <li class="list-inline-item">
-            <a target="researchgate" href="https://www.researchgate.net/profile/{{ site.researchgate_username }}">
+            <a target="_blank" rel="noopener" href="https://www.linkedin.com/in/{{ site.linkedin_username }}" aria-label="LinkedIn" title="LinkedIn">
               <span class="fa-stack fa-lg">
                 <i class="fas fa-circle fa-stack-2x"></i>
-                <i class="fab fa-researchgate fa-stack-1x fa-inverse"></i>
+                <i class="fab fa-linkedin fa-stack-1x fa-inverse"></i>
+              </span>
+            </a>
+          </li>
+          {% endif %}
+          {% if site.twitter_username %}
+          <li class="list-inline-item">
+            <a target="_blank" rel="noopener" href="https://twitter.com/{{ site.twitter_username }}" aria-label="Twitter" title="Twitter / X">
+              <span class="fa-stack fa-lg">
+                <i class="fas fa-circle fa-stack-2x"></i>
+                <i class="fab fa-twitter fa-stack-1x fa-inverse"></i>
               </span>
             </a>
           </li>

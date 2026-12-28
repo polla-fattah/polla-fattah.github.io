@@ -1860,3 +1860,86 @@ html[data-theme="midnight"] #mainNav.is-visible {
     padding-left: 10px;
   }
 }
+
+// --------------------------------------------------------------------------
+// 16. Footer Content & Micro-Polish
+// --------------------------------------------------------------------------
+
+.site-footer {
+  border-top: 1px solid var(--t-border, rgba(148, 163, 184, 0.16));
+
+  .footer-bio {
+    line-height: 1.65;
+    max-width: 470px;
+    margin-bottom: 12px;
+
+    strong {
+      font-weight: 600;
+      color: var(--t-footer-fg, #e2e8f0);
+    }
+  }
+
+  .footer-location {
+    font-family: "JetBrains Mono", ui-monospace, monospace;
+    font-size: 0.74rem;
+    letter-spacing: 0.03em;
+    color: var(--t-footer-fg-muted, #94a3b8);
+    margin: 0;
+  }
+
+  .copyright-text a {
+    text-decoration: none;
+    border-bottom: 1px solid transparent;
+    transition: color 0.18s ease, border-color 0.18s ease;
+
+    &:hover {
+      color: var(--t-accent, #c9973f) !important;
+      border-bottom-color: var(--t-accent, #c9973f);
+    }
+  }
+}
+
+// --------------------------------------------------------------------------
+// 17. Compact Strip Footer Layout (locked in)
+// --------------------------------------------------------------------------
+
+.site-footer {
+  padding: 28px 0 22px !important;
+
+  .col-md-6 {
+    flex: 0 0 100%;
+    max-width: 100%;
+    margin-bottom: 18px;
+  }
+
+  .col-6.col-md-3 {
+    flex: 0 0 100%;
+    max-width: 100%;
+    margin-bottom: 10px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 6px 14px;
+
+    h6 {
+      margin: 0 !important;
+      min-width: 78px;
+    }
+
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 4px 16px;
+      margin: 0;
+    }
+  }
+
+  .footer-bio {
+    max-width: 760px;
+    margin-bottom: 4px;
+  }
+
+  hr {
+    margin: 16px 0 14px !important;
+  }
+}
