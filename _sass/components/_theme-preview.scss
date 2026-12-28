@@ -66,8 +66,8 @@ html[data-theme="midnight"] {
   --t-accent-text: #e0b25a;
   --t-accent-soft: rgba(201, 151, 63, 0.16);
 
-  --t-hero-a: rgba(9, 15, 24, 0.92);
-  --t-hero-b: rgba(18, 34, 54, 0.90);
+  --t-hero-a: rgba(9, 15, 24, 0.62);
+  --t-hero-b: rgba(18, 34, 54, 0.56);
   --t-hero-fg: #f8fafc;
   --t-hero-fg-muted: #cbd5e1;
   --t-hero-chip-bg: rgba(255, 255, 255, 0.10);
@@ -494,15 +494,17 @@ html[data-theme="cobalt"] .hero {
   }
 
   &.has-art {
-    background-color: #f8fafc;
-    background-image: radial-gradient(#cbd5e1 1px, transparent 1px);
-    background-size: 22px 22px;
+    background-image: linear-gradient(
+        rgba(248, 250, 252, 0.72),
+        rgba(241, 245, 249, 0.68)
+      ),
+      var(--hero-image);
   }
 
   &.has-image {
     background-image: linear-gradient(
-        rgba(248, 250, 252, 0.90),
-        rgba(248, 250, 252, 0.96)
+        rgba(248, 250, 252, 0.78),
+        rgba(241, 245, 249, 0.74)
       ),
       var(--hero-image);
   }
@@ -511,12 +513,52 @@ html[data-theme="cobalt"] .hero {
   .subtitle a,
   .hero-byline a {
     color: var(--t-link) !important;
-    text-decoration-color: rgba(29, 78, 216, 0.35);
+    text-decoration-color: rgba(44, 74, 110, 0.35);
   }
 
   .profile-image {
     border: 3px solid #fff;
     box-shadow: 0 6px 20px rgba(15, 23, 42, 0.12);
+  }
+}
+
+// Global calm compact hero sizing for ALL inner pages (Home stays full-height)
+.hero:not(.hero--home) {
+  min-height: 300px;
+  padding: 102px 0 44px;
+
+  .hero-content::after {
+    display: none;
+  }
+
+  h1 {
+    font-size: 2.25rem;
+    margin-bottom: 0.7rem;
+  }
+
+  .hero-subtitle,
+  .subtitle {
+    font-size: 1.05rem;
+    margin-bottom: 0.9rem;
+  }
+
+  .pub-meta-line {
+    margin: 0;
+    font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+    font-size: 0.78rem;
+    letter-spacing: 0.01em;
+    color: var(--t-hero-fg-muted, rgba(255, 255, 255, 0.85)) !important;
+  }
+}
+
+@media (max-width: 767px) {
+  .hero:not(.hero--home) {
+    min-height: 240px;
+    padding: 90px 0 36px;
+
+    h1 {
+      font-size: 1.75rem;
+    }
   }
 }
 
@@ -802,13 +844,15 @@ html[data-theme="midnight"] {
   }
 }
 
-// Keep Cobalt post/pub heroes clean dotted lab paper instead of washed-out ghost text
+// Keep expressive background images softly visible behind Cobalt post/pub heroes too
 html[data-theme="cobalt"] {
   .hero.hero--pub.has-image,
   .hero.hero--post.has-image {
-    background-color: #f8fafc;
-    background-image: radial-gradient(#cbd5e1 1px, transparent 1px);
-    background-size: 22px 22px;
+    background-image: linear-gradient(
+        rgba(248, 250, 252, 0.78),
+        rgba(241, 245, 249, 0.74)
+      ),
+      var(--hero-image);
   }
 }
 

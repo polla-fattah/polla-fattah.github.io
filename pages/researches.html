@@ -19,20 +19,7 @@ permalink: /academy/researches/
         {% assign total_students_mentored = total_students_mentored | plus: research.students.size %}
       {% endfor %}
 
-      <div class="hero-stats">
-        <div class="stat-item">
-          <span class="stat-number">{{ total_categories }}</span>
-          <span class="stat-label">Research Areas</span>
-        </div>
-        <div class="stat-item">
-          <span class="stat-number">{{ total_projects }}</span>
-          <span class="stat-label">Active Projects</span>
-        </div>
-        <div class="stat-item">
-          <span class="stat-number">{{ total_students_mentored }}</span>
-          <span class="stat-label">Students Mentored</span>
-        </div>
-      </div>
+      <p class="pub-meta-line">{{ total_categories }} Research Areas &middot; {{ total_projects }} Active Projects &middot; {{ total_students_mentored }} Students Mentored</p>
     </div>
   </div>
 </section>
