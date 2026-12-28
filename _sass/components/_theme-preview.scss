@@ -745,12 +745,13 @@ html[data-theme="midnight"] {
 }
 
 // --------------------------------------------------------------------------
-// 8. Calm Academic Publication Detail Page (Option A)
+// 8. Calm Academic Publication & Post Detail Heroes
 // --------------------------------------------------------------------------
 
-.hero.hero--pub {
-  min-height: 360px;
-  padding: 112px 0 54px;
+.hero.hero--pub,
+.hero.hero--post {
+  min-height: 340px;
+  padding: 112px 0 50px;
 
   .hero-content {
     max-width: 780px;
@@ -764,10 +765,11 @@ html[data-theme="midnight"] {
     font-size: 2.15rem;
     line-height: 1.25;
     font-weight: 600;
-    margin-bottom: 1rem;
+    margin-bottom: 0.9rem;
   }
 
-  .hero-byline {
+  .hero-byline,
+  .subtitle {
     font-size: 1.05rem;
     line-height: 1.55;
     margin-bottom: 1.1rem;
@@ -779,13 +781,63 @@ html[data-theme="midnight"] {
     font-size: 0.78rem;
     letter-spacing: 0.01em;
     color: var(--t-hero-fg-muted, rgba(255, 255, 255, 0.85)) !important;
+
+    a {
+      color: var(--t-link, #2c4a6e) !important;
+      text-decoration: none;
+      font-weight: 500;
+
+      &:hover {
+        color: var(--t-accent-text, #946a1f) !important;
+        text-decoration: underline;
+      }
+    }
+  }
+}
+
+html[data-theme="midnight"] {
+  .hero.hero--pub .pub-meta-line a,
+  .hero.hero--post .pub-meta-line a {
+    color: var(--t-hero-fg, #f8fafc) !important;
+  }
+}
+
+// Keep Cobalt post/pub heroes clean dotted lab paper instead of washed-out ghost text
+html[data-theme="cobalt"] {
+  .hero.hero--pub.has-image,
+  .hero.hero--post.has-image {
+    background-color: #f8fafc;
+    background-image: radial-gradient(#cbd5e1 1px, transparent 1px);
+    background-size: 22px 22px;
+  }
+}
+
+// Size inline book covers cleanly inside post bodies (never giant full-column height)
+.entry-content figure:has(img[src*="/cover."]) {
+  text-align: center;
+  margin: 0 auto 32px;
+
+  img {
+    display: block;
+    width: 100% !important;
+    max-width: 310px !important;
+    height: auto !important;
+    margin: 0 auto 10px;
+    border-radius: 3px 6px 6px 3px;
+    box-shadow: -3px 6px 18px rgba(15, 23, 42, 0.16);
+  }
+
+  figcaption {
+    font-size: 0.82rem;
+    color: var(--t-muted, #4b5c73);
   }
 }
 
 @media (max-width: 767px) {
-  .hero.hero--pub {
-    min-height: 290px;
-    padding: 96px 0 42px;
+  .hero.hero--pub,
+  .hero.hero--post {
+    min-height: 270px;
+    padding: 96px 0 40px;
 
     h1 {
       font-size: 1.65rem;
