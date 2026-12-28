@@ -17,19 +17,32 @@ permalink: /academy/students/
   <div class="container">
     <div class="section-header">
       <h2>Graduate Students</h2>
-      <p>Supporting and guiding MSc students in their research journey across various domains of computer science and artificial intelligence</p>
+      <p>Supporting and guiding research students across computer science, software engineering, and artificial intelligence</p>
     </div>
 
-    <div class="grid-layout columns-auto">
-      {% for student in site.students %}
-      <a href="{{ student.url | relative_url }}" class="card-item card-item--link">
+    {% assign active_students = site.students | where: "status", "Active" | sort: "title" %}
+    {% assign completed_students = site.students | where: "status", "Completed" | sort: "title" %}
+    {% assign ordered_students = active_students | concat: completed_students %}
+
+    <div class="grid-layout students-grid">
+      {% for student in ordered_students %}
+      {% assign uni_slug = "other" %}
+      {% if student.university contains "Kurdistan" %}
+        {% assign uni_slug = "ukh" %}
+      {% elsif student.university contains "Salahaddin" %}
+        {% assign uni_slug = "sue" %}
+      {% endif %}
+      <a href="{{ student.url | relative_url }}" class="card-item card-item--link student-card student-card--{{ uni_slug }}">
         <div class="card-content">
-          <h3 class="card-title">{{ student.title }}</h3>
-          <p class="card-subtitle">{{ student.university }}</p>
-          <p class="card-text">{{ student.research_area }}</p>
-          <div class="card-footer">
-            <span class="status-badge {{ student.status | downcase }}">{{ student.status }}</span>
-            <span>{{ student.start_date }} - {{ student.end_date }}</span>
+          <span class="student-num">{% if forloop.index < 10 %}0{% endif %}{{ forloop.index }}</span>
+          <div class="student-main">
+            <h3 class="card-title">{{ student.title }}</h3>
+            <p class="card-subtitle student-uni">{{ student.university }}</p>
+            <p class="card-text">{{ student.research_area }}</p>
+          </div>
+          <div class="card-footer student-card__footer">
+            <span class="student-status student-status--{{ student.status | downcase }}">{{ student.status }}</span>
+            <span class="student-years">{{ student.start_date }} – {{ student.end_date }}</span>
           </div>
         </div>
       </a>

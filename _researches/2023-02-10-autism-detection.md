@@ -12,10 +12,9 @@ permalink: /academy/research/autism-detection/
 # 1. When adding a student to this project, add their student ID here
 # 2. When this project produces a publication, add the publication ID here
 # 3. Update the corresponding student files with this project ID
-students: ["aveen", "sizan"]  # Student IDs (lowercase, no spaces)
+students: ["aveen", "sizan", "lazo"]  # Student IDs (lowercase, no spaces)
 publications: []  # Add publication IDs when papers are published from this research
 ---
-
 <p>Early detection of Autism Spectrum Disorder (ASD) is crucial for timely intervention and improved outcomes. This research leverages machine learning techniques to analyze growth patterns and behavioral indicators for early ASD identification.</p>
 
 <h2 class="section-heading">Research Methodology</h2>

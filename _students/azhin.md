@@ -6,8 +6,8 @@ level: "MSc"
 university: "University of Kurdistan Hewlêr"
 subject: "Computer Science"
 start_date: 2023
-end_date: Present
-status: "Active"
+end_date: 2025
+status: "Completed"
 supervisor: "Dr. Polla Fattah"
 research_area: "Kurdish Spell Checking and Language Processing"
 permalink: /student/azhin

@@ -1277,3 +1277,148 @@ html[data-theme="cobalt"] {
     grid-template-columns: 1fr !important;
   }
 }
+
+// --------------------------------------------------------------------------
+// 12. Student Directory List (locked in: numbered, Active first, UKH/SUE tint)
+// --------------------------------------------------------------------------
+
+.students-grid {
+  grid-template-columns: 1fr !important;
+  gap: 0 !important;
+  max-width: 880px;
+
+  .student-card {
+    background: transparent !important;
+    border: none !important;
+    border-bottom: 1px solid var(--t-border, #d1dae6) !important;
+    border-left: 3px solid transparent !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+    transform: none !important;
+    transition: border-color 0.2s ease, background-color 0.2s ease;
+
+    .card-content {
+      display: grid;
+      grid-template-columns: 38px minmax(0, 1fr) auto;
+      column-gap: 18px;
+      align-items: center;
+      padding: 16px 14px !important;
+    }
+
+    .student-num {
+      font-family: "JetBrains Mono", ui-monospace, monospace;
+      font-size: 0.78rem;
+      font-weight: 600;
+      font-variant-numeric: tabular-nums;
+      color: var(--t-muted, #64748b);
+    }
+
+    .student-main {
+      min-width: 0;
+    }
+
+    .card-title {
+      font-size: 1.04rem;
+      margin: 0 0 2px;
+      transition: color 0.2s ease;
+    }
+
+    .card-subtitle {
+      font-size: 0.81rem;
+      font-weight: 500;
+      margin: 0 0 4px;
+    }
+
+    .card-text {
+      font-size: 0.88rem;
+      margin: 0;
+      line-height: 1.45;
+    }
+
+    .card-footer,
+    .student-card__footer {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      gap: 4px;
+      background: transparent !important;
+      border-top: none !important;
+      padding: 0 !important;
+      margin: 0;
+      white-space: nowrap;
+    }
+
+    .student-status {
+      font-family: "JetBrains Mono", ui-monospace, monospace;
+      font-size: 0.70rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--t-muted, #64748b);
+
+      &--active {
+        color: var(--t-accent-text, #946a1f);
+      }
+    }
+
+    .student-years {
+      font-family: "JetBrains Mono", ui-monospace, monospace;
+      font-size: 0.74rem;
+      font-variant-numeric: tabular-nums;
+      color: var(--t-muted, #64748b);
+    }
+
+    // Subtle university accents: UKH = calm blue, SUE = calm maroon
+    &--ukh {
+      border-left-color: rgba(43, 92, 138, 0.55) !important;
+
+      .student-uni {
+        color: #2b5c8a !important;
+      }
+    }
+
+    &--sue {
+      border-left-color: rgba(122, 38, 58, 0.55) !important;
+
+      .student-uni {
+        color: #7a263a !important;
+      }
+    }
+
+    &:hover .card-title {
+      color: var(--t-accent-text, #946a1f) !important;
+    }
+  }
+}
+
+html[data-theme="midnight"] .students-grid .student-card {
+  &--ukh {
+    border-left-color: rgba(127, 178, 229, 0.55) !important;
+
+    .student-uni {
+      color: #8ab8e6 !important;
+    }
+  }
+
+  &--sue {
+    border-left-color: rgba(212, 122, 142, 0.55) !important;
+
+    .student-uni {
+      color: #d47a8e !important;
+    }
+  }
+}
+
+@media (max-width: 640px) {
+  .students-grid .student-card .card-content {
+    grid-template-columns: 30px minmax(0, 1fr);
+    row-gap: 8px;
+  }
+
+  .students-grid .student-card .student-card__footer {
+    grid-column: 2;
+    flex-direction: row;
+    align-items: center;
+    gap: 12px;
+  }
+}

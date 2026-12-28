@@ -1,6 +1,6 @@
 ---
 layout: student
-title: "Salar"
+title: "Sellar"
 name: "salar"
 level: "MSc"
 university: "Salahaddin University-Erbil"

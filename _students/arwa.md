@@ -1,6 +1,6 @@
 ---
 layout: student
-title: "Arwa"
+title: "Arwaa"
 name: "arwa"
 level: "MSc"
 university: "Salahaddin University-Erbil"

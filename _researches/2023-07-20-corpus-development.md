@@ -12,12 +12,11 @@ permalink: /academy/research/corpus-development/
 # 1. When adding a student to this project, add their student ID here
 # 2. When this project produces a publication, add the publication ID here
 # 3. Update the corresponding student files with this project ID
-students: ["fanar"]  # Student IDs (lowercase, no spaces)
+students: ["fanar", "haryad"]  # Student IDs (lowercase, no spaces)
 publications:
   - "improving-kurdish-web-mining-tree-data-structure-porters-stemmer-algorithms-2018"
   - "comprehensive-review-sentiment-analysis-kurdish-social-media"
 ---
-
 <p>Corpus development for Kurdish language involves creating large-scale, annotated text collections that serve as the foundation for various natural language processing applications and linguistic research.</p>
 
 <h2 class="section-heading">Research Scope</h2>

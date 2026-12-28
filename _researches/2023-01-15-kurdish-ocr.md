@@ -12,7 +12,7 @@ permalink: /academy/research/kurdish-ocr/
 # 1. When adding a student to this project, add their student ID here
 # 2. When this project produces a publication, add the publication ID here
 # 3. Update the corresponding student files with this project ID
-students: ["isra"]  # Student IDs (lowercase, no spaces)
+students: ["isra", "hevi"]  # Student IDs (lowercase, no spaces)
 publications:
   - "kurdish-handwritten-character-recognition-deep-learning-techniques"
   - "extensive-dataset-handwritten-central-kurdish-characters"

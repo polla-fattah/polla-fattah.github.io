@@ -12,7 +12,7 @@ permalink: /academy/research/quranic-studies/
 # 1. When adding a student to this project, add their student ID here
 # 2. When this project produces a publication, add the publication ID here
 # 3. Update the corresponding student files with this project ID
-students: ["jalal"]  # Student IDs (lowercase, no spaces)
+students: []  # Student IDs (lowercase, no spaces)
 publications: []  # Add publication IDs when available
 ---
 
