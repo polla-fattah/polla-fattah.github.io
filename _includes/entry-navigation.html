@@ -1,5 +1,5 @@
 {% comment %}
-  Prev / next / back-to-listing navigation for detail pages.
+  Clean-line prev / back-to-listing / next navigation for detail pages.
   Params:
     back_url   — listing page URL (required)
     back_label — button label (required)
@@ -9,23 +9,23 @@
   <div class="container">
     <div class="nav-buttons">
       {% if page.previous.url %}
-      <a class="btn-pill" href="{{ page.previous.url | relative_url }}" title="{{ page.previous.title }}">
-        <i class="fas fa-chevron-left"></i> Previous
+      <a class="nav-link-item nav-link-item--prev" href="{{ page.previous.url | relative_url }}" title="{{ page.previous.title }}">
+        <i class="fas fa-arrow-left"></i> Previous
       </a>
       {% else %}
-      <div></div>
+      <span class="nav-spacer"></span>
       {% endif %}
 
-      <a class="btn-pill btn-pill--secondary" href="{{ include.back_url }}">
+      <a class="nav-link-item nav-link-item--all" href="{{ include.back_url }}">
         <i class="fas {{ include.back_icon | default: 'fa-list' }}"></i> {{ include.back_label }}
       </a>
 
       {% if page.next.url %}
-      <a class="btn-pill" href="{{ page.next.url | relative_url }}" title="{{ page.next.title }}">
-        Next <i class="fas fa-chevron-right"></i>
+      <a class="nav-link-item nav-link-item--next" href="{{ page.next.url | relative_url }}" title="{{ page.next.title }}">
+        Next <i class="fas fa-arrow-right"></i>
       </a>
       {% else %}
-      <div></div>
+      <span class="nav-spacer"></span>
       {% endif %}
     </div>
   </div>
