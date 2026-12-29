@@ -15,7 +15,7 @@ On December 3, 2023, we presented our Hadith research project to BSc students at
 
 ## Project Overview
 
-Our Hadith research project represents the continuation of our [initial research initiative from 2022](/posts/2022/02/02/starting-hadith-research-project.html), where we outlined our vision for bridging classical Islamic scholarship with modern computational methods.
+Our Hadith research project represents the continuation of our [initial research initiative from 2022](/islamic-studies/digital-humanities/research/2022/02/02/starting-hadith-research-project.html), where we outlined our vision for bridging classical Islamic scholarship with modern computational methods.
 
 Building on that foundation, we have developed a digital Hadith repository by collecting a substantial database of Hadiths from various major collections. The project explores how modern technology might be used to showcase Islamic heritage while potentially opening new avenues for scholarly research.
 

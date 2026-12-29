@@ -40,7 +40,7 @@ permalink: /academy/researches/
           {% assign total_students = total_students | plus: research.students.size %}
         {% endfor %}
 
-        <div class="panel panel--bar research-cat-panel">
+        <div class="panel research-cat-panel">
           <div class="panel-head">
             <div class="panel-icon panel-icon--num">{% if forloop.index < 10 %}0{% endif %}{{ forloop.index }}</div>
             <h3>{{ category }}</h3>

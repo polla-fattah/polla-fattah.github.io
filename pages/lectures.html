@@ -5,81 +5,103 @@ permalink: /academy/lectures/
 ---
 
 <!-- Hero Section -->
-<div class="hero has-art" style="--hero-image: url('/img/heroes/lectures.svg')">
+<section class="hero has-art" style="--hero-image: url('/img/heroes/lectures.svg')">
   <div class="container">
     <div class="hero-content">
-      <img src="/img/academy/lectures/background.jpg" alt="Teaching" class="profile-image">
       <h1>Teaching Portfolio</h1>
-      <p class="hero-subtitle">Sharing knowledge and inspiring minds through comprehensive academic lectures</p>
+      <p class="hero-subtitle">University courses and professional training across software engineering, databases, data mining, and AI</p>
+      <p class="pub-meta-line">
+        <a href="https://su.edu.krd/" target="_blank" rel="noopener">Salahaddin University-Erbil</a> &middot;
+        <a href="https://www.ukh.edu.krd/" target="_blank" rel="noopener">UKH</a> &middot;
+        <a href="https://tiu.edu.iq/" target="_blank" rel="noopener">Tishk University</a> &middot;
+        <a href="https://koyauniversity.org/" target="_blank" rel="noopener">Koya University</a>
+      </p>
     </div>
   </div>
-</div>
+</section>
 
 <!-- Content Section -->
-<div class="content-section content-section--alt">
-  <div class="container">
+<section class="content-section content-section--alt">
+  <div class="container dir-page-wrap">
 
-    <!-- Universities Section -->
-    <div class="panel">
-      <h2>Teaching Experience</h2>
-      <p>
-        Throughout my academic career, I have had the privilege of sharing knowledge across multiple prestigious universities.
-        My lectures stem from a genuine passion for teaching and a commitment to inspiring the next generation of learners.
-      </p>
-      <p><strong>Universities where I have lectured:</strong></p>
-      <ul class="university-list">
-        <li><a href="https://su.edu.krd/" target="_blank">Salahaddin University-Erbil</a> - My Home University</li>
-        <li><a href="https://tiu.edu.iq/" target="_blank">Tishk University</a></li>
-        <li><a href="https://www.ukh.edu.krd/" target="_blank">University of Kurdistan Hewlêr</a></li>
-        <li><a href="https://koyauniversity.org/" target="_blank">Koya University</a></li>
-      </ul>
+    <!-- University Courses -->
+    {% assign course_lectures = site.lectures | where_exp: "item", "item.type != 'training'" | sort: 'date' | reverse %}
+    {% if course_lectures.size > 0 %}
+    <div class="dir-header-row">
+      <h2 class="section-title">University Courses</h2>
+      <span class="dir-count">{{ course_lectures.size }} courses</span>
     </div>
 
-    <!-- Courses Taught -->
-    {% assign course_lectures = site.lectures | where_exp: "item", "item.type != 'training'" %}
-    {% if course_lectures.size > 0 %}
-    <h2 class="section-title left mt-5 mb-4">Courses taught</h2>
-    <div class="grid-layout columns-auto">
-      {% for item in course_lectures reversed %}
-      <a href="{{ item.url | relative_url }}" class="card-item card-item--link">
-        <div class="card-content">
-          <h3 class="card-title">{{ item.title }}</h3>
-          {% if item.subtitle %}
-          <p class="card-text">{{ item.subtitle }}</p>
-          {% else %}
-          <p class="card-text">{{ item.excerpt | strip_html | truncatewords: 15 }}</p>
-          {% endif %}
-          <div class="card-footer">
-            <i class="fas fa-university"></i> {{ item.university }} &bull; <i class="fas fa-calendar"></i> {{ item.year }}
+    <div class="dir-list lectures-directory">
+      {% for item in course_lectures %}
+      {% assign num = forloop.index %}
+      {% if num < 10 %}{% assign num_pad = "0" | append: num %}{% else %}{% assign num_pad = num %}{% endif %}
+      {% assign uni_low = item.university | default: '' | downcase %}
+      {% assign uni_mod = '' %}
+      {% if uni_low contains 'kurdistan' or uni_low contains 'ukh' %}
+        {% assign uni_mod = 'dir-row--ukh' %}
+      {% elsif uni_low contains 'salahaddin' or uni_low contains 'sue' %}
+        {% assign uni_mod = 'dir-row--sue' %}
+      {% endif %}
+      <article class="dir-row {{ uni_mod }}">
+        <a href="{{ item.url | relative_url }}" class="dir-row__link">
+          <span class="dir-num">{{ num_pad }}</span>
+          <div class="dir-main">
+            <h3 class="dir-title">{{ item.title }}</h3>
+            <p class="dir-sub">
+              {%- if item.university %}{{ item.university }}{% endif -%}
+              {%- if item.department and item.department != "" %} &middot; {{ item.department }}{% endif -%}
+            </p>
+            {% if item.subtitle and item.subtitle != "" %}
+            <p class="dir-desc">{{ item.subtitle }}</p>
+            {% endif %}
           </div>
-        </div>
-      </a>
+          <div class="dir-meta">
+            {% if item.level and item.level != "" %}
+            <span class="dir-tag {% if item.level == 'MSc' %}dir-tag--honor{% else %}dir-tag--muted{% endif %}">{{ item.level }}</span>
+            {% endif %}
+            <span class="dir-date">{{ item.year | default: item.date | date: '%Y' }}</span>
+          </div>
+        </a>
+      </article>
       {% endfor %}
     </div>
     {% endif %}
 
     <!-- Training / Professional Development -->
-    {% assign training_lectures = site.lectures | where_exp: "item", "item.type == 'training'" %}
+    {% assign training_lectures = site.lectures | where_exp: "item", "item.type == 'training'" | sort: 'date' | reverse %}
     {% if training_lectures.size > 0 %}
-    <h2 class="section-title left mt-5 mb-4">Training / Professional Development</h2>
-    <div class="grid-layout columns-auto">
-      {% for item in training_lectures reversed %}
-      <a href="{{ item.url | relative_url }}" class="card-item card-item--link">
-        <div class="card-content">
-          <h3 class="card-title">{{ item.title }}</h3>
-          {% if item.subtitle %}
-          <p class="card-text">{{ item.subtitle }}</p>
-          {% else %}
-          <p class="card-text">{{ item.excerpt | strip_html | truncatewords: 15 }}</p>
-          {% endif %}
-          <div class="card-footer">
-            <i class="fas fa-university"></i> {{ item.university }} &bull; <i class="fas fa-calendar"></i> {{ item.year }}
+    <div class="dir-header-row dir-section-gap">
+      <h2 class="section-title">Professional Training &amp; Workshops</h2>
+      <span class="dir-count">{{ training_lectures.size }} programs</span>
+    </div>
+
+    <div class="dir-list lectures-directory">
+      {% for item in training_lectures %}
+      {% assign num = forloop.index %}
+      {% if num < 10 %}{% assign num_pad = "0" | append: num %}{% else %}{% assign num_pad = num %}{% endif %}
+      <article class="dir-row dir-row--letter">
+        <a href="{{ item.url | relative_url }}" class="dir-row__link">
+          <span class="dir-num">{{ num_pad }}</span>
+          <div class="dir-main">
+            <h3 class="dir-title">{{ item.title }}</h3>
+            <p class="dir-sub">
+              {%- if item.university %}{{ item.university }}{% endif -%}
+              {%- if item.myStatus and item.myStatus != "" %} &middot; {{ item.myStatus }}{% endif -%}
+            </p>
+            {% if item.subtitle and item.subtitle != "" %}
+            <p class="dir-desc">{{ item.subtitle }}</p>
+            {% endif %}
           </div>
-        </div>
-      </a>
+          <div class="dir-meta">
+            <span class="dir-tag dir-tag--muted">Training</span>
+            <span class="dir-date">{{ item.year | default: item.date | date: '%Y' }}</span>
+          </div>
+        </a>
+      </article>
       {% endfor %}
     </div>
     {% endif %}
 
   </div>
-</div>
+</section>

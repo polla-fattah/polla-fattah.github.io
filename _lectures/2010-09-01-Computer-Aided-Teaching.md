@@ -13,14 +13,6 @@ myStatus: Instructor / Trainer
 permalink: /academy/lecture/computer-aided-teaching/
 ---
 
-## General Information
-
-- **University / context**: {{ page.university }}
-- **Department / programme**: {{ page.department }}
-- **My role**: {{ page.myStatus }}
-- **Level**: {{ page.level }}
-- **Year**: {{ page.year }}
-
 ## Overview
 
 In 2010, this professional development training was delivered to university educators and lecturers at Salahaddin University-Erbil as part of the pedagogical training programme. The course focused on empowering academic staff with modern computer-aided teaching (CAT) methodologies and integrating educational technologies into curriculum delivery.

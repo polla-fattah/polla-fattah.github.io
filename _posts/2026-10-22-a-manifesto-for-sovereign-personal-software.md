@@ -37,7 +37,7 @@ The order expresses a relationship rather than a numerical ranking: **Sovereignt
 
 ## What This Builds On: Ten Intellectual Traditions
 
-None of these concerns began in a vacuum. Rather than claiming to invent user autonomy from scratch, the site includes a dedicated **[Intellectual Lineage](/lineage/)** section ([sovereign.polla.dev/lineage](https://sovereign.polla.dev/lineage/)) with ten in-depth dossiers examining how Sovereign Software builds on, and where it deliberately diverges from, four decades of prior movements:
+None of these concerns began in a vacuum. Rather than claiming to invent user autonomy from scratch, the site includes a dedicated **[Intellectual Lineage](https://sovereign.polla.dev/lineage/)** section ([sovereign.polla.dev/lineage](https://sovereign.polla.dev/lineage/)) with ten in-depth dossiers examining how Sovereign Software builds on, and where it deliberately diverges from, four decades of prior movements:
 
 1. **Free Software (1983–Present):** Shares the commitment to user freedom, while distinguishing *operational independence* (when portable data and independent tools suffice) from cases where an irreplaceable application binary makes open source essential for functional longevity.
 2. **Digital Preservation & OAIS (1995–Present):** Adopts the standard that preserved information must remain *independently understandable*, extending it from static post-hoc archives to active software evaluation.

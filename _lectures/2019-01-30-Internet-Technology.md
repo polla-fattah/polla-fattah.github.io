@@ -12,14 +12,6 @@ myStatus: Assistant Lecturer
 permalink: /academy/lecture/internet-technology/
 ---
 
-## General Information
-
-- **University**: {{page.university}}
-- **Department**: {{page.department}}
-- **My Status**: {{page.myStatus}}
-- **Level**: {{page.level}}
-- **Year**: {{page.year}}
-
 ## Course Description
 
 This course provides a comprehensive introduction to internet technology and web development, covering fundamental concepts of web technologies and practical skills for creating interactive web applications. Students will learn the core technologies that power the modern web: HTML for structure, CSS for presentation, and JavaScript for interactivity.

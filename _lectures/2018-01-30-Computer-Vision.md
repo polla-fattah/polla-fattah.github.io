@@ -8,17 +8,9 @@ university: University of Kurdistan Hewlêr
 department: Computer Engineering Dept.
 level: MSc
 year: 2018-2020
-myStatus: VIsiting Lecturer
+myStatus: Visiting Lecturer
 permalink: /academy/lecture/computer-vision/
 ---
-
-## General Information
-
-- **University**: {{page.university}}
-- **Department**: {{page.department}}
-- **My Status**: {{page.myStatus}}
-- **Level**: {{page.level}}
-- **Year**: {{page.year}}
 
 ## Course Description
 

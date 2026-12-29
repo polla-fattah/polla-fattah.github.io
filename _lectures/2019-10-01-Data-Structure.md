@@ -12,14 +12,6 @@ myStatus: Assistant Lecturer
 permalink: /academy/lecture/data-structure/
 ---
 
-## General Information
-
-- **University**: {{page.university}}
-- **Department**: {{page.department}}
-- **My Status**: {{page.myStatus}}
-- **Level**: {{page.level}}
-- **Year**: {{page.year}}
-
 ## Course Description
 
 This course provides a comprehensive introduction to fundamental data structures and algorithms essential for software engineering. Students will learn to design, implement, and analyze various data structures using C++ programming language. The course emphasizes both theoretical understanding and practical implementation, focusing on algorithmic efficiency and elegant code design.

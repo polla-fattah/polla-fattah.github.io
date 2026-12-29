@@ -12,14 +12,6 @@ myStatus: Lecturer
 permalink: /academy/lecture/ea/
 ---
 
-## General Information
-
-- **University**: {{page.university}}
-- **Department**: {{page.department}}
-- **My Status**: {{page.myStatus}}
-- **Level**: {{page.level}}
-- **Year**: {{page.year}}
-
 ## Course Description
 
 This course bridges the gap between traditional engineering mathematics and modern software engineering applications. It provides students with the mathematical foundations necessary for understanding and implementing complex software systems, particularly those involving physical simulations, autonomous agents, and computational modeling.

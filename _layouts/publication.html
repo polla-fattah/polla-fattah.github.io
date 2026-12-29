@@ -38,21 +38,61 @@ layout: default
     {% if page.citation and page.citation != "" %}
     <section class="pub-section">
       <h2>Citation</h2>
-      <blockquote class="pub-citation">{{ page.citation }}</blockquote>
+      <div class="pub-citation-wrap">
+        <button type="button" class="pub-copy-btn" aria-label="Copy citation" title="Copy citation" data-copy-target="pub-citation-text">
+          <i class="far fa-copy" aria-hidden="true"></i>
+          <span class="pub-copy-label">Copy</span>
+        </button>
+        <blockquote id="pub-citation-text" class="pub-citation">{{ page.citation }}</blockquote>
+      </div>
     </section>
+    <script>
+      (function () {
+        var btn = document.querySelector('.pub-copy-btn');
+        if (!btn) return;
+        btn.addEventListener('click', function () {
+          var target = document.getElementById(btn.getAttribute('data-copy-target'));
+          if (!target) return;
+          var text = (target.innerText || target.textContent || '').trim();
+          function done() {
+            var label = btn.querySelector('.pub-copy-label');
+            var icon = btn.querySelector('i, svg');
+            btn.classList.add('is-copied');
+            if (label) label.textContent = 'Copied';
+            if (icon && icon.tagName === 'I') icon.className = 'fas fa-check';
+            setTimeout(function () {
+              btn.classList.remove('is-copied');
+              if (label) label.textContent = 'Copy';
+              if (icon && icon.tagName === 'I') icon.className = 'far fa-copy';
+            }, 1800);
+          }
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(text).then(done).catch(fallback);
+          } else {
+            fallback();
+          }
+          function fallback() {
+            var ta = document.createElement('textarea');
+            ta.value = text;
+            ta.style.position = 'fixed';
+            ta.style.opacity = '0';
+            document.body.appendChild(ta);
+            ta.select();
+            try { document.execCommand('copy'); done(); } catch (e) {}
+            document.body.removeChild(ta);
+          }
+        });
+      })();
+    </script>
     {% endif %}
 
     {% if has_pub_pdf or has_pub_link %}
-    <div class="pub-actions">
+    <div class="pub-actions-clean">
       {% if has_pub_pdf %}
-      <a class="btn-pill" href="{{ page.pdf | relative_url }}" target="_blank" rel="noopener">
-        <i class="fas fa-file-pdf"></i> Download PDF
-      </a>
+      <a class="post-list-more" href="{{ page.pdf | relative_url }}" target="_blank" rel="noopener">Download PDF &rarr;</a>
       {% endif %}
       {% if has_pub_link %}
-      <a class="pub-action-outline" href="{{ page.link }}" target="_blank" rel="noopener">
-        <i class="fas fa-external-link-alt"></i> {{ page.publisher | default: "Publisher Link" }}
-      </a>
+      <a class="pub-text-link" href="{{ page.link }}" target="_blank" rel="noopener">{{ page.publisher | default: "Publisher Link" }} &#8599;</a>
       {% endif %}
     </div>
     {% endif %}

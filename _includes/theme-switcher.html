@@ -16,7 +16,7 @@
     var btns = document.querySelectorAll('[data-set-theme]');
 
     function apply(theme) {
-      var next = ALLOWED[theme] ? theme : 'cobalt';
+      var next = ALLOWED[theme] ? theme : 'midnight';
       root.setAttribute('data-theme', next);
       try { localStorage.setItem(KEY, next); } catch (e) {}
       btns.forEach(function (b) {
@@ -26,7 +26,7 @@
       });
     }
 
-    apply(root.getAttribute('data-theme') || 'cobalt');
+    apply(root.getAttribute('data-theme') || 'midnight');
 
     btns.forEach(function (b) {
       b.addEventListener('click', function () {

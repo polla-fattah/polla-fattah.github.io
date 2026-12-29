@@ -2,12 +2,8 @@
 layout: default
 ---
 
-{% assign lec_bg = page.background | default: '/img/heroes/lectures.svg' %}
-{% assign lec_is_svg = false %}
-{% if lec_bg contains '.svg' %}{% assign lec_is_svg = true %}{% endif %}
-
-<div class="hero hero--pub {% if page.background and lec_is_svg == false %}has-image{% else %}has-art{% endif %}"
-     style="--hero-image: url('{{ lec_bg }}')">
+<div class="hero hero--pub has-art"
+     style="--hero-image: url('/img/heroes/lectures.svg')">
   <div class="container">
     <div class="hero-content">
       <h1>{{ page.title }}</h1>
@@ -26,7 +22,7 @@ layout: default
   </div>
 </div>
 
-<div class="entry-content">
+<div class="entry-content lecture-detail">
   <div class="container">
     {{ content }}
 

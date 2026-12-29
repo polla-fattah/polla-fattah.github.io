@@ -83,30 +83,21 @@
   {% endfor %}
 
   {% if rel_students.size > 0 %}
-  <div class="related-section">
-    <h2><i class="fas fa-users"></i>Research Team</h2>
-    <div class="people-grid">
+  <div class="pub-related-section">
+    <h2 class="pub-related-heading">{% if rel_students.size == 1 %}Research Student{% else %}Research Students{% endif %}</h2>
+    <ul class="pub-related-list">
       {% for student in rel_students %}
-      <div class="person-card">
-        <div class="person-head">
-          <div class="person-avatar"><i class="fas fa-user-graduate"></i></div>
-          <div>
-            <h3><a href="{{ student.url | relative_url }}">{{ student.title }}</a></h3>
-            <p class="person-sub">{{ student.level }} &bull; {{ student.university }}</p>
-          </div>
-        </div>
-        {% if student.research_area %}
-        <p class="person-focus"><strong>Research Focus:</strong> {{ student.research_area }}</p>
-        {% endif %}
-        {% if student.status %}
-        {% assign st_low = student.status | downcase %}
-        <span class="status-badge {% if st_low == 'completed' %}completed{% else %}active{% endif %}">
-          {{ student.status | capitalize }}
+      <li>
+        <a href="{{ student.url | relative_url }}">{{ student.title }}</a>
+        <span class="pub-related-meta">
+          {%- if student.level %}{{ student.level }}{% endif -%}
+          {%- if student.level and student.university %} &middot; {% endif -%}
+          {%- if student.university %}{{ student.university }}{% endif -%}
+          {%- if student.status %} &middot; {{ student.status | capitalize }}{% endif -%}
         </span>
-        {% endif %}
-      </div>
+      </li>
       {% endfor %}
-    </div>
+    </ul>
   </div>
   {% endif %}
 
@@ -121,32 +112,19 @@
   {% endfor %}
 
   {% if rel_pubs.size > 0 %}
-  <div class="related-section">
-    <h2><i class="fas fa-file-alt"></i>Publications</h2>
-    <div class="pub-list">
+  <div class="pub-related-section">
+    <h2 class="pub-related-heading">{% if rel_pubs.size == 1 %}Publication{% else %}Publications{% endif %}</h2>
+    <ul class="pub-related-list">
       {% for publication in rel_pubs %}
-      <div class="pub-card">
-        <div class="pub-head">
-          <div class="pub-icon"><i class="fas fa-file-alt"></i></div>
-          <div>
-            <h3><a href="{{ publication.url | relative_url }}">{{ publication.title }}</a></h3>
-            {% if publication.authors %}
-            <p class="pub-authors">{% include author-list.html authors=publication.authors %}</p>
-            {% endif %}
-            {% if publication.date %}
-            <p class="pub-date"><i class="fas fa-calendar-alt"></i>{{ publication.date | date: '%B %Y' }}</p>
-            {% endif %}
-          </div>
-        </div>
-        {% if publication.abstract %}
-        <p class="pub-abstract">{{ publication.abstract | truncate: 120 }}</p>
-        {% endif %}
-        {% if publication.type %}
-        <span class="pub-tag">{{ publication.type }}</span>
-        {% endif %}
-      </div>
+      <li>
+        <a href="{{ publication.url | relative_url }}">{{ publication.title }}</a>
+        <span class="pub-related-meta">
+          {%- if publication.date %}{{ publication.date | date: '%b %Y' }}{% endif -%}
+          {%- if publication.type %} &middot; {{ publication.type }}{% endif -%}
+        </span>
+      </li>
       {% endfor %}
-    </div>
+    </ul>
   </div>
   {% endif %}
 
@@ -161,21 +139,6 @@
     {% endif %}
   {% endfor %}
 
-  {% if rel_students.size > 0 %}
-  <div class="related-section">
-    <h2><i class="fas fa-users"></i>Research Team</h2>
-    <div class="chip-list">
-      {% for student in rel_students %}
-      <a class="chip" href="{{ student.url | relative_url }}">
-        <i class="fas fa-user-graduate"></i>
-        {{ student.title }}
-        {% if student.research_area %}<small>{{ student.research_area | truncate: 30 }}</small>{% endif %}
-      </a>
-      {% endfor %}
-    </div>
-  </div>
-  {% endif %}
-
   {%- comment -%} Collect related researches (forward + reverse) {%- endcomment -%}
   {% assign rel_researches = "" | split: "" %}
   {% for r in site.researches %}
@@ -185,17 +148,37 @@
     {% endif %}
   {% endfor %}
 
-  {% if rel_researches.size > 0 %}
-  <div class="related-section">
-    <h2><i class="fas fa-flask"></i>Related Research Projects</h2>
-    <div class="chip-list">
-      {% for r in rel_researches %}
-      <a class="chip" href="{{ r.url | relative_url }}">
-        <i class="fas fa-flask"></i>
-        {{ r.title }}
-      </a>
+  {% if rel_students.size > 0 %}
+  <div class="pub-related-section">
+    <h2 class="pub-related-heading">{% if rel_students.size == 1 %}Research Student{% else %}Research Students{% endif %}</h2>
+    <ul class="pub-related-list">
+      {% for student in rel_students %}
+      <li>
+        <a href="{{ student.url | relative_url }}">{{ student.title }}</a>
+        {% if student.level or student.university %}
+        <span class="pub-related-meta">
+          {%- if student.level %}{{ student.level }}{% endif -%}
+          {%- if student.level and student.university %} &middot; {% endif -%}
+          {%- if student.university %}{{ student.university }}{% endif -%}
+        </span>
+        {% endif %}
+      </li>
       {% endfor %}
-    </div>
+    </ul>
+  </div>
+  {% endif %}
+
+  {% if rel_researches.size > 0 %}
+  <div class="pub-related-section">
+    <h2 class="pub-related-heading">{% if rel_researches.size == 1 %}Research Project{% else %}Research Projects{% endif %}</h2>
+    <ul class="pub-related-list">
+      {% for r in rel_researches %}
+      <li>
+        <a href="{{ r.url | relative_url }}">{{ r.title }}</a>
+        {% if r.status %}<span class="pub-related-meta">{{ r.status | capitalize }}</span>{% endif %}
+      </li>
+      {% endfor %}
+    </ul>
   </div>
   {% endif %}
 {% endif %}

@@ -12,14 +12,6 @@ myStatus: Lecturer
 permalink: /academy/lecture/se/
 ---
 
-## General Information
-
-- **University**: {{page.university}}
-- **Department**: {{page.department}}
-- **My Status**: {{page.myStatus}}
-- **Level**: {{page.level}}
-- **Year**: {{page.year}}
-
 ## Course Description
 
 This course provides a comprehensive introduction to software engineering principles, methodologies, and practices. Software engineering is the systematic approach to developing, operating, and maintaining software systems, transforming coding activities into manageable, repeatable processes that can be effectively managed and transferred between development teams.

@@ -2,7 +2,6 @@
 layout: default
 title: Academy
 permalink: /academy/
-
 ---
 
 <!-- Hero Section -->
@@ -10,8 +9,8 @@ permalink: /academy/
   <div class="container">
     <div class="hero-content">
       <img src="/img/heroes/badges/academy.svg" alt="Education" class="profile-image">
-      <h1>Education Journey</h1>
-      <p class="hero-subtitle">PhD in Computer Science from the University of Nottingham, with previous degrees from Salahaddin University-Erbil.</p>
+      <h1>Academic Portfolio</h1>
+      <p class="hero-subtitle">PhD in Computer Science from the University of Nottingham, researching data mining, machine learning, and Kurdish AI.</p>
 
       <div class="hero-actions">
         <a href="/academy/educations" class="btn-pill btn-pill--ghost">Education</a>
@@ -24,155 +23,172 @@ permalink: /academy/
 
 <!-- Content Section -->
 <div class="content-section content-section--alt">
-  <div class="container">
+  <div class="container hub-wrap">
 
     <!-- Lectures -->
     <section id="Services">
-      <div class="section-header">
-        <h2><a href="/academy/lectures/">Lectures</a></h2>
+      <div class="dir-header-row">
+        <h2 class="section-title"><a href="/academy/lectures/">Lectures</a></h2>
+        <span class="dir-count">6 core courses</span>
       </div>
 
-      <div class="grid-layout rows-3">
-        <a class="mini-card" href="/academy/lecture/data-mining/">
-          <div class="card-title">Data Mining</div>
-          <div class="card-text">Data Mining studies algorithms and computational paradigms that allow computers to find patterns and regularities in databases</div>
+      <div class="hub-card-grid">
+        <a class="hub-flat-card" href="/academy/lecture/data-mining/">
+          <h3>Data Mining</h3>
+          <p>Algorithms and computational methods for uncovering patterns and regularities in large datasets.</p>
         </a>
-        <a class="mini-card" href="/academy/lecture/computer-vision/">
-          <div class="card-title">Computer Vision</div>
-          <div class="card-text">The aim is to give students a firm understanding of the theory underlying the processing and interpretation of visual information</div>
+        <a class="hub-flat-card" href="/academy/lecture/computer-vision/">
+          <h3>Computer Vision</h3>
+          <p>Theory and practice behind processing, segmenting, and interpreting visual information.</p>
         </a>
-        <a class="mini-card" href="/academy/lecture/advanced-programming/">
-          <div class="card-title">Advanced Programming</div>
-          <div class="card-text">This course introduces advanced concepts of programming languages. It also introduces many tools that are used in software engineering</div>
+        <a class="hub-flat-card" href="/academy/lecture/advanced-programming/">
+          <h3>Advanced Programming</h3>
+          <p>Modern language concepts, architecture practices, and tools used in software engineering.</p>
         </a>
-        <a class="mini-card" href="/academy/lecture/advanced-database/">
-          <div class="card-title">Advanced Database</div>
-          <div class="card-text">This course is a comprehensive study of the internals of modern database management systems</div>
+        <a class="hub-flat-card" href="/academy/lecture/advanced-database/">
+          <h3>Advanced Database</h3>
+          <p>Internals of modern database management systems, indexing, transactions, and optimization.</p>
         </a>
-        <a class="mini-card" href="/academy/lecture/data-structure/">
-          <div class="card-title">Data Structures</div>
-          <div class="card-text">This course is an introductory course to various data structures that can be used in computer science with different algorithms</div>
+        <a class="hub-flat-card" href="/academy/lecture/data-structure/">
+          <h3>Data Structures</h3>
+          <p>Foundational data structures and algorithmic trade-offs for computer science and engineering.</p>
         </a>
-        <a class="mini-card" href="/academy/lecture/ai/">
-          <div class="card-title">Artificial Intelligence</div>
-          <div class="card-text">This is an introductory course converging basic Artificial Intelligence (AI) concepts and its implementation</div>
+        <a class="hub-flat-card" href="/academy/lecture/ai/">
+          <h3>Artificial Intelligence</h3>
+          <p>Core AI concepts, search, reasoning, and introductory machine learning implementation.</p>
         </a>
+      </div>
+      <div class="post-list-actions">
+        <a class="post-list-more" href="{{ '/academy/lectures/' | relative_url }}">All Lectures &rarr;</a>
       </div>
     </section>
 
     <!-- Research -->
-    <section id="Research" class="mt-5 pt-5">
-      <div class="section-header">
-        <h2><a href="/academy/researches/">Research</a></h2>
-        <p>
-          My research focuses on <strong>data mining</strong>, <strong>machine learning</strong>, and <strong>artificial intelligence</strong>.
-          I explore innovative approaches to solve complex problems in computer science and collaborate with students and research
-          groups across various domains including robotics and computer vision.
-        </p>
+    <section id="Research" class="hub-section">
+      <div class="dir-header-row">
+        <h2 class="section-title"><a href="/academy/researches/">Research</a></h2>
       </div>
+      <p class="hub-lead">
+        My research centers on <strong>data mining</strong>, <strong>machine learning</strong>, and <strong>low-resource NLP</strong> for Kurdish, alongside applied collaborations in computer vision and medical imaging.
+      </p>
 
-      <div class="grid-layout rows-3">
+      <div class="hub-card-grid">
         {% assign sorted_researches = site.researches | sort: 'date' | reverse %}
         {% for research in sorted_researches limit:3 %}
-        <a href="{{ research.url | relative_url }}" class="card-item card-item--link panel--bar">
-          <div class="card-content">
-            <div class="card-icon"><i class="fas fa-flask"></i></div>
-            <h3 class="card-title">{{ research.title }}</h3>
-            {% if research.subtitle %}
-            <p class="card-text">{{ research.subtitle }}</p>
-            {% else %}
-            <p class="card-text">{{ research.excerpt | strip_html | truncatewords: 20 }}</p>
-            {% endif %}
-            <div class="card-footer card-footer--split">
-              <span><i class="fas fa-calendar-alt"></i> {{ research.date | date: '%B %Y' }}</span>
-              <span><i class="fas fa-arrow-right"></i></span>
-            </div>
+        <a href="{{ research.url | relative_url }}" class="hub-flat-card">
+          <span class="hub-card-meta">{{ research.date | date: '%b %Y' }}{% if research.category %} &middot; {{ research.category }}{% endif %}</span>
+          <h3>{{ research.title }}</h3>
+          {% if research.subtitle %}
+          <p>{{ research.subtitle }}</p>
+          {% else %}
+          <p>{{ research.excerpt | strip_html | truncatewords: 20 }}</p>
+          {% endif %}
+        </a>
+        {% endfor %}
+      </div>
+      <div class="post-list-actions">
+        <a class="post-list-more" href="{{ '/academy/researches/' | relative_url }}">All Research Projects &rarr;</a>
+      </div>
+    </section>
+
+    <!-- Publications & Students Strip -->
+    <section id="Call-to-Publication" class="hub-section">
+      <div class="hub-pair-grid">
+        <a class="hub-flat-card" href="/academy/publications/">
+          <span class="hub-card-meta">{{ site.publications.size }} papers</span>
+          <h3>Publications &rarr;</h3>
+          <p>Peer-reviewed papers in data mining, machine learning, Kurdish NLP, robotics, and computer vision, grouped by year with PDFs and BibTeX.</p>
+        </a>
+        <a class="hub-flat-card" href="/academy/students/">
+          <span class="hub-card-meta">{{ site.students.size }} students</span>
+          <h3>Research Students &rarr;</h3>
+          <p>MSc students supervised across AI, natural language processing, computer vision, and applied healthcare projects at SUE and UKH.</p>
+        </a>
+      </div>
+    </section>
+
+    <!-- Selected Books -->
+    <section id="Selected-Books" class="hub-section">
+      <div class="dir-header-row">
+        <h2 class="section-title"><a href="/academy/books/">Selected Books</a></h2>
+        <span class="dir-count">3 featured</span>
+      </div>
+      <div class="academy-book-shelf">
+        {% assign selected_books = site.books | where: 'featured', true | sort: 'date' | reverse %}
+        {% for book in selected_books limit:3 %}
+        <a class="academy-book-tile" href="{{ '/academy/books/' | relative_url }}">
+          <div class="academy-book-tile__cover">
+            <img src="{{ book.cover | relative_url }}" alt="Front cover of {{ book.title }}" loading="lazy">
+          </div>
+          <div class="academy-book-tile__meta">
+            <h3>{{ book.title }}</h3>
+            {% if book.date %}<span>{{ book.date | date: '%Y' }}</span>{% endif %}
           </div>
         </a>
         {% endfor %}
       </div>
-    </section>
-
-    <!-- Publications -->
-    <section id="Call-to-Publication" class="mt-5">
-      <a class="link-no-decoration" href="/academy/publications">
-        <div class="panel panel--bar" style="text-align: center;">
-          <div class="section-header">
-            <h2>Publications</h2>
-          </div>
-          <p>
-            Most of my publications are in the field of data mining and machine learning. However, I have
-            some other publications that I have done with students and research groups in other fields like Robotics and
-            Computer Vision.
-          </p>
-        </div>
-      </a>
-    </section>
-
-    <!-- Selected Books -->
-    <section id="Selected-Books" class="mt-5">
-      <div class="section-header">
-        <h2><a href="/academy/books/">Selected Books</a></h2>
-        <p>
-          A selection of books and educational resources I have authored and developed.
-        </p>
-      </div>
-
-      <div class="grid-layout rows-3 book-grid">
-        {% assign selected_books = site.books | where: 'featured', true | sort: 'date' | reverse %}
-        {% for book in selected_books limit:3 %}
-        {% include book-card.html book=book %}
-        {% endfor %}
-      </div>
-    </section>
-
-    <!-- Students -->
-    <section id="Students" class="mt-5">
-      <div class="section-header">
-        <h2><a href="/academy/students/">Research Students</a></h2>
-        <p>
-          I have the privilege of supervising MSc students in various research areas including artificial intelligence,
-          machine learning, natural language processing, computer vision, and healthcare applications. These talented
-          researchers contribute to cutting-edge projects and advance our understanding of technology applications.
-        </p>
+      <div class="post-list-actions">
+        <a class="post-list-more" href="{{ '/academy/books/' | relative_url }}">All Books &rarr;</a>
       </div>
     </section>
 
     <!-- Honours & Awards -->
-    <section id="Price" class="mt-5">
-      <div class="section-header">
-        <h2><a href="/academy/awards/">Honours &amp; Awards</a></h2>
+    <section id="Price" class="hub-section">
+      <div class="dir-header-row">
+        <h2 class="section-title"><a href="/academy/awards/">Honours &amp; Awards</a></h2>
+        <span class="dir-count">{{ site.awards.size }} records</span>
       </div>
 
-      <div class="grid-layout rows-3">
-        <a class="card-item card-item--link" href="/academy/award/2010-03-01-DAAD-Grant/">
-          <div class="card-content" style="text-align: center;">
-            <span class="card-badge">Grant</span>
-            <h3 class="card-title">DAAD</h3>
-            <p class="card-subtitle">2010</p>
-          </div>
-        </a>
-        <a class="card-item card-item--link card-item--accent" href="/academy/award/2012-04-01-Twanasazi/">
-          <div class="card-content" style="text-align: center;">
-            <span class="card-badge">Scholarship</span>
-            <h3 class="card-title">Ministry</h3>
-            <p class="card-subtitle">2012</p>
-          </div>
-        </a>
-        <a class="card-item card-item--link" href="/academy/award/2021-12-20-Certificate-of-Excellence/">
-          <div class="card-content" style="text-align: center;">
-            <span class="card-badge">Certificate</span>
-            <h3 class="card-title">Minister</h3>
-            <p class="card-subtitle">2021</p>
-          </div>
-        </a>
+      <div class="dir-list">
+        <article class="dir-row dir-row--honor">
+          <a href="/academy/award/2021-12-20-Certificate-of-Excellence/" class="dir-row__link">
+            <span class="dir-num">01</span>
+            <div class="dir-main">
+              <h3 class="dir-title">Certificate of Excellence</h3>
+              <p class="dir-sub">Ministry of Higher Education &amp; Scientific Research</p>
+            </div>
+            <div class="dir-meta">
+              <span class="dir-tag dir-tag--honor">Certificate</span>
+              <span class="dir-date">2021</span>
+            </div>
+          </a>
+        </article>
+        <article class="dir-row dir-row--honor">
+          <a href="/academy/award/2012-04-01-Twanasazi/" class="dir-row__link">
+            <span class="dir-num">02</span>
+            <div class="dir-main">
+              <h3 class="dir-title">Twanasazi PhD Scholarship</h3>
+              <p class="dir-sub">Ministry of Higher Education &amp; Scientific Research</p>
+            </div>
+            <div class="dir-meta">
+              <span class="dir-tag dir-tag--honor">Scholarship</span>
+              <span class="dir-date">2012</span>
+            </div>
+          </a>
+        </article>
+        <article class="dir-row dir-row--honor">
+          <a href="/academy/award/2010-03-01-DAAD-Grant/" class="dir-row__link">
+            <span class="dir-num">03</span>
+            <div class="dir-main">
+              <h3 class="dir-title">DAAD Training Grant</h3>
+              <p class="dir-sub">Technical University of Berlin</p>
+            </div>
+            <div class="dir-meta">
+              <span class="dir-tag dir-tag--honor">Grant</span>
+              <span class="dir-date">2010</span>
+            </div>
+          </a>
+        </article>
+      </div>
+      <div class="post-list-actions">
+        <a class="post-list-more" href="{{ '/academy/awards/' | relative_url }}">All Awards &rarr;</a>
       </div>
     </section>
 
     <!-- Universities -->
-    <section id="Universities" class="mt-5">
-      <div class="section-header">
-        <h2><a href="/jobs?category=academy">Universities</a></h2>
+    <section id="Universities" class="hub-section">
+      <div class="dir-header-row">
+        <h2 class="section-title"><a href="/jobs/?category=academy">Universities</a></h2>
       </div>
 
       <div class="uni-logo-strip">
@@ -204,15 +220,12 @@ permalink: /academy/
     </section>
 
     <!-- Official CV -->
-    <section class="mt-5">
-      <div class="section-header">
-        <h2><a href="/academy/cv/">Official CV</a></h2>
-        <p>
-          I have had the opportunity to develop skills in both the academic and business sectors, which has led me to
-          create two separate Curriculum Vitae.
-          <a href="/academy/cv/">This CV</a> highlights my academic background, including my education, research, and teaching experiences.
-        </p>
+    <section class="hub-section hub-cv-strip">
+      <div>
+        <h3>Academic Curriculum Vitae</h3>
+        <p>Complete record of degrees, teaching, publications, supervision, and academic service.</p>
       </div>
+      <a class="post-list-more" href="{{ '/academy/cv/' | relative_url }}">View Academic CV &rarr;</a>
     </section>
 
   </div>

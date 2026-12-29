@@ -12,14 +12,6 @@ myStatus: Lecturer
 permalink: /academy/lecture/advanced-database/
 ---
 
-## General Information
-
-- **University**: {{page.university}}
-- **Department**: {{page.department}}
-- **My Status**: {{page.myStatus}}
-- **Level**: {{page.level}}
-- **Year**: {{page.year}}
-
 ## Course Description
 
 This course aims to provide a thorough understanding of the underlying mechanisms and components that modern database management systems rely on to deliver efficient and reliable performance.

@@ -12,14 +12,6 @@ myStatus: Assistant Lecturer
 permalink: /academy/lecture/computer-applications/
 ---
 
-## General Information
-
-- **University**: {{page.university}}
-- **Department**: {{page.department}}
-- **My Status**: {{page.myStatus}}
-- **Level**: {{page.level}}
-- **Year**: {{page.year}}
-
 ## Course Description
 
 This course provides fundamental computer literacy and productivity skills essential for engineering students. Designed for students who may have limited prior computer experience, the course introduces essential computing concepts, operating system fundamentals, and productivity software applications commonly used in academic and professional environments.

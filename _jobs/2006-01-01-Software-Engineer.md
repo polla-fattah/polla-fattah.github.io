@@ -61,4 +61,4 @@ This role provided comprehensive experience in web development and client servic
 
 ## Transition
 
-I advanced to a leadership position as IT Manager at [SefinTel Company](/jobs/it-manager), taking on greater responsibilities in team management and project oversight.
+I advanced to a leadership position as IT Manager at [SefinTel Company](/job/it-manager), taking on greater responsibilities in team management and project oversight.

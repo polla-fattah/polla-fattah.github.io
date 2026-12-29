@@ -12,14 +12,6 @@ myStatus: Assistant Lecturer
 permalink: /academy/lecture/distributed-systems/
 ---
 
-## General Information
-
-- **University**: {{page.university}}
-- **Department**: {{page.department}}
-- **My Status**: {{page.myStatus}}
-- **Level**: {{page.level}}
-- **Year**: {{page.year}}
-
 ## Course Description
 
 This course provides a comprehensive introduction to distributed systems, covering fundamental design principles, communication mechanisms, and implementation challenges. Students will learn how to design and implement distributed applications that can operate across multiple networked computers while maintaining reliability, performance, and consistency.

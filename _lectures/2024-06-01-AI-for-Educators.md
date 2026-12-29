@@ -13,14 +13,6 @@ myStatus: Trainer of Trainers
 permalink: /academy/lecture/ai-for-educators/
 ---
 
-## General Information
-
-- **University / context**: {{ page.university }}
-- **Department / programme**: {{ page.department }}
-- **My role**: {{ page.myStatus }}
-- **Level**: {{ page.level }}
-- **Year**: {{ page.year }}
-
 ## Overview
 
 This training was designed for teachers from **non-technical disciplines** (e.g. chemistry, physics, and other subjects) to learn how to integrate artificial intelligence tools and concepts into their own teaching. Delivered as a **Trainer of Trainers (ToT)** programme, it equipped educators with practical knowledge and methods so they could bring AI into their classrooms and curricula.

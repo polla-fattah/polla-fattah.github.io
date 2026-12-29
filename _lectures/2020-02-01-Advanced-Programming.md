@@ -12,14 +12,6 @@ myStatus: Lecturer
 permalink: /academy/lecture/advanced-programming/
 ---
 
-## General Information
-
-- **University**: {{page.university}}
-- **Department**: {{page.department}}
-- **My Status**: {{page.myStatus}}
-- **Level**: {{page.level}}
-- **Year**: {{page.year}}
-
 ## Course Description
 
 This course provides an in-depth exploration of advanced programming concepts and techniques using Java as the primary language. Students will learn sophisticated programming features and tools essential for professional software engineering, including functional programming, design patterns, and clean code principles.

@@ -2,7 +2,6 @@
 layout: default
 title: Business
 permalink: /business/
-
 ---
 
 <!-- Hero Section -->
@@ -11,12 +10,12 @@ permalink: /business/
     <div class="hero-content">
       <img src="/img/heroes/badges/business.svg" alt="Professional" class="profile-image">
       <h1>Professional Portfolio</h1>
-      <p class="hero-subtitle">Driving innovation through technology, leadership, and strategic business solutions</p>
+      <p class="hero-subtitle">Software architecture, engineering leadership, and shipped production systems</p>
 
       <div class="hero-actions">
         <a href="/jobs" class="btn-pill btn-pill--ghost">Jobs</a>
         <a href="/business/projects" class="btn-pill btn-pill--ghost">Projects</a>
-        <a href="/developer" class="btn-pill btn-pill--ghost">Experience</a>
+        <a href="/toolkit/" class="btn-pill btn-pill--ghost">Toolkit</a>
       </div>
     </div>
   </div>
@@ -24,163 +23,128 @@ permalink: /business/
 
 <!-- Content Section -->
 <div class="content-section content-section--alt">
-  <div class="container">
+  <div class="container hub-wrap">
 
-    <!-- Technical Experiences -->
-    <section class="panel">
-      <div class="section-header">
-        <h2>Technical Experiences</h2>
+    <!-- Flagship Projects -->
+    <section class="hub-panel">
+      <div class="dir-header-row">
+        <h2 class="section-title"><a href="/business/projects">Selected Projects</a></h2>
+        <span class="dir-count">6 featured</span>
       </div>
-      <div class="row">
-        <div class="col-12 col-lg-8">
-          <ul class="experience-list">
-            {% for e in site.data.businessExp reversed %}
-            <li>{{ e.label }}:<i> {{ e.explanation }} </i></li>
-            {% endfor %}
-          </ul>
-        </div>
-        <div class="col-12 col-lg-4">
-          <img src="/img/portraits/standing.png" alt="Polla Fattah" class="img-fluid rounded">
-        </div>
+
+      <div class="hub-card-grid">
+        <a class="hub-flat-card" href="/business/project/2026-10-19-todoz/">
+          <span class="hub-card-meta">2026 &middot; Personal</span>
+          <h3>ToDoz</h3>
+          <p>Offline-first personal task manager with self-hosted sync, built around sovereign personal software principles.</p>
+        </a>
+        <a class="hub-flat-card" href="/business/project/2026-10-26-dengy-pertwk-audiobook/">
+          <span class="hub-card-meta">2026 &middot; Pertwk</span>
+          <h3>Dengy Pertwk</h3>
+          <p>Kurdish audiobook platform with a Flutter mobile player, Laravel admin studio, and Python channel ingestion.</p>
+        </a>
+        <a class="hub-flat-card" href="/business/project/2026-09-09-truck-weight-management/">
+          <span class="hub-card-meta">2026 &middot; SmartGate</span>
+          <h3>Truck Weight Management</h3>
+          <p>Industrial weighbridge system linked directly to scale hardware for tickets, net loads, and portal accounting.</p>
+        </a>
+        <a class="hub-flat-card" href="/business/project/2026-08-03-exam-invigilation-system/">
+          <span class="hub-card-meta">2026 &middot; MoE</span>
+          <h3>Exam Invigilation System</h3>
+          <p>On-premise Docker Compose tool for conflict-checked hall manager rotation across Erbil exam centers.</p>
+        </a>
+        <a class="hub-flat-card" href="/business/project/2026-06-26-multi-tenant-retail-shop/">
+          <span class="hub-card-meta">2026 &middot; Gredoz</span>
+          <h3>Multi-Tenant Retail Platform</h3>
+          <p>Dual-gateway Laravel core, offline-capable POS register, merchant back-office, marketplace, and driver apps.</p>
+        </a>
+        <a class="hub-flat-card" href="/business/project/2023-03-20-Recrete-Notary_System/">
+          <span class="hub-card-meta">2023 &middot; SmartGate</span>
+          <h3>Notary System 2.0</h3>
+          <p>Modernized public-sector notary platform improving reliability, document workflows, and service quality.</p>
+        </a>
+      </div>
+
+      <div class="post-list-actions">
+        <a class="post-list-more" href="{{ '/business/projects' | relative_url }}">All Projects &rarr;</a>
       </div>
     </section>
 
-    <!-- Projects -->
-    <section class="mt-5">
-      <div class="section-header">
-        <h2><a href="/business/projects">Projects</a></h2>
+    <!-- Toolkit -->
+    <section class="hub-section">
+      <div class="dir-header-row">
+        <h2 class="section-title"><a href="/toolkit/">Toolkit</a></h2>
       </div>
-
-      <div class="grid-layout rows-3">
-        <a class="card-item card-item--link panel--bar" href="/business/project/2013-12-01-measure-behaviour-changes/">
-          <div class="card-content">
-            <div class="card-head">
-              <div class="card-head-icon"><i class="fas fa-chart-line"></i></div>
-              <h3 class="card-title">Behavior Analysis</h3>
-            </div>
-            <p class="card-text">Measuring Behavior Changes of the players of public goods game</p>
-          </div>
-        </a>
-        <a class="card-item card-item--link panel--bar" href="/business/project/2014-10-01-salahaddin-uni-website/">
-          <div class="card-content">
-            <div class="card-head">
-              <div class="card-head-icon"><i class="fas fa-globe"></i></div>
-              <h3 class="card-title">SUE's WebSite</h3>
-            </div>
-            <p class="card-text">Design and implement Salahaddin University-Erbil website.</p>
-          </div>
-        </a>
-        <a class="card-item card-item--link panel--bar" href="/business/project/2020-07-01-Notary-System/">
-          <div class="card-content">
-            <div class="card-head">
-              <div class="card-head-icon"><i class="fas fa-stamp"></i></div>
-              <h3 class="card-title">Notary System</h3>
-            </div>
-            <p class="card-text">Supervise the Quality of Services of the Notary system of the KRG</p>
-          </div>
-        </a>
-        <a class="card-item card-item--link panel--bar" href="/business/project/2016-08-01-AI-playing-Dots-and-Boxes-Game/">
-          <div class="card-content">
-            <div class="card-head">
-              <div class="card-head-icon"><i class="fas fa-robot"></i></div>
-              <h3 class="card-title">AI Player</h3>
-            </div>
-            <p class="card-text">AI Performance measurement in playing dots and boxes game.</p>
-          </div>
-        </a>
-        <a class="card-item card-item--link panel--bar" href="/business/project/2022-07-01-Photo-Gallery/">
-          <div class="card-content">
-            <div class="card-head">
-              <div class="card-head-icon"><i class="fas fa-images"></i></div>
-              <h3 class="card-title">Photo Gallery</h3>
-            </div>
-            <p class="card-text">A portable stand-alone image manager application created with Flutter</p>
-          </div>
-        </a>
-        <a class="card-item card-item--link panel--bar" href="/business/project/2016-05-01-Fishtank-Simulation/">
-          <div class="card-content">
-            <div class="card-head">
-              <div class="card-head-icon"><i class="fas fa-fish"></i></div>
-              <h3 class="card-title">Fish Tank</h3>
-            </div>
-            <p class="card-text">Leading a team to create a simulation for fish in a tank using openGL</p>
-          </div>
-        </a>
-      </div>
-      <div class="clearfix mt-3">
-        <a class="btn-pill float-right" href="{{ "/business/projects" | relative_url }}">All Projects &#129146;</a>
-      </div>
-    </section>
-
-    <!-- Development Skills -->
-    <section class="panel mt-5">
-      <div class="section-header">
-        <h2><a href="/developer">Technical Stack</a></h2>
-        <p>
-          Through the years I have picked up quite a few tools that helped me in my career. The tools range from
-          communication, management, design and version control.
-          I have also enjoyed using multiple programming languages for various purposes and used the best fit
-          language/paradigm for the task.
-        </p>
-      </div>
+      <p class="hub-lead">
+        Languages, frameworks, databases, and engineering tools I rely on across research prototypes and production software.
+      </p>
       <div class="skill-tiles">
         {% for skillSet in site.data.developerSkills %}
-        <a href="{{ skillSet.skills.first.link }}" target="{{ skillSet.skills.first.name }}" class="skill-tile">
+        <a href="{{ skillSet.skills.first.link }}" target="_blank" rel="noopener" class="skill-tile" title="{{ skillSet.skills.first.name }}">
           {{ skillSet.skills.first.icon }}
         </a>
         {% endfor %}
       </div>
-      <div class="clearfix">
-        <a class="btn-pill float-right" href="{{ "/developer/" | relative_url }}">More Tools &#129146;</a>
+      <div class="post-list-actions">
+        <a class="post-list-more" href="{{ '/toolkit/' | relative_url }}">Full Toolkit &rarr;</a>
       </div>
     </section>
 
-    <!-- Jobs -->
-    <section class="mt-5">
-      <div class="section-header">
-        <h2><a href="/jobs?category=business">Jobs</a></h2>
+    <!-- Industry Roles (Cards) -->
+    <section class="hub-section">
+      <div class="dir-header-row">
+        <h2 class="section-title"><a href="/jobs/?category=business">Industry Roles</a></h2>
+        <span class="dir-count">3 highlights</span>
       </div>
-      <div class="jobs-grid">
-        <a class="job-row" href="/job/chief-software-engineer-inforr">
-          <img src="/img/icons/color-a.png" class="job-icon" alt="Chief Software Engineer">
-          <div class="job-content">
-            <h3 class="job-title">Chief Software Engineer</h3>
-            <p class="job-company">SmartGate Company</p>
-          </div>
-        </a>
 
-        <a class="job-row" href="/job/software-consultant">
-          <img src="/img/icons/color-b.png" class="job-icon" alt="Software Consultant">
-          <div class="job-content">
-            <h3 class="job-title">Software Consultant</h3>
-            <p class="job-company">InfoRR Company</p>
-          </div>
+      <div class="hub-card-grid">
+        <a class="hub-flat-card" href="/job/chief-software-engineer-inforr">
+          <span class="hub-card-meta">Leadership</span>
+          <h3>Chief Software Engineer</h3>
+          <p>SmartGate Company</p>
         </a>
+        <a class="hub-flat-card" href="/job/software-consultant">
+          <span class="hub-card-meta">Consulting</span>
+          <h3>Software Consultant</h3>
+          <p>InfoRR Company</p>
+        </a>
+        <a class="hub-flat-card" href="/job/leading-developer-sue">
+          <span class="hub-card-meta">Engineering</span>
+          <h3>Leading Developer</h3>
+          <p>Salahaddin University-Erbil</p>
+        </a>
+      </div>
 
-        <a class="job-row" href="/job/leading-developer-sue">
-          <img src="/img/icons/color-c.png" class="job-icon" alt="Leading Developer">
-          <div class="job-content">
-            <h3 class="job-title">Leading Developer</h3>
-            <p class="job-company">Salahaddin University</p>
-          </div>
-        </a>
+      <div class="post-list-actions">
+        <a class="post-list-more" href="{{ '/jobs/?category=business' | relative_url }}">All Business Roles &rarr;</a>
       </div>
-      <div class="clearfix mt-3">
-        <a class="btn-pill float-right" href="{{ "/jobs/?category=business" | relative_url }}">Previous Jobs &#129146;</a>
+    </section>
+
+    <!-- Technical Experiences -->
+    <section class="hub-section">
+      <div class="dir-header-row">
+        <h2 class="section-title">Technical Experience</h2>
+        <span class="dir-count">{{ site.data.businessExp.size }} areas</span>
       </div>
+      <dl class="hub-exp-ledger">
+        {% for e in site.data.businessExp reversed %}
+        {% assign num = forloop.index %}
+        {% if num < 10 %}{% assign num_pad = "0" | append: num %}{% else %}{% assign num_pad = num %}{% endif %}
+        <div class="hub-exp-ledger__row">
+          <dt><span class="hub-exp-ledger__num">{{ num_pad }}</span> {{ e.label }}</dt>
+          <dd>{{ e.explanation }}</dd>
+        </div>
+        {% endfor %}
+      </dl>
     </section>
 
     <!-- Official CV -->
-    <section class="panel mt-5" style="text-align: center;">
-      <div class="section-header">
-        <h2><a href="/business/cv/">Official CV</a></h2>
-        <p>
-          I have had the opportunity to develop skills in both the academic and business sectors, which has led me to
-          create two separate Curriculum Vitae.
-          <a href="/business/cv/">This CV</a> showcases my experiences and abilities in the business field, including relevant career projects
-          and skills.
-        </p>
+    <section class="hub-section hub-cv-strip">
+      <div>
+        <h3>Business Curriculum Vitae</h3>
+        <p>A concise overview of my software engineering roles, delivered systems, and technical leadership.</p>
       </div>
+      <a class="post-list-more" href="{{ '/business/cv/' | relative_url }}">View Business CV &rarr;</a>
     </section>
 
   </div>

@@ -4,35 +4,39 @@ title: Publications
 permalink: /academy/publications/
 ---
 
+{% assign pubs = site.publications | where_exp: "item", "item.published != false" | sort: "date" | reverse %}
+
 <!-- Hero Section -->
 <section class="hero has-art" style="--hero-image: url('/img/heroes/publications.svg')">
-  <div class="hero-content">
-    <h1>Research Publications</h1>
-    <p class="hero-subtitle">Exploring the frontiers of knowledge through academic research</p>
+  <div class="container">
+    <div class="hero-content">
+      <h1>Research Publications</h1>
+      <p class="hero-subtitle">Peer-reviewed journal articles, conference papers, and collaborative research works</p>
+      <p class="pub-meta-line">{{ pubs.size }} publications &middot; grouped by year</p>
+    </div>
   </div>
 </section>
 
 <!-- Publications Content -->
 <section class="content-section content-section--alt">
-  <div class="container">
-    <div class="section-header">
-      <h2>Published Works</h2>
-      <p>A collection of my academic contributions to the field of computer science and artificial intelligence</p>
-    </div>
+  <div class="container dir-page-wrap">
+    {% assign current_year = "" %}
+    {% assign pub_index = 0 %}
 
-    <div class="grid-layout columns-2">
-      {% assign pubs = site.publications | where_exp: "item", "item.published != false" | sort: "date" | reverse %}
-      {% for publication in pubs %}
-      <div class="pub-card">
-        <div class="pub-head">
-          <div class="pub-icon"><i class="fas fa-file-alt"></i></div>
-          <div>
-            <h3><a href="{{ publication.url | relative_url }}">{{ publication.title }}</a></h3>
-            {% if publication.authors %}
-            <p class="pub-authors">{% include author-list.html authors=publication.authors %}</p>
-            {% endif %}
-          </div>
-        </div>
+    {% assign grouped_pubs = pubs | group_by_exp: "item", "item.date | date: '%Y'" %}
+    {% for year_group in grouped_pubs %}
+    <div class="dir-year-group">
+      <div class="dir-year-header">
+        <span class="dir-year-badge">{{ year_group.name }}</span>
+        <span class="dir-year-line"></span>
+        <span class="dir-count">{{ year_group.items.size }} {% if year_group.items.size == 1 %}paper{% else %}papers{% endif %}</span>
+      </div>
+
+      <div class="dir-list publications-directory">
+        {% for publication in year_group.items %}
+        {% assign pub_index = pub_index | plus: 1 %}
+        {% if pub_index < 10 %}{% assign num_pad = "0" | append: pub_index %}{% else %}{% assign num_pad = pub_index %}{% endif %}
+
         {% assign pub_researches = "" | split: "" %}
         {% for r in site.researches %}
           {% assign r_slug = r.path | split: "/" | last | split: "." | first %}
@@ -40,26 +44,49 @@ permalink: /academy/publications/
             {% assign pub_researches = pub_researches | push: r %}
           {% endif %}
         {% endfor %}
-        <div class="pub-meta">
-          {% if pub_researches.size > 0 %}
-            {% for r in pub_researches %}
-            <a class="pub-project-link" href="{{ r.url | relative_url }}" title="Research project: {{ r.title }}">
-              <i class="fas fa-flask"></i> {{ r.title }}
-            </a>
-            {% endfor %}
-          {% endif %}
-          <span>{{ publication.date | date: '%B %d, %Y' }}</span>
-          {% if publication.pdf %}
-          <a class="pub-pdf" href="{{ publication.pdf | relative_url }}" target="_blank" rel="noopener" title="Download PDF"><i class="fas fa-file-pdf"></i> PDF</a>
-          {% endif %}
-        </div>
-      </div>
-      {% endfor %}
-    </div>
 
-    <div class="text-center" style="margin-top: 48px;">
-      <a class="btn-pill" href="{{ '/assets/publications/publications.bib' | relative_url }}" download>
-        <i class="fas fa-quote-right" style="margin-right: 6px;"></i> Download full BibTeX
+        <article class="dir-row pub-dir-row">
+          <div class="pub-dir-row__inner">
+            <span class="dir-num">{{ num_pad }}</span>
+            <div class="dir-main">
+              <h3 class="dir-title">
+                <a href="{{ publication.url | relative_url }}">{{ publication.title }}</a>
+              </h3>
+              {% if publication.authors %}
+              <p class="dir-sub pub-dir-authors">{% include author-list.html authors=publication.authors %}</p>
+              {% endif %}
+              {% if publication.publisher and publication.publisher != "" %}
+              <p class="dir-desc">{{ publication.publisher }}{% if publication.page and publication.page != "" %} &middot; pp. {{ publication.page }}{% endif %}</p>
+              {% endif %}
+            </div>
+            <div class="pub-dir-meta">
+              {% if publication.type and publication.type != "" %}
+              <span class="dir-tag dir-tag--muted">{{ publication.type }}</span>
+              {% endif %}
+              <span class="dir-date">{{ publication.date | date: '%b %Y' }}</span>
+              <div class="pub-dir-links">
+                {% if publication.pdf %}
+                <a class="pub-dir-action" href="{{ publication.pdf | relative_url }}" target="_blank" rel="noopener" title="Download PDF">
+                  <i class="fas fa-file-pdf"></i> PDF
+                </a>
+                {% endif %}
+                {% if pub_researches.size > 0 %}
+                <a class="pub-dir-action" href="{{ pub_researches.first.url | relative_url }}" title="Research project: {{ pub_researches.first.title }}">
+                  <i class="fas fa-flask"></i> Project
+                </a>
+                {% endif %}
+              </div>
+            </div>
+          </div>
+        </article>
+        {% endfor %}
+      </div>
+    </div>
+    {% endfor %}
+
+    <div class="post-list-actions" style="margin-top: 38px;">
+      <a class="post-list-more" href="{{ '/assets/publications/publications.bib' | relative_url }}" download>
+        <i class="fas fa-quote-right"></i> Download full BibTeX
       </a>
     </div>
   </div>

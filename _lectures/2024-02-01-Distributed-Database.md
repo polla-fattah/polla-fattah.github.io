@@ -1,7 +1,7 @@
 ---
 layout: lecture
 title: Distributed Database
-subtitle: ""
+subtitle: "Design, Query Processing, Transactions, and Replication in Distributed Databases"
 date: 2024-02-01
 background: /img/academy/lectures/database.png
 university: Salahaddin University-Erbil
@@ -11,14 +11,6 @@ year: 2024-Current
 myStatus: Lecturer
 permalink: /academy/lecture/distributed-database/
 ---
-
-## General Information
-
-- **University**: {{page.university}}
-- **Department**: {{page.department}}
-- **My Status**: {{page.myStatus}}
-- **Level**: {{page.level}}
-- **Year**: {{page.year}}
 
 ## Course Description
 
