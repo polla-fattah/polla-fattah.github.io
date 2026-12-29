@@ -2,6 +2,7 @@
 layout: default
 title: Publications
 permalink: /academy/publications/
+description: "Journal and conference publications by Polla Fattah."
 ---
 
 {% assign pubs = site.publications | where_exp: "item", "item.published != false" | sort: "date" | reverse %}

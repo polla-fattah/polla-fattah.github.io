@@ -8,7 +8,8 @@
     {% else %}{{ site.title | escape }}{% endif %}
   </title>
 
-  <meta name="description" content="{{ page.excerpt | default: site.description | strip_html | normalize_whitespace | truncate: 160 | escape }}">
+  {% include meta-description.html %}
+  <meta name="description" content="{{ meta_desc }}">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -24,7 +25,8 @@
     })();
   </script>
 
-  <script defer src="https://use.fontawesome.com/releases/v5.15.3/js/all.js" crossorigin="anonymous"></script>
+  <!-- Icons as CSS and web fonts: far lighter than the all-icons script -->
+  <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.15.3/css/all.css" crossorigin="anonymous">
 
   <link rel="stylesheet" href="{{"/assets/main.css" | relative_url }}">
   <link rel="canonical" href="{{ page.url | replace:'index.html','' | absolute_url }}">
@@ -37,7 +39,7 @@
   <meta property="og:type" content="{% if page.layout == 'post' %}article{% else %}website{% endif %}">
   <meta property="og:url" content="{{ page.url | absolute_url }}">
   <meta property="og:title" content="{{ page.title | escape }} - {{ site.title | escape }}">
-  <meta property="og:description" content="{{ page.excerpt | strip_html | normalize_whitespace | truncate: 160 | escape }}">
+  <meta property="og:description" content="{{ meta_desc }}">
   {% assign og_img = page.background | default: '/img/brand/og/p.png' %}
   {% assign og_img_lower = og_img | downcase %}
   {% if og_img_lower contains '.svg' %}{% assign og_img = '/img/brand/og/p.png' %}{% assign og_img_lower = og_img %}{% endif %}
@@ -80,7 +82,7 @@
   {% if page.title and page.excerpt %}
   <!-- Dynamic Twitter tags for posts and pages with front matter -->
   <meta name="twitter:title" content="{{ page.title | escape }} - {{ site.title | escape }}">
-  <meta name="twitter:description" content="{{ page.excerpt | strip_html | normalize_whitespace | truncate: 160 | escape }}">
+  <meta name="twitter:description" content="{{ meta_desc }}">
   <meta name="twitter:image" content="{{ og_img | absolute_url }}">
   {% else %}
   <!-- Static Twitter tags for main page and pages without front matter -->

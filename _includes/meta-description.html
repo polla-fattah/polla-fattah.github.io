@@ -1,0 +1,28 @@
+{%- comment -%}
+  Sets `meta_desc` for the search and sharing tags. A page's own `description`
+  wins. Posts and collection entries otherwise use the start of their text with
+  the headings removed, so they don't all read "Highlights" or "Abstract".
+{%- endcomment -%}
+{%- if page.description -%}
+  {%- assign meta_desc = page.description -%}
+{%- elsif page.collection -%}
+  {%- assign meta_desc = '' -%}
+  {%- assign parts = page.content | split: '<h' -%}
+  {%- for part in parts -%}
+    {%- assign first = part | slice: 0, 1 -%}
+    {%- if '123456' contains first and part contains '</h' -%}
+      {%- assign body = part | split: '</h' -%}
+      {%- assign text = body[1] | slice: 2, 2000 -%}
+    {%- elsif forloop.first -%}
+      {%- assign text = part -%}
+    {%- else -%}
+      {%- assign text = part | prepend: '<h' -%}
+    {%- endif -%}
+    {%- assign meta_desc = meta_desc | append: ' ' | append: text -%}
+  {%- endfor -%}
+{%- else -%}
+  {%- assign meta_desc = page.excerpt -%}
+{%- endif -%}
+{%- assign meta_desc = meta_desc | strip_html | normalize_whitespace | strip -%}
+{%- if meta_desc == '' -%}{%- assign meta_desc = page.subtitle | default: site.description -%}{%- endif -%}
+{%- assign meta_desc = meta_desc | strip_html | normalize_whitespace | truncate: 160 | escape -%}
