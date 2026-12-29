@@ -10,11 +10,6 @@ author: "Polla Fattah"
 usemathjax: false
 ---
 <style>
-  video {
-  /* override other styles to make responsive */
-  width: 100%    !important;
-  height: auto   !important;
-}
 body p {text-align: justify}
 </style>
 
@@ -24,10 +19,7 @@ In the interview with the KTV [^1] I discussed the history, the mission, and the
 ## Mission & Vision
 The software engineering department's mission is to teach and prepare liberally educated, articulate, and skilled software engineers for leadership and professional careers and for advanced study. A central objective of our department program is to contribute to society by advancing the fields of software engineering through innovations in teaching and research thus enhancing student knowledge through interactive instruction, global engagement, and experiential learning, also the program will serve as a resource to inform society about innovations related to the production and uses of computers and software.[^2]
 
-<video  controls>
-  <source src="/img/posts/2022-03-16-software-engineering/video.mp4" type="video/mp4">
-  Your browser does not support videos.
-</video>
+{% include youtube.html id="xnRUxYGDET4" title="Kurdistan TV interview on software engineering" %}
 
 Graduates of the software engineering department will be recognized as innovative leaders in the field of software engineering by their work in software development in a myriad of application areas, and through their work in advanced study and research. The department will continue to be known for its passion for teaching these students and for their knowledge, expertise, and innovation in advancing the frontiers of knowledge in software engineering.[^2]
 

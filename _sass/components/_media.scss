@@ -69,6 +69,15 @@ figcaption {
   }
 }
 
+// Vertical videos (YouTube Shorts): a narrow 9:16 frame instead of 16:9.
+.video-container--short {
+  max-width: 340px;
+  margin-inline: auto;
+  padding-bottom: 0;
+  height: auto;
+  aspect-ratio: 9 / 16;
+}
+
 @media (min-width: $bp-xl) {
   .video-container {
     max-width: 800px;

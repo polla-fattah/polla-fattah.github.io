@@ -1,7 +1,7 @@
-<div class="video-container--embed">
+<div class="video-container--embed{% if include.vertical %} video-container--short{% endif %}">
   <iframe
     src="https://www.youtube.com/embed/{{ include.id }}"
-    title="YouTube video"
+    title="{{ include.title | default: 'YouTube video' | escape }}"
     allowfullscreen>
   </iframe>
 </div>

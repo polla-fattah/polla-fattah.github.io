@@ -35,12 +35,9 @@ One of the most meaningful activities during our visit was the environmental cle
 
 This activity aligned perfectly with our educational philosophy of combining academic learning with social responsibility. The students showed remarkable initiative and pride in maintaining the cleanliness and dignity of these historic sites.
 
-<div style="text-align: center; margin: 20px 0;">
-  <video controls style="max-width: 100%; height: auto; border-radius: 8px; box-shadow: 0 4px 8px rgba(0,0,0,0.1);">
-    <source src="/img/posts/2023-06-18-Akre-Visit/akre.mp4" type="video/mp4">
-    Your browser does not support the video tag.
-  </video>
-  <p style="font-style: italic; color: #666; margin-top: 10px;">Tourist guide thanking our students for their environmental cleanup activities at the historic sites</p>
+<div class="video-container">
+  {% include youtube.html id="2VT6xI0EcPU" title="Akre Adventure" vertical=true %}
+  <p>Tourist guide thanking our students for their environmental cleanup activities at the historic sites</p>
 </div>
 
 ## Cultural Experiences and Local Traditions
