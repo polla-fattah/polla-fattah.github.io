@@ -4,7 +4,7 @@ title: "IT: Linux Server Administration"
 establishment: "Computer Science (Informatik)"
 rank: "IT Administrator"
 final_work_label: "Final Project"
-final_work: "Crating virtual servers that are essential for running a university"
+final_work: "Creating virtual servers that are essential for running a university"
 permalink: "educations/IT-Administration"
 awarding_body: "Technical University of Berlin"
 date: 2010-11-15

@@ -3,7 +3,9 @@ layout: default
 ---
 
 {% assign proj_bg = page.background | default: '/img/heroes/projects.svg' %}
-<div class="hero hero--pub {% if page.background %}has-image{% else %}has-art{% endif %}"
+{% assign proj_is_svg = false %}
+{% if proj_bg contains '.svg' %}{% assign proj_is_svg = true %}{% endif %}
+<div class="hero hero--pub {% if page.background and proj_is_svg == false %}has-image{% else %}has-art{% endif %}"
      style="--hero-image: url('{{ proj_bg }}')">
   <div class="container">
     <div class="hero-content">

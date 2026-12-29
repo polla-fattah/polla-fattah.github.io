@@ -1,7 +1,7 @@
 ---
 layout: education
 title: "Diploma: Scientific Studies"
-establishment: "Kurdistan High School–Hawler"
+establishment: "Kurdistan High School, Hawler"
 rank: "Diploma"
 final_work_label: "Major"
 final_work: "Scientific Studies"
@@ -14,7 +14,7 @@ end_date: 2000-07-01 23:45:13 +0300
 background: "/img/academy/educations/kurdistany-kwran.jpg"
 ---
 
-## Kudistan High School for Boys
+## Kurdistan High School for Boys
 
 Is one of the best schools in the Erbil and Kurdistan. The main study is in Kurdish language. This school is famous of producing the highest number of graduates that attend STEM subject colleges specially Engineering and Medical. At my time Mr Aras was the principal of this school. I had the privilege to study at the hands of the best teachers in the Kurdistan. I have learned a lot of subjects in this school. Along side with other activities like playing football, chess and drawing.
 
@@ -26,7 +26,7 @@ While the main focus was in Scientific subjects, we have also learned other subj
   - Mathematics
   - Physics
   - Chemistry
-  - Boilogy
+  - Biology
 - Languages
   - Kurdish
   - Arabic and Religious
@@ -49,7 +49,7 @@ The diploma certificate can be found in this [link](/img/academy/educations/depl
     <ul>
       <li style="list-style: none;">
           <i class="fas fa-map-marker"></i>
-          <span class="address-label">Kudistan&nbsp;High&nbsp;School</span>
+          <span class="address-label">Kurdistan&nbsp;High&nbsp;School</span>
       </li>
       <li style="list-style: none;">
           <i class="fas fa-road"></i>

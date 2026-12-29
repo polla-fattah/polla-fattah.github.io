@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1b2230"/>
+      <stop offset="0.55" stop-color="#232e40"/>
+      <stop offset="1" stop-color="#2b384d"/>
+    </linearGradient>
+    <radialGradient id="glowR" cx="0.78" cy="0.48" r="0.46">
+      <stop offset="0" stop-color="#c9973f" stop-opacity="0.16"/>
+      <stop offset="0.6" stop-color="#7aa2cc" stop-opacity="0.05"/>
+      <stop offset="1" stop-color="#c9973f" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowL" cx="0.16" cy="0.72" r="0.34">
+      <stop offset="0" stop-color="#7aa2cc" stop-opacity="0.10"/>
+      <stop offset="1" stop-color="#7aa2cc" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="fineGrid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#c9973f" stroke-opacity="0.035" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1600" height="900" fill="#222c3d"/>
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <rect width="1600" height="900" fill="url(#fineGrid)"/>
+  <rect width="1600" height="900" fill="url(#glowR)"/>
+  <rect width="1600" height="900" fill="url(#glowL)"/>
+  <g stroke="#c9973f" stroke-opacity="0.06" stroke-width="1.5" fill="none">
+    <line x1="-80" y1="880" x2="680" y2="-80"/>
+    <line x1="940" y1="960" x2="1680" y2="40"/>
+  </g>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    
+        <g transform="translate(80 540)" stroke="#c9973f" stroke-opacity="0.13" stroke-width="3">
+          <path d="M 20 50 L 20 15 L 55 15 M 225 15 L 260 15 L 260 50 M 20 155 L 20 190 L 55 190 M 225 190 L 260 190 L 260 155"/>
+          <rect x="55" y="72" width="170" height="60" rx="8" stroke="#7aa2cc" stroke-opacity="0.16"/>
+        </g>
+  </g>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    
+        <g transform="translate(1010 155)">
+          <!-- Viewfinder corner brackets -->
+          <g stroke="#c9973f" stroke-opacity="0.32" stroke-width="6">
+            <path d="M 30 90 L 30 30 L 95 30"/>
+            <path d="M 425 30 L 490 30 L 490 90"/>
+            <path d="M 30 430 L 30 490 L 95 490"/>
+            <path d="M 425 490 L 490 490 L 490 430"/>
+          </g>
+          <!-- Optical crosshair & lens rings -->
+          <circle cx="260" cy="210" r="115" stroke="#7aa2cc" stroke-opacity="0.16" stroke-width="2" stroke-dasharray="8 8"/>
+          <circle cx="260" cy="210" r="74" stroke="#7aa2cc" stroke-opacity="0.22" stroke-width="3"/>
+          <line x1="260" y1="70" x2="260" y2="120" stroke="#c9973f" stroke-opacity="0.22" stroke-width="3"/>
+          <line x1="260" y1="300" x2="260" y2="330" stroke="#c9973f" stroke-opacity="0.22" stroke-width="3"/>
+          <line x1="120" y1="210" x2="170" y2="210" stroke="#c9973f" stroke-opacity="0.22" stroke-width="3"/>
+          <line x1="350" y1="210" x2="400" y2="210" stroke="#c9973f" stroke-opacity="0.22" stroke-width="3"/>
+          <!-- Detected License Plate Frame -->
+          <rect x="95" y="348" width="330" height="96" rx="12" stroke="#c9973f" stroke-opacity="0.36" stroke-width="5" fill="#c9973f" fill-opacity="0.05"/>
+          <line x1="148" y1="348" x2="148" y2="444" stroke="#c9973f" stroke-opacity="0.26" stroke-width="3.5"/>
+          <!-- Abstract plate character blocks (no real text) -->
+          <g stroke="#7aa2cc" stroke-opacity="0.34" stroke-width="5">
+            <rect x="175" y="376" width="28" height="40" rx="4"/>
+            <rect x="218" y="376" width="28" height="40" rx="4"/>
+            <line x1="266" y1="396" x2="282" y2="396"/>
+            <rect x="302" y="376" width="28" height="40" rx="4"/>
+            <rect x="345" y="376" width="28" height="40" rx="4"/>
+            <rect x="386" y="376" width="20" height="40" rx="4"/>
+          </g>
+          <!-- Laser scan line -->
+          <line x1="55" y1="396" x2="465" y2="396" stroke="#c9973f" stroke-opacity="0.22" stroke-width="2" stroke-dasharray="10 6"/>
+        </g>
+  </g>
+</svg>

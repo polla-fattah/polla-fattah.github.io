@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 500" role="img" aria-label="WEIGHBRIDGE TWS">
+  <defs>
+    <linearGradient id="winBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0f172a"/>
+      <stop offset="1" stop-color="#131d31"/>
+    </linearGradient>
+    <linearGradient id="goldFill" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#c9973f"/>
+      <stop offset="1" stop-color="#dfa94e"/>
+    </linearGradient>
+  </defs>
+  <!-- Outer App Window -->
+  <rect width="920" height="500" rx="14" fill="#11192c"/>
+  <rect width="920" height="500" rx="14" fill="url(#winBg)"/>
+  <!-- Top Window Chrome -->
+  <rect width="920" height="44" rx="14" fill="#182338"/>
+  <rect y="30" width="920" height="14" fill="#182338"/>
+  <line x1="0" y1="44" x2="920" y2="44" stroke="#26354d" stroke-width="1"/>
+  <circle cx="24" cy="22" r="5.5" fill="#475569"/>
+  <circle cx="42" cy="22" r="5.5" fill="#475569"/>
+  <circle cx="60" cy="22" r="5.5" fill="#475569"/>
+  <rect x="260" y="10" width="400" height="24" rx="6" fill="#0f172a" stroke="#26354d" stroke-width="1"/>
+  <text x="460" y="26" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#94a3b8">tws-station / scale-01 · live-serial-link</text>
+  <text x="896" y="26" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#c9973f">WEIGHBRIDGE TWS</text>
+  
+        <!-- Top Left: Live Digital Scale Readout -->
+        <rect x="24" y="64" width="416" height="196" rx="10" fill="#0b101b" stroke="#c9973f" stroke-opacity="0.65" stroke-width="1.5"/>
+        <text x="46" y="92" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#94a3b8">SCALE PLATFORM #01  ·  SERIAL COM CONNECTED</text>
+        <circle cx="412" cy="88" r="5" fill="#34d399"/>
+        <text x="46" y="168" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="54" font-weight="700" fill="#e5b869">42,680 <tspan font-size="22" fill="#94a3b8">kg</tspan></text>
+        <g transform="translate(46 196)" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">
+          <text x="0" y="20" fill="#94a3b8">TARE: <tspan fill="#e2e8f0">14,220 kg</tspan></text>
+          <text x="158" y="20" fill="#94a3b8">NET LOAD: <tspan fill="#6ee7b7" font-weight="700">28,460 kg</tspan></text>
+          <text x="325" y="20" fill="#60a5fa">STABLE</text>
+        </g>
+
+        <!-- Top Right: Active Ticket & Role Dashboards -->
+        <rect x="456" y="64" width="440" height="196" rx="10" fill="#162236" stroke="#26354d"/>
+        <text x="478" y="94" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14.5" font-weight="600" fill="#f1f5f9">Active Weigh Ticket #TWS-8941</text>
+        <g transform="translate(478 114)" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#cbd5e1">
+          <text x="0" y="18" fill="#94a3b8">VEHICLE PLATE:</text><text x="145" y="18" fill="#f8fafc">22 · H 71405 (Tanker)</text>
+          <text x="0" y="44" fill="#94a3b8">PRODUCT:</text><text x="145" y="44" fill="#f8fafc">Refined Fuel Shipment</text>
+          <text x="0" y="70" fill="#94a3b8">PORTALS SYNCED:</text><text x="145" y="70" fill="#6ee7b7">Admin · Accountant · Customer</text>
+        </g>
+        <rect x="478" y="206" width="174" height="34" rx="6" fill="#c9973f"/>
+        <text x="565" y="228" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#0f172a">PRINT RECEIPT</text>
+
+        <!-- Bottom: Daily Weighbridge Ledger -->
+        <rect x="24" y="276" width="872" height="200" rx="10" fill="#162236" stroke="#26354d"/>
+        <text x="46" y="306" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="600" fill="#f1f5f9">Recent Weighbridge Transactions</text>
+        <line x1="24" y1="322" x2="896" y2="322" stroke="#26354d"/>
+        <g transform="translate(46 346)" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">
+          <text x="0" y="0" fill="#94a3b8">TICKET</text><text x="135" y="0" fill="#94a3b8">PLATE</text><text x="290" y="0" fill="#94a3b8">GROSS</text><text x="425" y="0" fill="#94a3b8">TARE</text><text x="555" y="0" fill="#94a3b8">NET WEIGHT</text><text x="720" y="0" fill="#94a3b8">RECEIPT</text>
+
+          <text x="0" y="34" fill="#e5b869">#TWS-8941</text><text x="135" y="34" fill="#f8fafc">22 · H 71405</text><text x="290" y="34" fill="#cbd5e1">42,680 kg</text><text x="425" y="34" fill="#cbd5e1">14,220 kg</text><text x="555" y="34" font-weight="700" fill="#6ee7b7">28,460 kg</text><text x="720" y="34" fill="#6ee7b7">ISSUED</text>
+          <text x="0" y="68" fill="#cbd5e1">#TWS-8940</text><text x="135" y="68" fill="#e2e8f0">21 · K 33912</text><text x="290" y="68" fill="#cbd5e1">39,950 kg</text><text x="425" y="68" fill="#cbd5e1">13,850 kg</text><text x="555" y="68" font-weight="700" fill="#e2e8f0">26,100 kg</text><text x="720" y="68" fill="#6ee7b7">ISSUED</text>
+          <text x="0" y="102" fill="#cbd5e1">#TWS-8939</text><text x="135" y="102" fill="#e2e8f0">22 · B 54801</text><text x="290" y="102" fill="#cbd5e1">44,120 kg</text><text x="425" y="102" fill="#cbd5e1">14,500 kg</text><text x="555" y="102" font-weight="700" fill="#e2e8f0">29,620 kg</text><text x="720" y="102" fill="#6ee7b7">ISSUED</text>
+        </g>
+        
+</svg>

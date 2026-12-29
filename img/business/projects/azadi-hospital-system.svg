@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 500" role="img" aria-label="AZH-PCMS">
+  <defs>
+    <linearGradient id="winBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0f172a"/>
+      <stop offset="1" stop-color="#131d31"/>
+    </linearGradient>
+    <linearGradient id="goldFill" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#c9973f"/>
+      <stop offset="1" stop-color="#dfa94e"/>
+    </linearGradient>
+  </defs>
+  <!-- Outer App Window -->
+  <rect width="920" height="500" rx="14" fill="#11192c"/>
+  <rect width="920" height="500" rx="14" fill="url(#winBg)"/>
+  <!-- Top Window Chrome -->
+  <rect width="920" height="44" rx="14" fill="#182338"/>
+  <rect y="30" width="920" height="14" fill="#182338"/>
+  <line x1="0" y1="44" x2="920" y2="44" stroke="#26354d" stroke-width="1"/>
+  <circle cx="24" cy="22" r="5.5" fill="#475569"/>
+  <circle cx="42" cy="22" r="5.5" fill="#475569"/>
+  <circle cx="60" cy="22" r="5.5" fill="#475569"/>
+  <rect x="260" y="10" width="400" height="24" rx="6" fill="#0f172a" stroke="#26354d" stroke-width="1"/>
+  <text x="460" y="26" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#94a3b8">azadi-hospital / clinical-workstation-wireframe</text>
+  <text x="896" y="26" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#c9973f">AZH-PCMS</text>
+  
+        <!-- Left Nav Rail -->
+        <rect x="24" y="64" width="188" height="412" rx="10" fill="#162236" stroke="#26354d"/>
+        <text x="42" y="94" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#e5b869">CLINICAL MODULES</text>
+        <g transform="translate(36 110)" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12.5">
+          <rect width="164" height="34" rx="6" fill="#1d2c45" stroke="#c9973f" stroke-opacity="0.55"/>
+          <text x="14" y="22" font-weight="600" fill="#f8fafc">Patient Registry</text>
+          <text x="14" y="66" fill="#94a3b8">OPD &amp; Triage Queue</text>
+          <text x="14" y="102" fill="#94a3b8">Inpatient Wards</text>
+          <text x="14" y="138" fill="#94a3b8">Lab &amp; Radiology</text>
+          <text x="14" y="174" fill="#94a3b8">Pharmacy &amp; Orders</text>
+          <text x="14" y="210" fill="#94a3b8">Billing &amp; Discharge</text>
+        </g>
+        <rect x="36" y="398" width="164" height="62" rx="7" fill="#0f172a" stroke="#243249"/>
+        <text x="48" y="422" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#94a3b8">SPEC SUITE</text>
+        <text x="48" y="444" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#6ee7b7">16 Docs · 5 Phases</text>
+
+        <!-- Right Main Clinical View -->
+        <rect x="228" y="64" width="668" height="412" rx="10" fill="#162236" stroke="#26354d"/>
+        <!-- Patient Banner -->
+        <rect x="248" y="82" width="628" height="66" rx="8" fill="#1c2b44" stroke="#2e4366"/>
+        <text x="268" y="108" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="700" fill="#f8fafc">Patient Record #AZH-40918</text>
+        <text x="268" y="132" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#94a3b8">MRN Verified  ·  Ward B-12  ·  Attending Physician Assigned</text>
+        <rect x="742" y="98" width="116" height="30" rx="6" fill="#1e3a2f" stroke="#34d399" stroke-opacity="0.6"/>
+        <text x="800" y="118" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#6ee7b7">ACTIVE CARE</text>
+
+        <!-- Two clinical panels -->
+        <rect x="248" y="164" width="306" height="176" rx="8" fill="#121b2d" stroke="#243249"/>
+        <text x="266" y="190" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#e5b869">VITALS &amp; CLINICAL ENCOUNTERS</text>
+        <polyline points="266,265 306,265 322,240 338,288 356,218 374,295 392,258 415,265 532,265" fill="none" stroke="#60a5fa" stroke-width="2.8"/>
+        <text x="266" y="318" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#94a3b8">ICD-10 Coded Diagnosis &amp; Structured Notes</text>
+
+        <rect x="570" y="164" width="306" height="176" rx="8" fill="#121b2d" stroke="#243249"/>
+        <text x="588" y="190" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#e5b869">ORDERS &amp; DIAGNOSTIC RESULTS</text>
+        <g transform="translate(588 208)" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">
+          <text x="0" y="18" fill="#e2e8f0">CBC &amp; Metabolic Panel</text><text x="270" y="18" text-anchor="end" fill="#6ee7b7">READY</text>
+          <line x1="0" y1="30" x2="270" y2="30" stroke="#243249"/>
+          <text x="0" y="54" fill="#e2e8f0">Chest Radiograph Order</text><text x="270" y="54" text-anchor="end" fill="#e5b869">IN QUEUE</text>
+          <line x1="0" y1="66" x2="270" y2="66" stroke="#243249"/>
+          <text x="0" y="90" fill="#e2e8f0">Pharmacy Dispense Check</text><text x="270" y="90" text-anchor="end" fill="#6ee7b7">VERIFIED</text>
+        </g>
+
+        <!-- Phased Rollout Strip -->
+        <rect x="248" y="356" width="628" height="100" rx="8" fill="#0f172a" stroke="#243249"/>
+        <text x="268" y="382" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#94a3b8">PHASED ROLLOUT ROADMAP (TRACEABILITY MATRIX + GANTT)</text>
+        <g transform="translate(268 398)" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5">
+          <rect width="108" height="36" rx="6" fill="#1d2c45" stroke="#c9973f"/><text x="54" y="22" text-anchor="middle" fill="#e5b869">P1 Registry</text>
+          <rect x="122" width="108" height="36" rx="6" fill="#162236" stroke="#334866"/><text x="176" y="22" text-anchor="middle" fill="#cbd5e1">P2 OPD/EMR</text>
+          <rect x="244" width="108" height="36" rx="6" fill="#162236" stroke="#334866"/><text x="298" y="22" text-anchor="middle" fill="#cbd5e1">P3 Labs/RIS</text>
+          <rect x="366" width="108" height="36" rx="6" fill="#162236" stroke="#334866"/><text x="420" y="22" text-anchor="middle" fill="#cbd5e1">P4 Pharmacy</text>
+          <rect x="488" width="100" height="36" rx="6" fill="#162236" stroke="#334866"/><text x="538" y="22" text-anchor="middle" fill="#cbd5e1">P5 Billing</text>
+        </g>
+        
+</svg>

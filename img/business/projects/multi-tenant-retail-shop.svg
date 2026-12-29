@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 500" role="img" aria-label="RETAIL PLATFORM">
+  <defs>
+    <linearGradient id="winBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0f172a"/>
+      <stop offset="1" stop-color="#131d31"/>
+    </linearGradient>
+    <linearGradient id="goldFill" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#c9973f"/>
+      <stop offset="1" stop-color="#dfa94e"/>
+    </linearGradient>
+  </defs>
+  <!-- Outer App Window -->
+  <rect width="920" height="500" rx="14" fill="#11192c"/>
+  <rect width="920" height="500" rx="14" fill="url(#winBg)"/>
+  <!-- Top Window Chrome -->
+  <rect width="920" height="44" rx="14" fill="#182338"/>
+  <rect y="30" width="920" height="14" fill="#182338"/>
+  <line x1="0" y1="44" x2="920" y2="44" stroke="#26354d" stroke-width="1"/>
+  <circle cx="24" cy="22" r="5.5" fill="#475569"/>
+  <circle cx="42" cy="22" r="5.5" fill="#475569"/>
+  <circle cx="60" cy="22" r="5.5" fill="#475569"/>
+  <rect x="260" y="10" width="400" height="24" rx="6" fill="#0f172a" stroke="#26354d" stroke-width="1"/>
+  <text x="460" y="26" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#94a3b8">retail-core / pos-terminal &amp; multi-tenant-backoffice</text>
+  <text x="896" y="26" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#c9973f">RETAIL PLATFORM</text>
+  
+        <!-- Left: Offline-Capable POS Register Screen -->
+        <rect x="24" y="64" width="528" height="412" rx="10" fill="#162236" stroke="#26354d"/>
+        <text x="46" y="94" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="600" fill="#f1f5f9">POS Register Terminal #03</text>
+        <rect x="382" y="76" width="150" height="26" rx="6" fill="#1e3a2f" stroke="#34d399" stroke-opacity="0.6"/>
+        <text x="457" y="93" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#6ee7b7">● OFFLINE-SAFE SYNC</text>
+        <line x1="24" y1="112" x2="552" y2="112" stroke="#26354d"/>
+
+        <!-- Cart Lines -->
+        <g transform="translate(44 128)" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">
+          <rect width="488" height="46" rx="7" fill="#121b2d" stroke="#243249"/>
+          <text x="16" y="28" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-weight="600" fill="#f1f5f9">2x Arabica Coffee Beans 1kg</text>
+          <text x="472" y="28" text-anchor="end" fill="#e5b869">36,000 IQD</text>
+
+          <g transform="translate(0 56)">
+            <rect width="488" height="46" rx="7" fill="#121b2d" stroke="#243249"/>
+            <text x="16" y="28" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-weight="600" fill="#f1f5f9">1x Olive Oil Cold Pressed 2L</text>
+            <text x="472" y="28" text-anchor="end" fill="#e5b869">24,500 IQD</text>
+          </g>
+          <g transform="translate(0 112)">
+            <rect width="488" height="46" rx="7" fill="#121b2d" stroke="#243249"/>
+            <text x="16" y="28" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-weight="600" fill="#f1f5f9">3x Whole Grain Pack</text>
+            <text x="472" y="28" text-anchor="end" fill="#e5b869">9,000 IQD</text>
+          </g>
+        </g>
+
+        <!-- POS Total & Charge Box -->
+        <rect x="44" y="316" width="488" height="140" rx="9" fill="#0f172a" stroke="#c9973f" stroke-opacity="0.5"/>
+        <text x="66" y="348" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#94a3b8">TOTAL DUE (TENANT: STORE #14)</text>
+        <text x="66" y="386" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="28" font-weight="700" fill="#f8fafc">69,500 IQD</text>
+        <rect x="334" y="352" width="176" height="44" rx="8" fill="#c9973f"/>
+        <text x="422" y="379" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="700" fill="#0f172a">COMPLETE SALE</text>
+        <text x="66" y="434" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#64748b">Hardware-independent printer queue · Isolated merchant gateway</text>
+
+        <!-- Right: Connected Mobile Suite (4 Apps) -->
+        <rect x="568" y="64" width="328" height="412" rx="10" fill="#162236" stroke="#26354d"/>
+        <text x="590" y="94" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14.5" font-weight="600" fill="#f1f5f9">Multi-Surface Tenant Suite</text>
+        <line x1="568" y1="112" x2="896" y2="112" stroke="#26354d"/>
+
+        <g transform="translate(588 130)" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
+          <rect width="288" height="72" rx="8" fill="#1c2b44" stroke="#60a5fa" stroke-opacity="0.55"/>
+          <text x="16" y="26" font-size="11" fill="#60a5fa">GATEWAY A · MERCHANT CORE</text>
+          <text x="16" y="50" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="600" fill="#f8fafc">Register POS &amp; Shop Manager Apps</text>
+
+          <g transform="translate(0 88)">
+            <rect width="288" height="72" rx="8" fill="#1c2b44" stroke="#c9973f" stroke-opacity="0.55"/>
+            <text x="16" y="26" font-size="11" fill="#e5b869">GATEWAY B · PUBLIC TRAFFIC</text>
+            <text x="16" y="50" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="600" fill="#f8fafc">Customer Marketplace Mobile App</text>
+          </g>
+
+          <g transform="translate(0 176)">
+            <rect width="288" height="72" rx="8" fill="#121b2d" stroke="#243249"/>
+            <text x="16" y="26" font-size="11" fill="#6ee7b7">LOGISTICS · FULFILLMENT</text>
+            <text x="16" y="50" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="600" fill="#e2e8f0">Driver Delivery Companion App</text>
+          </g>
+
+          <text x="4" y="294" font-size="10.5" fill="#94a3b8">Traffic spikes on Marketplace never block POS</text>
+        </g>
+        
+</svg>

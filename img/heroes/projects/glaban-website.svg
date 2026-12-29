@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1b2230"/>
+      <stop offset="0.55" stop-color="#232e40"/>
+      <stop offset="1" stop-color="#2b384d"/>
+    </linearGradient>
+    <radialGradient id="glowR" cx="0.78" cy="0.48" r="0.46">
+      <stop offset="0" stop-color="#c9973f" stop-opacity="0.16"/>
+      <stop offset="0.6" stop-color="#7aa2cc" stop-opacity="0.05"/>
+      <stop offset="1" stop-color="#c9973f" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowL" cx="0.16" cy="0.72" r="0.34">
+      <stop offset="0" stop-color="#7aa2cc" stop-opacity="0.10"/>
+      <stop offset="1" stop-color="#7aa2cc" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="fineGrid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#c9973f" stroke-opacity="0.035" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1600" height="900" fill="#222c3d"/>
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <rect width="1600" height="900" fill="url(#fineGrid)"/>
+  <rect width="1600" height="900" fill="url(#glowR)"/>
+  <rect width="1600" height="900" fill="url(#glowL)"/>
+  <g stroke="#c9973f" stroke-opacity="0.06" stroke-width="1.5" fill="none">
+    <line x1="-80" y1="880" x2="680" y2="-80"/>
+    <line x1="940" y1="960" x2="1680" y2="40"/>
+  </g>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    
+        <g transform="translate(85 545)" stroke="#c9973f" stroke-opacity="0.13" stroke-width="3.5">
+          <path d="M 85 15 L 155 44 L 155 114 C 155 162 124 196 85 215 C 46 196 15 162 15 114 L 15 44 Z"/>
+        </g>
+  </g>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    
+        <g transform="translate(1035 145)">
+          <circle cx="235" cy="255" r="195" stroke="#7aa2cc" stroke-opacity="0.13" stroke-width="2" stroke-dasharray="6 10"/>
+          <!-- Central security shield -->
+          <path d="M 235 125 L 335 166 L 335 268 C 335 340 290 388 235 415 C 180 388 135 340 135 268 L 135 166 Z" stroke="#c9973f" stroke-opacity="0.34" stroke-width="5" fill="#c9973f" fill-opacity="0.04"/>
+          <path d="M 235 160 L 305 190 L 305 264 C 305 318 272 355 235 376" stroke="#c9973f" stroke-opacity="0.20" stroke-width="3"/>
+          <!-- 4 sector satellite nodes (Energy, ERP, Cyber, Physical) -->
+          <circle cx="70" cy="145" r="28" stroke="#7aa2cc" stroke-opacity="0.30" stroke-width="4"/>
+          <circle cx="400" cy="145" r="28" stroke="#c9973f" stroke-opacity="0.30" stroke-width="4"/>
+          <circle cx="70" cy="375" r="28" stroke="#c9973f" stroke-opacity="0.30" stroke-width="4"/>
+          <circle cx="400" cy="375" r="28" stroke="#7aa2cc" stroke-opacity="0.30" stroke-width="4"/>
+          <line x1="96" y1="160" x2="135" y2="188" stroke="#7aa2cc" stroke-opacity="0.24" stroke-width="3"/>
+          <line x1="374" y1="160" x2="335" y2="188" stroke="#c9973f" stroke-opacity="0.24" stroke-width="3"/>
+          <line x1="96" y1="358" x2="152" y2="322" stroke="#c9973f" stroke-opacity="0.24" stroke-width="3"/>
+          <line x1="374" y1="358" x2="318" y2="322" stroke="#7aa2cc" stroke-opacity="0.24" stroke-width="3"/>
+        </g>
+  </g>
+</svg>

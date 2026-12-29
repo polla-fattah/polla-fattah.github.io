@@ -97,7 +97,7 @@ You can watch the complete panel discussion here:
 
 The discussion revealed several critical insights, as also documented in the Kurdish media coverage:
 
-**Language Endangerment**: Beyond the technical challenges of AI integration, the panel highlighted a cultural crisis. **Kurdish dialects are at risk of disappearing entirely** if not properly documented and digitized. As emphasized in the discussion, "Kurdish libraries must be digitized". This represents more than technological inclusion—it's about cultural survival in the digital age.
+**Language Endangerment**: Beyond the technical challenges of AI integration, the panel highlighted a cultural crisis. **Kurdish dialects are at risk of disappearing entirely** if not properly documented and digitized. As emphasized in the discussion, "Kurdish libraries must be digitized". This represents more than technological inclusion - it's about cultural survival in the digital age.
 
 **Educational Revolution**: The unanimous call for coding education from childhood reflects the urgency of preparing Kurdistan's youth for an AI-dominated future. As one AI expert emphasized during the program, parents should "teach their children coding from now" for the benefit of their children's future. This represents an essential requirement for economic competitiveness, not an optional enhancement.
 
@@ -107,7 +107,7 @@ The discussion revealed several critical insights, as also documented in the Kur
 
 ### Looking Forward: Kurdistan's AI Strategy
 
-This Lagal Ranj discussion represents more than academic discourse—it constitutes a strategic call to action for Kurdistan's technological future. The panel identified several immediate priorities:
+This Lagal Ranj discussion represents more than academic discourse - it constitutes a strategic call to action for Kurdistan's technological future. The panel identified several immediate priorities:
 
 1. **Urgent digitization** of Kurdish literature and linguistic resources
 2. **Educational reform** integrating coding and AI literacy from elementary levels
@@ -115,7 +115,7 @@ This Lagal Ranj discussion represents more than academic discourse—it constitu
 4. **Cultural preservation** through technological innovation
 5. **Workforce preparation** for AI-driven economic transformation
 
-The consensus emerged clearly: Kurdistan cannot afford to remain passive observers of the AI revolution. As a stateless nation, technological advancement becomes even more critical for cultural preservation and economic development. The expertise exists within Kurdistan's academic and business communities—what's required now is coordinated action and strategic investment.
+The consensus emerged clearly: Kurdistan cannot afford to remain passive observers of the AI revolution. As a stateless nation, technological advancement becomes even more critical for cultural preservation and economic development. The expertise exists within Kurdistan's academic and business communities - what's required now is coordinated action and strategic investment.
 
 Through continued dialogue exemplified by this Lagal Ranj discussion, Kurdistan can position itself not merely to adapt to AI technologies, but to contribute meaningfully to their development while preserving the rich cultural heritage that defines Kurdish identity.
 

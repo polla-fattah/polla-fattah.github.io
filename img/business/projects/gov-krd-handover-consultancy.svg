@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 500" role="img" aria-label="GOV.KRD ADVISORY">
+  <defs>
+    <linearGradient id="winBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0f172a"/>
+      <stop offset="1" stop-color="#131d31"/>
+    </linearGradient>
+    <linearGradient id="goldFill" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#c9973f"/>
+      <stop offset="1" stop-color="#dfa94e"/>
+    </linearGradient>
+  </defs>
+  <!-- Outer App Window -->
+  <rect width="920" height="500" rx="14" fill="#11192c"/>
+  <rect width="920" height="500" rx="14" fill="url(#winBg)"/>
+  <!-- Top Window Chrome -->
+  <rect width="920" height="44" rx="14" fill="#182338"/>
+  <rect y="30" width="920" height="14" fill="#182338"/>
+  <line x1="0" y1="44" x2="920" y2="44" stroke="#26354d" stroke-width="1"/>
+  <circle cx="24" cy="22" r="5.5" fill="#475569"/>
+  <circle cx="42" cy="22" r="5.5" fill="#475569"/>
+  <circle cx="60" cy="22" r="5.5" fill="#475569"/>
+  <rect x="260" y="10" width="400" height="24" rx="6" fill="#0f172a" stroke="#26354d" stroke-width="1"/>
+  <text x="460" y="26" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#94a3b8">gov.krd / handover-assessment &amp; identity-v3</text>
+  <text x="896" y="26" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#c9973f">GOV.KRD ADVISORY</text>
+  
+        <!-- Left: Handover Readiness Assessment Matrix -->
+        <rect x="24" y="64" width="540" height="412" rx="10" fill="#162236" stroke="#26354d"/>
+        <text x="46" y="96" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="600" fill="#f1f5f9">Technical Handover &amp; Portal Review</text>
+        <rect x="408" y="76" width="136" height="26" rx="6" fill="#c9973f" fill-opacity="0.16" stroke="#c9973f" stroke-opacity="0.55"/>
+        <text x="476" y="93" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#e5b869">ADVISORY REPORT</text>
+        <line x1="24" y1="114" x2="564" y2="114" stroke="#26354d"/>
+
+        <g transform="translate(44 132)" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif">
+          <rect width="500" height="56" rx="8" fill="#121b2d" stroke="#243249"/>
+          <text x="18" y="24" font-size="13" font-weight="600" fill="#f1f5f9">01. System Architecture &amp; Workflow Continuity</text>
+          <text x="18" y="43" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#94a3b8">Editorial publishing roles, ownership transfer &amp; SLA</text>
+          <text x="482" y="33" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#6ee7b7">AUDITED</text>
+
+          <g transform="translate(0 68)">
+            <rect width="500" height="56" rx="8" fill="#121b2d" stroke="#243249"/>
+            <text x="18" y="24" font-size="13" font-weight="600" fill="#f1f5f9">02. HCI, Accessibility &amp; Citizen Navigation</text>
+            <text x="18" y="43" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#94a3b8">Kurdish / Arabic / English service discovery</text>
+            <text x="482" y="33" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#6ee7b7">AUDITED</text>
+          </g>
+
+          <g transform="translate(0 136)">
+            <rect width="500" height="56" rx="8" fill="#121b2d" stroke="#243249"/>
+            <text x="18" y="24" font-size="13" font-weight="600" fill="#f1f5f9">03. Security &amp; Database Administration</text>
+            <text x="18" y="43" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#94a3b8">Access boundaries, backup policy &amp; operational risk</text>
+            <text x="482" y="33" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#e5b869">PROPOSED</text>
+          </g>
+
+          <g transform="translate(0 204)">
+            <rect width="500" height="56" rx="8" fill="#121b2d" stroke="#243249"/>
+            <text x="18" y="24" font-size="13" font-weight="600" fill="#f1f5f9">04. Decision Support &amp; Analytics Readiness</text>
+            <text x="18" y="43" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#94a3b8">Service metrics &amp; public traffic insights</text>
+            <text x="482" y="33" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#e5b869">PROPOSED</text>
+          </g>
+        </g>
+
+        <!-- Right: Institutional Identity v3 & Social Governance Alignment -->
+        <rect x="580" y="64" width="316" height="412" rx="10" fill="#162236" stroke="#26354d"/>
+        <text x="602" y="96" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14.5" font-weight="600" fill="#f1f5f9">Standards Alignment</text>
+        <line x1="580" y1="114" x2="896" y2="114" stroke="#26354d"/>
+
+        <g transform="translate(602 134)">
+          <rect width="272" height="146" rx="9" fill="#1c2b44" stroke="#c9973f" stroke-opacity="0.55"/>
+          <text x="18" y="28" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#e5b869">KRG IDENTITY GUIDELINE v3</text>
+          <text x="18" y="56" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13.5" font-weight="600" fill="#f8fafc">Institutional Visual System</text>
+          <text x="18" y="82" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" fill="#cbd5e1">Typography, coat-of-arms usage,</text>
+          <text x="18" y="102" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" fill="#cbd5e1">multilingual layout rules, and</text>
+          <text x="18" y="122" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" fill="#cbd5e1">ministry sub-portal consistency.</text>
+
+          <rect y="166" width="272" height="154" rx="9" fill="#121b2d" stroke="#243249"/>
+          <text x="18" y="194" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#60a5fa">OFFICIAL COMMUNICATIONS</text>
+          <text x="18" y="222" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13.5" font-weight="600" fill="#e2e8f0">Social Media Playbook</text>
+          <text x="18" y="248" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" fill="#94a3b8">Verification workflows, public</text>
+          <text x="18" y="268" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" fill="#94a3b8">account handover controls, and</text>
+          <text x="18" y="288" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" fill="#94a3b8">archival continuity.</text>
+        </g>
+        
+</svg>

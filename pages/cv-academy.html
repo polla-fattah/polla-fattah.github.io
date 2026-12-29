@@ -79,7 +79,7 @@ permalink: /academy/cv/
     {% for r in sorted_researches %}
     <div class="element hang">
       <strong>{{ r.date | date: '%Y' }}: </strong>
-      "{{ r.title }} &mdash; {{ r.subtitle }}";
+      "{{ r.title }}  -  {{ r.subtitle }}";
       {% if r.url %}<a href="{{ r.url | relative_url }}" target="_blank" rel="noopener">Project Details</a>;{% endif %}
       <em>Status: {{ r.status | capitalize }}</em>
     </div>

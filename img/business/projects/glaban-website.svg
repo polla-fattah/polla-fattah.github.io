@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 500" role="img" aria-label="GLABAN PORTAL">
+  <defs>
+    <linearGradient id="winBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0f172a"/>
+      <stop offset="1" stop-color="#131d31"/>
+    </linearGradient>
+    <linearGradient id="goldFill" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#c9973f"/>
+      <stop offset="1" stop-color="#dfa94e"/>
+    </linearGradient>
+  </defs>
+  <!-- Outer App Window -->
+  <rect width="920" height="500" rx="14" fill="#11192c"/>
+  <rect width="920" height="500" rx="14" fill="url(#winBg)"/>
+  <!-- Top Window Chrome -->
+  <rect width="920" height="44" rx="14" fill="#182338"/>
+  <rect y="30" width="920" height="14" fill="#182338"/>
+  <line x1="0" y1="44" x2="920" y2="44" stroke="#26354d" stroke-width="1"/>
+  <circle cx="24" cy="22" r="5.5" fill="#475569"/>
+  <circle cx="42" cy="22" r="5.5" fill="#475569"/>
+  <circle cx="60" cy="22" r="5.5" fill="#475569"/>
+  <rect x="260" y="10" width="400" height="24" rx="6" fill="#0f172a" stroke="#26354d" stroke-width="1"/>
+  <text x="460" y="26" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#94a3b8">glaban / multi-sector-enterprise-web</text>
+  <text x="896" y="26" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#c9973f">GLABAN PORTAL</text>
+  
+        <!-- Hero & Navigation -->
+        <rect x="24" y="64" width="872" height="162" rx="10" fill="#162236" stroke="#26354d"/>
+        <text x="54" y="96" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#e5b869">GLABAN GROUP</text>
+        <text x="866" y="96" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#60a5fa">Next.js · SSR / SSG</text>
+        <text x="54" y="140" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="24" font-weight="700" fill="#f8fafc">Energy, Enterprise ERP &amp; Integrated Security</text>
+        <text x="54" y="168" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13.5" fill="#94a3b8">SRS-driven Next.js platform engineered for multi-division inquiries, attachments, and portal growth.</text>
+
+        <!-- 4 Division Cards -->
+        <g transform="translate(24 244)">
+          <rect width="206" height="230" rx="10" fill="#162236" stroke="#c9973f" stroke-opacity="0.5"/>
+          <text x="20" y="34" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#e5b869">01 / ENERGY</text>
+          <text x="20" y="66" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="600" fill="#f8fafc">Fuel, Oil &amp; Gas</text>
+          <text x="20" y="94" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" fill="#94a3b8">Supply operations,</text>
+          <text x="20" y="114" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" fill="#94a3b8">field logistics, and</text>
+          <text x="20" y="134" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" fill="#94a3b8">industrial distribution.</text>
+          <text x="20" y="204" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#e5b869">Explore Division -></text>
+        </g>
+        <g transform="translate(246 244)">
+          <rect width="206" height="230" rx="10" fill="#162236" stroke="#26354d"/>
+          <text x="20" y="34" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#60a5fa">02 / SOFTWARE</text>
+          <text x="20" y="66" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="600" fill="#f8fafc">Enterprise ERP</text>
+          <text x="20" y="94" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" fill="#94a3b8">Resource planning,</text>
+          <text x="20" y="114" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" fill="#94a3b8">finance workflows,</text>
+          <text x="20" y="134" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" fill="#94a3b8">and CRM readiness.</text>
+          <text x="20" y="204" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#60a5fa">Explore Division -></text>
+        </g>
+        <g transform="translate(468 244)">
+          <rect width="206" height="230" rx="10" fill="#162236" stroke="#26354d"/>
+          <text x="20" y="34" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#6ee7b7">03 / CYBER</text>
+          <text x="20" y="66" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="600" fill="#f8fafc">Cybersecurity</text>
+          <text x="20" y="94" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" fill="#94a3b8">Network defense,</text>
+          <text x="20" y="114" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" fill="#94a3b8">audits, and incident</text>
+          <text x="20" y="134" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" fill="#94a3b8">support requests.</text>
+          <text x="20" y="204" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#6ee7b7">Explore Division -></text>
+        </g>
+        <g transform="translate(690 244)">
+          <rect width="206" height="230" rx="10" fill="#162236" stroke="#26354d"/>
+          <text x="20" y="34" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#e5b869">04 / PHYSICAL</text>
+          <text x="20" y="66" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="600" fill="#f8fafc">Physical Security</text>
+          <text x="20" y="94" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" fill="#94a3b8">Access control,</text>
+          <text x="20" y="114" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" fill="#94a3b8">surveillance, and</text>
+          <text x="20" y="134" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" fill="#94a3b8">facility protection.</text>
+          <text x="20" y="204" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#e5b869">Explore Division -></text>
+        </g>
+        
+</svg>

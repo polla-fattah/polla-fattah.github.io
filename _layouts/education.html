@@ -2,25 +2,46 @@
 layout: default
 ---
 
-{% capture hero_meta %}
-  {% if page.date %}
-  <div class="meta-item"><i class="fas fa-calendar"></i> {{ page.date | date: '%B %d, %Y' }}</div>
-  {% endif %}
-  {% if page.institution %}
-  <div class="meta-item"><i class="fas fa-university"></i> {{ page.institution }}</div>
-  {% endif %}
-  {% if page.degree %}
-  <div class="meta-item"><i class="fas fa-graduation-cap"></i> {{ page.degree }}</div>
-  {% endif %}
-{% endcapture %}
-{% include entry-hero.html default_image="/img/heroes/education.svg" meta_html=hero_meta %}
+{% assign edu_bg = page.background | default: '/img/heroes/education.svg' %}
+{% assign edu_is_svg = false %}
+{% if edu_bg contains '.svg' %}{% assign edu_is_svg = true %}{% endif %}
+{% assign sy = page.start_date | date: '%Y' %}
+{% assign ey = page.end_date | date: '%Y' %}
+
+<div class="hero hero--pub {% if page.background and edu_is_svg == false %}has-image{% else %}has-art{% endif %}"
+     style="--hero-image: url('{{ edu_bg }}')">
+  <div class="container">
+    <div class="hero-content">
+      <h1>{{ page.title | strip }}</h1>
+      {% if page.awarding_body and page.awarding_body != "" %}
+      <p class="hero-byline">{{ page.awarding_body }}{% if page.establishment and page.establishment != "" %} &middot; {{ page.establishment }}{% endif %}</p>
+      {% elsif page.establishment and page.establishment != "" %}
+      <p class="hero-byline">{{ page.establishment }}</p>
+      {% endif %}
+      <p class="pub-meta-line">
+        {%- if sy and ey and sy != ey %}{{ sy }} - {{ ey }}{% elsif ey %}{{ ey }}{% elsif page.date %}{{ page.date | date: '%Y' }}{% endif -%}
+        {%- if page.rank and page.rank != "" %} &middot; {{ page.rank }}{% endif -%}
+        &middot; {% include read_time.html content=page.content %}
+      </p>
+    </div>
+  </div>
+</div>
 
 <div class="entry-content">
   <div class="container">
+    {% if page.final_work and page.final_work != "" %}
+    <div class="student-meta-strip">
+      <div class="student-meta-strip__item">
+        <span class="student-meta-strip__label">{{ page.final_work_label | default: "Final Work" }}</span>
+        <span class="student-meta-strip__value">{{ page.final_work }}</span>
+      </div>
+    </div>
+    {% endif %}
+
     {{ content }}
 
     {% include author-credit.html %}
   </div>
 </div>
 
-{% include entry-navigation.html back_url="/academy/educations/" back_label="All Education" back_icon="fa-graduation-cap" %}
+{% include entry-navigation.html back_url="/academy/educations/" back_label="All Education" %}

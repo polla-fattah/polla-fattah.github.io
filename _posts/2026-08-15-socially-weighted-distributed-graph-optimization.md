@@ -25,9 +25,9 @@ simulator_url: "https://polla.dev/SW-DGO/simulator.html"
 
 Autonomous service fleets are moving out of segregated industrial warehouses and straight into human-shared public spaces. From smart retail shopping carts escorting shoppers in supermarkets to mobile clinical pushchairs transporting patients in hospital wards and baggage trolleys navigating airport concourses, autonomous mobile robots (AMRs) must operate continuously alongside human pedestrians.
 
-However, deploying robot fleets in crowded, fixture-dense public spaces poses a fundamental challenge: **people are not static physical obstacles to be cleared—they are individuals whose personal space carries a social cost**, and public corridors often create tight, single-file bottlenecks where symmetric conflicts cause permanent deadlocks.
+However, deploying robot fleets in crowded, fixture-dense public spaces poses a fundamental challenge: **people are not static physical obstacles to be cleared - they are individuals whose personal space carries a social cost**, and public corridors often create tight, single-file bottlenecks where symmetric conflicts cause permanent deadlocks.
 
-In our latest research paper—***"Socially-Weighted Distributed Graph Optimization (SW-DGO) for Autonomous Multi-Agent Service Fleets in Crowded Environments"***—we introduce **Distributed Dynamic Route Optimization ($D^2\text{RO}$)** powered by **SW-DGO**. This framework unifies incremental heuristic graph repair ($D^\ast$ Lite), peer-to-peer V2V mesh telemetry, asymmetric Gaussian human proxemics, and directional bottleneck reservations.
+In our latest research paper - ***"Socially-Weighted Distributed Graph Optimization (SW-DGO) for Autonomous Multi-Agent Service Fleets in Crowded Environments"*** - we introduce **Distributed Dynamic Route Optimization ($D^2\text{RO}$)** powered by **SW-DGO**. This framework unifies incremental heuristic graph repair ($D^\ast$ Lite), peer-to-peer V2V mesh telemetry, asymmetric Gaussian human proxemics, and directional bottleneck reservations.
 
 In this blog post, I'll walk through why classical planners struggle in public spaces, how the SW-DGO architecture works under the hood, and key empirical insights from **4,650 simulation trials** across supermarket, hospital, and airport environments.
 
@@ -121,7 +121,7 @@ We benchmarked SW-DGO across **4,650 kinodynamic simulation trials** in three ar
 | Evaluation Dimension | Benchmark Finding & Performance Metric |
 | :--- | :--- |
 | **Social Compliance** | Proxemic routing eliminates intimate-space exposure, dropping median exposure to **0.00 person-seconds** (vs. 6.40 for $A^\ast$ and 10.18 for APF, $p = 9.4 \times 10^{-16}$). |
-| **Routing vs. Yielding** | Factorial experiments ($2 \times 2$) prove that proxemic route optimization drives social compliance—reactive yielding without social routing collapses mission success to **12%**. |
+| **Routing vs. Yielding** | Factorial experiments ($2 \times 2$) prove that proxemic route optimization drives social compliance - reactive yielding without social routing collapses mission success to **12%**. |
 | **V2V Mesh Anticipation** | Under hidden blockages, mesh telemetry advances rerouting lead time by **11.10 seconds** ($p = 3.8 \times 10^{-9}$) and halves backtracking distance ($1.08\text{ m}$ vs. $2.73\text{ m}$). |
 | **Corridor Bottleneck Resolution** | Directional corridor reservations raise single-file aisle mission success from **36.0% to 88.0%** ($p = 1.7 \times 10^{-4}$). |
 | **Microsecond Compute Latency** | Incremental $D^*$ Lite graph repair executes in microseconds (median $< 0.01\text{ ms}$, p95 $< 0.20\text{ ms}$), using under 1% of the 50 ms control budget. |

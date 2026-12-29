@@ -15,13 +15,13 @@ author: "Dr. Polla Fattah"
 
 On **April 27, 2025**, I had the privilege of representing **Salahaddin University-Erbil**, specifically our **Research Center** and **Data Analysis & Artificial Intelligence Unit**, in a thought-provoking panel discussion at **Cihan University**. The topic at hand was both timely and transformative: **"How Modern Life Will Be Affected by the Existence of Large Language Models (LLMs)"**.
 
-The event brought together academics, industry experts, and students to explore the societal, economic, and cultural shifts we are witnessing—and will continue to witness—as AI systems like LLMs become deeply embedded in our daily lives.
+The event brought together academics, industry experts, and students to explore the societal, economic, and cultural shifts we are witnessing - and will continue to witness - as AI systems like LLMs become deeply embedded in our daily lives.
 
 {% include image.html url="/img/posts/2025-04-27-llms-modern-life/1.jpg" description="Opening remarks at the panel discussion on LLMs and modern life" %}
 
 ## LLMs: From Novelty to Necessity
 
-I shared with the audience how LLMs, once considered experimental, are now integrated into tools we use every day—whether in drafting reports, translating documents, coding, or assisting in research. For universities like ours, this means both an opportunity and a responsibility: to harness these technologies for innovation while ensuring ethical and educational safeguards.
+I shared with the audience how LLMs, once considered experimental, are now integrated into tools we use every day - whether in drafting reports, translating documents, coding, or assisting in research. For universities like ours, this means both an opportunity and a responsibility: to harness these technologies for innovation while ensuring ethical and educational safeguards.
 
 The transformation has been remarkable. What began as research curiosities in AI labs have evolved into practical tools that are reshaping how we communicate, learn, and work. This evolution represents one of the most significant technological shifts of our time.
 
@@ -61,11 +61,11 @@ The conversation at Cihan University reinforced several key principles for navig
 
 ## Final Thoughts
 
-The conversation at Cihan University was a reminder that the AI revolution is not a distant future—it is unfolding now. LLMs will continue to evolve, bringing immense benefits alongside real challenges. As educators, researchers, and policymakers, we must ensure these tools are used to enhance human potential, foster innovation, and protect societal values.
+The conversation at Cihan University was a reminder that the AI revolution is not a distant future - it is unfolding now. LLMs will continue to evolve, bringing immense benefits alongside real challenges. As educators, researchers, and policymakers, we must ensure these tools are used to enhance human potential, foster innovation, and protect societal values.
 
 The dialogue we started on April 27 is just the beginning. The collaboration between Salahaddin University-Erbil and Cihan University represents the kind of academic partnership that will be essential as we navigate this transformative period.
 
-I look forward to many more discussions on how we can shape this technology to serve our communities and future generations. The future of AI is not predetermined—it will be shaped by the choices we make today and the conversations we have tomorrow.
+I look forward to many more discussions on how we can shape this technology to serve our communities and future generations. The future of AI is not predetermined - it will be shaped by the choices we make today and the conversations we have tomorrow.
 
 ---
 

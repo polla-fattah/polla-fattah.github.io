@@ -30,7 +30,7 @@ publications: []  # Add publication ID when accepted/published
 </div>
 
 <p>
-  Next-generation autonomous mobile robots (AMRs)—including smart retail shopping carts, mobile clinical pushchairs, and airport luggage trolleys—must route continuously through human-shared public spaces. Unlike isolated industrial warehouses, public service environments present unique multi-agent challenges: space is constrained by orthogonal shelving fixtures, corridors are frequently single-file, and human pedestrians move stochastically with browsing and loitering behaviors.
+  Next-generation autonomous mobile robots (AMRs) - including smart retail shopping carts, mobile clinical pushchairs, and airport luggage trolleys - must route continuously through human-shared public spaces. Unlike isolated industrial warehouses, public service environments present unique multi-agent challenges: space is constrained by orthogonal shelving fixtures, corridors are frequently single-file, and human pedestrians move stochastically with browsing and loitering behaviors.
 </p>
 
 <p>

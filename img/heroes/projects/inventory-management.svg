@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1b2230"/>
+      <stop offset="0.55" stop-color="#232e40"/>
+      <stop offset="1" stop-color="#2b384d"/>
+    </linearGradient>
+    <radialGradient id="glowR" cx="0.78" cy="0.48" r="0.46">
+      <stop offset="0" stop-color="#c9973f" stop-opacity="0.16"/>
+      <stop offset="0.6" stop-color="#7aa2cc" stop-opacity="0.05"/>
+      <stop offset="1" stop-color="#c9973f" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowL" cx="0.16" cy="0.72" r="0.34">
+      <stop offset="0" stop-color="#7aa2cc" stop-opacity="0.10"/>
+      <stop offset="1" stop-color="#7aa2cc" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="fineGrid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#c9973f" stroke-opacity="0.035" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1600" height="900" fill="#222c3d"/>
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <rect width="1600" height="900" fill="url(#fineGrid)"/>
+  <rect width="1600" height="900" fill="url(#glowR)"/>
+  <rect width="1600" height="900" fill="url(#glowL)"/>
+  <g stroke="#c9973f" stroke-opacity="0.06" stroke-width="1.5" fill="none">
+    <line x1="-80" y1="880" x2="680" y2="-80"/>
+    <line x1="940" y1="960" x2="1680" y2="40"/>
+  </g>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    
+        <g transform="translate(85 550)" stroke="#7aa2cc" stroke-opacity="0.14" stroke-width="3">
+          <polygon points="75,10 150,48 150,132 75,170 0,132 0,48"/>
+          <polyline points="0,48 75,86 150,48"/>
+          <line x1="75" y1="86" x2="75" y2="170"/>
+        </g>
+  </g>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    
+        <g transform="translate(1045 145)">
+          <!-- Top isometric cube -->
+          <g transform="translate(135 20)">
+            <polygon points="90,0 180,46 180,148 90,194 0,148 0,46" stroke="#c9973f" stroke-opacity="0.34" stroke-width="4.5" fill="#c9973f" fill-opacity="0.05"/>
+            <polyline points="0,46 90,92 180,46" stroke="#c9973f" stroke-opacity="0.28" stroke-width="3.5"/>
+            <line x1="90" y1="92" x2="90" y2="194" stroke="#c9973f" stroke-opacity="0.28" stroke-width="3.5"/>
+          </g>
+          <!-- Bottom-left isometric cube -->
+          <g transform="translate(35 190)">
+            <polygon points="90,0 180,46 180,148 90,194 0,148 0,46" stroke="#7aa2cc" stroke-opacity="0.28" stroke-width="4.5" fill="#1b2230" fill-opacity="0.6"/>
+            <polyline points="0,46 90,92 180,46" stroke="#7aa2cc" stroke-opacity="0.24" stroke-width="3.5"/>
+            <line x1="90" y1="92" x2="90" y2="194" stroke="#7aa2cc" stroke-opacity="0.24" stroke-width="3.5"/>
+          </g>
+          <!-- Bottom-right isometric cube -->
+          <g transform="translate(235 190)">
+            <polygon points="90,0 180,46 180,148 90,194 0,148 0,46" stroke="#c9973f" stroke-opacity="0.30" stroke-width="4.5" fill="#1b2230" fill-opacity="0.6"/>
+            <polyline points="0,46 90,92 180,46" stroke="#c9973f" stroke-opacity="0.24" stroke-width="3.5"/>
+            <line x1="90" y1="92" x2="90" y2="194" stroke="#c9973f" stroke-opacity="0.24" stroke-width="3.5"/>
+          </g>
+          <!-- Barcode strip below -->
+          <g transform="translate(105 435)" stroke="#c9973f" stroke-opacity="0.26">
+            <line x1="0" y1="0" x2="0" y2="56" stroke-width="5"/>
+            <line x1="16" y1="0" x2="16" y2="56" stroke-width="2.5"/>
+            <line x1="32" y1="0" x2="32" y2="56" stroke-width="6"/>
+            <line x1="52" y1="0" x2="52" y2="56" stroke-width="3"/>
+            <line x1="68" y1="0" x2="68" y2="56" stroke-width="5"/>
+            <line x1="88" y1="0" x2="88" y2="56" stroke-width="2.5"/>
+            <line x1="106" y1="0" x2="106" y2="56" stroke-width="6"/>
+            <line x1="126" y1="0" x2="126" y2="56" stroke-width="3"/>
+            <line x1="142" y1="0" x2="142" y2="56" stroke-width="5"/>
+            <line x1="162" y1="0" x2="162" y2="56" stroke-width="2.5"/>
+            <line x1="180" y1="0" x2="180" y2="56" stroke-width="6"/>
+            <line x1="200" y1="0" x2="200" y2="56" stroke-width="4"/>
+            <line x1="220" y1="0" x2="220" y2="56" stroke-width="5"/>
+          </g>
+        </g>
+  </g>
+</svg>

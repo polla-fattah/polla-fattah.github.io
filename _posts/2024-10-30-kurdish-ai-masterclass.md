@@ -10,7 +10,7 @@ tags: [machine-learning, language-technology, innovation]
 author: "Polla Fattah"
 ---
 
-Language is the cornerstone of culture, identity, and communication. In our rapidly advancing digital world, ensuring that every language—including Kurdish—has its place in artificial intelligence and machine learning technologies is not just important; it's essential for cultural preservation and technological equity.
+Language is the cornerstone of culture, identity, and communication. In our rapidly advancing digital world, ensuring that every language - including Kurdish - has its place in artificial intelligence and machine learning technologies is not just important; it's essential for cultural preservation and technological equity.
 
 On October 30, 2024, I had the privilege of leading a master class as part of the Engineering College's International Conference, focusing on one of the most critical challenges facing the Kurdish language today: **its integration into the world of artificial intelligence**.
 
@@ -18,7 +18,7 @@ On October 30, 2024, I had the privilege of leading a master class as part of th
 
 ## The Challenge: Kurdish Language in the AI Era
 
-As artificial intelligence becomes increasingly prevalent in our daily lives—from voice assistants to translation services, from content generation to automated customer service—languages that lack robust AI support risk being left behind. The Kurdish language, spoken by over 30 million people worldwide, faces this very challenge.
+As artificial intelligence becomes increasingly prevalent in our daily lives - from voice assistants to translation services, from content generation to automated customer service - languages that lack robust AI support risk being left behind. The Kurdish language, spoken by over 30 million people worldwide, faces this very challenge.
 
 ### Why This Matters
 
@@ -28,7 +28,7 @@ The absence of Kurdish language support in AI systems creates several critical i
 
 ## The Solution: Building Kurdish AI from the Ground Up
 
-During our master class, we explored a comprehensive approach to developing AI capabilities for the Kurdish language. The key insight is that we cannot wait for foreign companies to invest in Kurdish language AI—we must take the initiative ourselves.
+During our master class, we explored a comprehensive approach to developing AI capabilities for the Kurdish language. The key insight is that we cannot wait for foreign companies to invest in Kurdish language AI - we must take the initiative ourselves.
 
 ### Core Components of Kurdish AI Development
 
@@ -54,13 +54,13 @@ During our master class, we explored a comprehensive approach to developing AI c
 
 ## The Importance of Quality Over Quantity
 
-One of the key discussions during our master class centered on the critical importance of **dataset quality**. It's not enough to simply collect large amounts of Kurdish text or audio—the data must be accurate and free from errors with proper transcription, representative by covering different dialects, domains, and use cases, diverse through including various speakers, writing styles, and contexts, and ethically sourced while respecting privacy and intellectual property rights.
+One of the key discussions during our master class centered on the critical importance of **dataset quality**. It's not enough to simply collect large amounts of Kurdish text or audio - the data must be accurate and free from errors with proper transcription, representative by covering different dialects, domains, and use cases, diverse through including various speakers, writing styles, and contexts, and ethically sourced while respecting privacy and intellectual property rights.
 
 
 
 ## Building for the Future
 
-The development of Kurdish language AI is not just a technological endeavor—it's a cultural imperative. By creating robust AI capabilities for Kurdish, we preserve heritage by ensuring Kurdish language and culture remain vibrant in the digital age, empower communities by giving Kurdish speakers access to cutting-edge technology, foster innovation by creating opportunities for Kurdish entrepreneurs and developers, and build bridges by facilitating communication and understanding across linguistic boundaries.
+The development of Kurdish language AI is not just a technological endeavor - it's a cultural imperative. By creating robust AI capabilities for Kurdish, we preserve heritage by ensuring Kurdish language and culture remain vibrant in the digital age, empower communities by giving Kurdish speakers access to cutting-edge technology, foster innovation by creating opportunities for Kurdish entrepreneurs and developers, and build bridges by facilitating communication and understanding across linguistic boundaries.
 
 {% include image.html url="/img/posts/2024-10-30-kurdish-ai-masterclass/interactive-session.jpg" description="Interactive session fostering collaboration and knowledge sharing" %}
 
@@ -72,7 +72,7 @@ The journey toward comprehensive Kurdish language AI support requires collective
 
 ## Conclusion
 
-The master class reinforced a fundamental truth: the future of the Kurdish language in the digital world is in our hands. We cannot afford to wait for others to solve our challenges—we must innovate, collaborate, and build the solutions ourselves.
+The master class reinforced a fundamental truth: the future of the Kurdish language in the digital world is in our hands. We cannot afford to wait for others to solve our challenges - we must innovate, collaborate, and build the solutions ourselves.
 
 By focusing on quality dataset creation and community-driven development, we can ensure that Kurdish language speakers are not left behind in the AI revolution. Instead, they can be active participants and beneficiaries of the technological advances that are reshaping our world.
 

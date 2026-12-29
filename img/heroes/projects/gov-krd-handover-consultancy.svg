@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1b2230"/>
+      <stop offset="0.55" stop-color="#232e40"/>
+      <stop offset="1" stop-color="#2b384d"/>
+    </linearGradient>
+    <radialGradient id="glowR" cx="0.78" cy="0.48" r="0.46">
+      <stop offset="0" stop-color="#c9973f" stop-opacity="0.16"/>
+      <stop offset="0.6" stop-color="#7aa2cc" stop-opacity="0.05"/>
+      <stop offset="1" stop-color="#c9973f" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowL" cx="0.16" cy="0.72" r="0.34">
+      <stop offset="0" stop-color="#7aa2cc" stop-opacity="0.10"/>
+      <stop offset="1" stop-color="#7aa2cc" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="fineGrid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#c9973f" stroke-opacity="0.035" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1600" height="900" fill="#222c3d"/>
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <rect width="1600" height="900" fill="url(#fineGrid)"/>
+  <rect width="1600" height="900" fill="url(#glowR)"/>
+  <rect width="1600" height="900" fill="url(#glowL)"/>
+  <g stroke="#c9973f" stroke-opacity="0.06" stroke-width="1.5" fill="none">
+    <line x1="-80" y1="880" x2="680" y2="-80"/>
+    <line x1="940" y1="960" x2="1680" y2="40"/>
+  </g>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    
+        <g transform="translate(85 550)" stroke="#c9973f" stroke-opacity="0.13" stroke-width="3.5">
+          <polygon points="105,20 15,75 195,75"/>
+          <line x1="45" y1="75" x2="45" y2="175"/>
+          <line x1="105" y1="75" x2="105" y2="175"/>
+          <line x1="165" y1="75" x2="165" y2="175"/>
+          <line x1="15" y1="175" x2="195" y2="175"/>
+        </g>
+  </g>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    
+        <g transform="translate(1030 145)">
+          <!-- Classical civic institutional pediment & columns -->
+          <polygon points="220,45 35,145 405,145" stroke="#c9973f" stroke-opacity="0.34" stroke-width="5" fill="#c9973f" fill-opacity="0.04"/>
+          <circle cx="220" cy="108" r="18" stroke="#c9973f" stroke-opacity="0.30" stroke-width="3.5"/>
+          <rect x="52" y="145" width="336" height="20" rx="3" stroke="#c9973f" stroke-opacity="0.26" stroke-width="3.5"/>
+          <g stroke="#7aa2cc" stroke-opacity="0.26" stroke-width="4">
+            <rect x="78" y="165" width="36" height="195" rx="4"/>
+            <rect x="154" y="165" width="36" height="195" rx="4"/>
+            <rect x="250" y="165" width="36" height="195" rx="4"/>
+            <rect x="326" y="165" width="36" height="195" rx="4"/>
+          </g>
+          <rect x="45" y="360" width="350" height="22" rx="4" stroke="#c9973f" stroke-opacity="0.30" stroke-width="4"/>
+          <rect x="25" y="382" width="390" height="24" rx="4" stroke="#c9973f" stroke-opacity="0.24" stroke-width="3.5"/>
+          <!-- Advisory dossier & verification seal overlapping bottom-right -->
+          <rect x="285" y="295" width="175" height="220" rx="14" stroke="#c9973f" stroke-opacity="0.36" stroke-width="4.5" fill="#1b2230" fill-opacity="0.92"/>
+          <line x1="315" y1="342" x2="430" y2="342" stroke="#c9973f" stroke-opacity="0.28" stroke-width="4"/>
+          <line x1="315" y1="372" x2="430" y2="372" stroke="#7aa2cc" stroke-opacity="0.24" stroke-width="3.5"/>
+          <line x1="315" y1="402" x2="395" y2="402" stroke="#7aa2cc" stroke-opacity="0.24" stroke-width="3.5"/>
+          <circle cx="372" cy="462" r="26" stroke="#c9973f" stroke-opacity="0.38" stroke-width="4"/>
+          <polyline points="360,462 369,471 386,453" stroke="#c9973f" stroke-opacity="0.45" stroke-width="4"/>
+        </g>
+  </g>
+</svg>

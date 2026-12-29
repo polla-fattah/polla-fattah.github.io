@@ -1,7 +1,7 @@
 ---
 layout: education
 title: "PhD: Data Mining and Machine Learning"
-establishment: "Compute Science"
+establishment: "School of Computer Science"
 rank: "PhD"
 final_work_label: "Dissertation"
 final_work: "Optimizing Rule-based Classification According to Items' Behaviour in Temporal Data"

@@ -1,38 +1,64 @@
 ---
 layout: default
-title: Educations
+title: Education
 permalink: /academy/educations/
 ---
 
 <!-- Hero Section -->
-<div class="hero has-art" style="--hero-image: url('/img/heroes/education.svg')">
+<section class="hero has-art" style="--hero-image: url('/img/heroes/education.svg')">
   <div class="container">
     <div class="hero-content">
-      <h1>{{ page.title }}</h1>
-      <p class="hero-subtitle">Academic journey and educational achievements that shaped my expertise</p>
+      <h1>Education</h1>
+      <p class="hero-subtitle">Academic degrees and technical training across Computer Science, Software Engineering, and Information Technology</p>
     </div>
   </div>
-</div>
+</section>
 
-<!-- Educations Content -->
-<div class="content-section">
+<!-- Educations Directory -->
+<section class="content-section content-section--alt">
   <div class="container">
-    <div class="grid-layout columns-2">
-      {% for item in site.educations reversed %}
-      <a href="{{ item.url | relative_url }}" class="card-item card-item--link card-item--accent">
-        <div class="card-content">
-          <h3 class="card-title">{{ item.title }}</h3>
-          {% if item.subtitle %}
-          <p class="card-subtitle">{{ item.subtitle }}</p>
-          {% else %}
-          <p class="card-subtitle">{{ item.excerpt | strip_html | truncatewords: 15 }}</p>
-          {% endif %}
-          <div class="card-footer">
-            Published on {{ item.date | date: '%B %d, %Y' }} &middot; {% include read_time.html content=item.content %}
+    <div class="dir-header-row">
+      <h2 class="section-title">Degrees &amp; Academic Training</h2>
+      <span class="dir-count">{{ site.educations.size }} records</span>
+    </div>
+
+    <div class="dir-list educations-directory">
+      {% assign sorted_edu = site.educations | sort: 'date' | reverse %}
+      {% for item in sorted_edu %}
+      {% assign num = forloop.index %}
+      {% if num < 10 %}{% assign num_pad = "0" | append: num %}{% else %}{% assign num_pad = num %}{% endif %}
+      {% assign sy = item.start_date | date: '%Y' %}
+      {% assign ey = item.end_date | date: '%Y' %}
+      {% assign rk_low = item.rank | default: '' | downcase %}
+      {% assign is_degree = false %}
+      {% if rk_low == 'phd' or rk_low == 'msc' or rk_low == 'bsc' %}
+        {% assign is_degree = true %}
+      {% endif %}
+      <article class="dir-row {% if is_degree %}dir-row--honor{% else %}dir-row--letter{% endif %}">
+        <a href="{{ item.url | relative_url }}" class="dir-row__link">
+          <span class="dir-num">{{ num_pad }}</span>
+          <div class="dir-main">
+            <h3 class="dir-title">{{ item.title | strip }}</h3>
+            <p class="dir-sub">
+              {%- if item.awarding_body and item.awarding_body != "" -%}
+                {{ item.awarding_body }}{% if item.establishment and item.establishment != "" %} &middot; {{ item.establishment }}{% endif %}
+              {%- elsif item.establishment and item.establishment != "" -%}
+                {{ item.establishment }}
+              {%- endif -%}
+            </p>
+            {% if item.final_work and item.final_work != "" %}
+            <p class="dir-desc">{% if item.final_work_label and item.final_work_label != "" %}{{ item.final_work_label }}: {% endif %}{{ item.final_work }}</p>
+            {% endif %}
           </div>
-        </div>
-      </a>
+          <div class="dir-meta">
+            {% if item.rank and item.rank != "" %}
+            <span class="dir-tag {% if is_degree %}dir-tag--honor{% else %}dir-tag--muted{% endif %}">{{ item.rank }}</span>
+            {% endif %}
+            <span class="dir-date">{% if sy and ey and sy != ey %}{{ sy }} - {{ ey }}{% elsif ey %}{{ ey }}{% else %}{{ item.date | date: '%Y' }}{% endif %}</span>
+          </div>
+        </a>
+      </article>
       {% endfor %}
     </div>
   </div>
-</div>
+</section>

@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1b2230"/>
+      <stop offset="0.55" stop-color="#232e40"/>
+      <stop offset="1" stop-color="#2b384d"/>
+    </linearGradient>
+    <radialGradient id="glowR" cx="0.78" cy="0.48" r="0.46">
+      <stop offset="0" stop-color="#c9973f" stop-opacity="0.16"/>
+      <stop offset="0.6" stop-color="#7aa2cc" stop-opacity="0.05"/>
+      <stop offset="1" stop-color="#c9973f" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowL" cx="0.16" cy="0.72" r="0.34">
+      <stop offset="0" stop-color="#7aa2cc" stop-opacity="0.10"/>
+      <stop offset="1" stop-color="#7aa2cc" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="fineGrid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#c9973f" stroke-opacity="0.035" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1600" height="900" fill="#222c3d"/>
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <rect width="1600" height="900" fill="url(#fineGrid)"/>
+  <rect width="1600" height="900" fill="url(#glowR)"/>
+  <rect width="1600" height="900" fill="url(#glowL)"/>
+  <g stroke="#c9973f" stroke-opacity="0.06" stroke-width="1.5" fill="none">
+    <line x1="-80" y1="880" x2="680" y2="-80"/>
+    <line x1="940" y1="960" x2="1680" y2="40"/>
+  </g>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    
+        <g transform="translate(85 555)" stroke="#c9973f" stroke-opacity="0.14" stroke-width="3.5">
+          <polygon points="105,25 195,68 105,111 15,68"/>
+          <path d="M 48 86 V 138 C 48 156 162 156 162 138 V 86"/>
+          <line x1="195" y1="68" x2="195" y2="132"/>
+        </g>
+  </g>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    
+        <g transform="translate(1040 145)">
+          <!-- Three overlapping trilingual flashcard tiles (pure geometric glyphs, no words) -->
+          <g transform="rotate(-8 135 175)">
+            <rect x="45" y="85" width="175" height="175" rx="22" stroke="#7aa2cc" stroke-opacity="0.28" stroke-width="4.5" fill="#1b2230" fill-opacity="0.7"/>
+            <line x1="80" y1="145" x2="185" y2="145" stroke="#7aa2cc" stroke-opacity="0.26" stroke-width="5"/>
+            <line x1="80" y1="175" x2="155" y2="175" stroke="#7aa2cc" stroke-opacity="0.20" stroke-width="4"/>
+          </g>
+          <g transform="rotate(7 325 195)">
+            <rect x="235" y="95" width="175" height="175" rx="22" stroke="#7aa2cc" stroke-opacity="0.28" stroke-width="4.5" fill="#1b2230" fill-opacity="0.7"/>
+            <line x1="270" y1="155" x2="375" y2="155" stroke="#7aa2cc" stroke-opacity="0.26" stroke-width="5"/>
+            <line x1="295" y1="185" x2="375" y2="185" stroke="#7aa2cc" stroke-opacity="0.20" stroke-width="4"/>
+          </g>
+          <rect x="135" y="165" width="195" height="195" rx="24" stroke="#c9973f" stroke-opacity="0.38" stroke-width="5" fill="#1b2230" fill-opacity="0.92"/>
+          <circle cx="232" cy="238" r="36" stroke="#c9973f" stroke-opacity="0.34" stroke-width="4.5"/>
+          <polyline points="218,238 228,248 248,228" stroke="#c9973f" stroke-opacity="0.42" stroke-width="4.5"/>
+          <line x1="172" y1="306" x2="292" y2="306" stroke="#c9973f" stroke-opacity="0.28" stroke-width="5"/>
+          <line x1="192" y1="328" x2="272" y2="328" stroke="#7aa2cc" stroke-opacity="0.22" stroke-width="4"/>
+          <!-- Progress stars below -->
+          <polygon points="165,420 173,438 193,440 178,453 182,472 165,462 148,472 152,453 137,440 157,438" stroke="#c9973f" stroke-opacity="0.32" stroke-width="3.5"/>
+          <polygon points="235,408 245,430 269,432 251,448 256,471 235,459 214,471 219,448 201,432 225,430" stroke="#c9973f" stroke-opacity="0.38" stroke-width="4" fill="#c9973f" fill-opacity="0.06"/>
+          <polygon points="305,420 313,438 333,440 318,453 322,472 305,462 288,472 292,453 277,440 297,438" stroke="#7aa2cc" stroke-opacity="0.28" stroke-width="3.5"/>
+        </g>
+  </g>
+</svg>

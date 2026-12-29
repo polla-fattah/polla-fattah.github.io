@@ -22,11 +22,11 @@ As part of our participation, Salahaddin University-Erbil was **honored to be th
 
 Representing Salahaddin University-Erbil were several student teams, each tackling the demanding programming challenges with determination and creativity. The competition format required teamwork, algorithmic thinking, and the ability to optimize solutions under intense time pressure.
 
-The atmosphere at UKH was electric—teams collaborated intensely, tested algorithms, and refined code until the very last minutes of submission. Our participation was more than just a contest; it was a celebration of collaboration between two leading Kurdish universities, strengthening ties within the academic and tech community.
+The atmosphere at UKH was electric - teams collaborated intensely, tested algorithms, and refined code until the very last minutes of submission. Our participation was more than just a contest; it was a celebration of collaboration between two leading Kurdish universities, strengthening ties within the academic and tech community.
 
-## First Place in Iraq — A Landmark Achievement
+## First Place in Iraq, A Landmark Achievement
 
-Among our participants, **one Salahaddin University-Erbil team achieved an extraordinary milestone**—**securing first place across all teams in Iraq** for this final Hash Code edition. This remarkable performance was a testament to their technical expertise, strategic thinking, and months of preparation.
+Among our participants, **one Salahaddin University-Erbil team achieved an extraordinary milestone** - **securing first place across all teams in Iraq** for this final Hash Code edition. This remarkable performance was a testament to their technical expertise, strategic thinking, and months of preparation.
 
 This victory not only brought pride to the university but also garnered significant **media attention**. Local news outlets and the university's own communications channels highlighted this accomplishment, celebrating our students as role models for aspiring programmers and innovators.
 
@@ -34,7 +34,7 @@ This victory not only brought pride to the university but also garnered signific
 
 ## Impact and Legacy
 
-Participating in the final Google Hash Code was more than a competition—it was a defining moment for our students and the university's tech community. It showcased our ability to compete at the highest level and reinforced Salahaddin University-Erbil's reputation as a hub for talent in computer science and engineering.
+Participating in the final Google Hash Code was more than a competition - it was a defining moment for our students and the university's tech community. It showcased our ability to compete at the highest level and reinforced Salahaddin University-Erbil's reputation as a hub for talent in computer science and engineering.
 
 ### Key Achievements:
 

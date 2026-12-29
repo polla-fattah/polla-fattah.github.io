@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1b2230"/>
+      <stop offset="0.55" stop-color="#232e40"/>
+      <stop offset="1" stop-color="#2b384d"/>
+    </linearGradient>
+    <radialGradient id="glowR" cx="0.78" cy="0.48" r="0.46">
+      <stop offset="0" stop-color="#c9973f" stop-opacity="0.16"/>
+      <stop offset="0.6" stop-color="#7aa2cc" stop-opacity="0.05"/>
+      <stop offset="1" stop-color="#c9973f" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowL" cx="0.16" cy="0.72" r="0.34">
+      <stop offset="0" stop-color="#7aa2cc" stop-opacity="0.10"/>
+      <stop offset="1" stop-color="#7aa2cc" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="fineGrid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#c9973f" stroke-opacity="0.035" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1600" height="900" fill="#222c3d"/>
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <rect width="1600" height="900" fill="url(#fineGrid)"/>
+  <rect width="1600" height="900" fill="url(#glowR)"/>
+  <rect width="1600" height="900" fill="url(#glowL)"/>
+  <g stroke="#c9973f" stroke-opacity="0.06" stroke-width="1.5" fill="none">
+    <line x1="-80" y1="880" x2="680" y2="-80"/>
+    <line x1="940" y1="960" x2="1680" y2="40"/>
+  </g>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    
+        <g transform="translate(80 565)" stroke="#c9973f" stroke-opacity="0.14" stroke-width="3.5">
+          <path d="M 30 140 A 85 85 0 0 1 200 140"/>
+          <line x1="115" y1="140" x2="158" y2="82"/>
+          <circle cx="115" cy="140" r="7"/>
+          <line x1="15" y1="168" x2="215" y2="168"/>
+        </g>
+  </g>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    
+        <g transform="translate(995 165)">
+          <!-- Calibrated weighbridge gauge dial above -->
+          <path d="M 145 195 A 120 120 0 0 1 385 195" stroke="#c9973f" stroke-opacity="0.30" stroke-width="6"/>
+          <path d="M 172 195 A 93 93 0 0 1 358 195" stroke="#7aa2cc" stroke-opacity="0.18" stroke-width="2.5" stroke-dasharray="6 8"/>
+          <line x1="265" y1="195" x2="328" y2="112" stroke="#c9973f" stroke-opacity="0.40" stroke-width="5"/>
+          <circle cx="265" cy="195" r="11" stroke="#c9973f" stroke-opacity="0.40" stroke-width="4"/>
+          <!-- Tanker / heavy cargo truck silhouette -->
+          <rect x="45" y="255" width="275" height="118" rx="22" stroke="#7aa2cc" stroke-opacity="0.28" stroke-width="4.5" fill="#7aa2cc" fill-opacity="0.03"/>
+          <path d="M 328 282 H 412 L 452 330 V 373 H 328 Z" stroke="#c9973f" stroke-opacity="0.34" stroke-width="4.5" fill="#c9973f" fill-opacity="0.04"/>
+          <rect x="352" y="296" width="52" height="34" rx="5" stroke="#c9973f" stroke-opacity="0.25" stroke-width="3"/>
+          <line x1="35" y1="378" x2="462" y2="378" stroke="#c9973f" stroke-opacity="0.26" stroke-width="4"/>
+          <!-- Wheels -->
+          <circle cx="105" cy="396" r="24" stroke="#c9973f" stroke-opacity="0.35" stroke-width="5" fill="#1b2230"/>
+          <circle cx="165" cy="396" r="24" stroke="#c9973f" stroke-opacity="0.35" stroke-width="5" fill="#1b2230"/>
+          <circle cx="395" cy="396" r="24" stroke="#c9973f" stroke-opacity="0.35" stroke-width="5" fill="#1b2230"/>
+          <!-- Weighbridge steel platform & load cells -->
+          <rect x="18" y="424" width="475" height="22" rx="4" stroke="#c9973f" stroke-opacity="0.36" stroke-width="4.5" fill="#c9973f" fill-opacity="0.06"/>
+          <polygon points="65,446 95,446 108,472 52,472" stroke="#7aa2cc" stroke-opacity="0.28" stroke-width="3.5"/>
+          <polygon points="240,446 270,446 283,472 227,472" stroke="#7aa2cc" stroke-opacity="0.28" stroke-width="3.5"/>
+          <polygon points="415,446 445,446 458,472 402,472" stroke="#7aa2cc" stroke-opacity="0.28" stroke-width="3.5"/>
+        </g>
+  </g>
+</svg>

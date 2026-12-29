@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1b2230"/>
+      <stop offset="0.55" stop-color="#232e40"/>
+      <stop offset="1" stop-color="#2b384d"/>
+    </linearGradient>
+    <radialGradient id="glowR" cx="0.78" cy="0.48" r="0.46">
+      <stop offset="0" stop-color="#c9973f" stop-opacity="0.16"/>
+      <stop offset="0.6" stop-color="#7aa2cc" stop-opacity="0.05"/>
+      <stop offset="1" stop-color="#c9973f" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowL" cx="0.16" cy="0.72" r="0.34">
+      <stop offset="0" stop-color="#7aa2cc" stop-opacity="0.10"/>
+      <stop offset="1" stop-color="#7aa2cc" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="fineGrid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#c9973f" stroke-opacity="0.035" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1600" height="900" fill="#222c3d"/>
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <rect width="1600" height="900" fill="url(#fineGrid)"/>
+  <rect width="1600" height="900" fill="url(#glowR)"/>
+  <rect width="1600" height="900" fill="url(#glowL)"/>
+  <g stroke="#c9973f" stroke-opacity="0.06" stroke-width="1.5" fill="none">
+    <line x1="-80" y1="880" x2="680" y2="-80"/>
+    <line x1="940" y1="960" x2="1680" y2="40"/>
+  </g>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    
+        <g transform="translate(80 555)" stroke="#c9973f" stroke-opacity="0.13" stroke-width="3.5">
+          <path d="M 30 60 H 190 L 176 175 H 44 Z"/>
+          <path d="M 78 60 V 42 A 32 32 0 0 1 142 42 V 60"/>
+        </g>
+  </g>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    
+        <g transform="translate(1020 145)">
+          <!-- Storefront awning & shop frame -->
+          <path d="M 40 120 H 380 L 408 185 H 12 Z" stroke="#c9973f" stroke-opacity="0.34" stroke-width="4.5" fill="#c9973f" fill-opacity="0.05"/>
+          <path d="M 12 185 A 33 33 0 0 0 78 185 A 33 33 0 0 0 144 185 A 33 33 0 0 0 210 185 A 33 33 0 0 0 276 185 A 33 33 0 0 0 342 185 A 33 33 0 0 0 408 185" stroke="#c9973f" stroke-opacity="0.32" stroke-width="4.5"/>
+          <rect x="38" y="212" width="344" height="230" rx="10" stroke="#7aa2cc" stroke-opacity="0.25" stroke-width="4"/>
+          <rect x="72" y="250" width="145" height="125" rx="8" stroke="#7aa2cc" stroke-opacity="0.24" stroke-width="3.5"/>
+          <rect x="242" y="250" width="105" height="192" rx="6" stroke="#c9973f" stroke-opacity="0.26" stroke-width="3.5"/>
+          <!-- Mobile marketplace handset overlapping right -->
+          <rect x="345" y="275" width="138" height="248" rx="20" stroke="#c9973f" stroke-opacity="0.36" stroke-width="4.5" fill="#1b2230" fill-opacity="0.92"/>
+          <line x1="396" y1="298" x2="432" y2="298" stroke="#c9973f" stroke-opacity="0.3" stroke-width="3"/>
+          <rect x="366" y="322" width="96" height="70" rx="8" stroke="#7aa2cc" stroke-opacity="0.28" stroke-width="3"/>
+          <rect x="366" y="408" width="96" height="36" rx="7" stroke="#c9973f" stroke-opacity="0.30" stroke-width="3"/>
+          <rect x="366" y="458" width="96" height="36" rx="7" stroke="#7aa2cc" stroke-opacity="0.24" stroke-width="3"/>
+        </g>
+  </g>
+</svg>

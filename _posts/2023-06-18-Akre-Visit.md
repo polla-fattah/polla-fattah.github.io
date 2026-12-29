@@ -23,7 +23,7 @@ The town is a majestic blend of precipitous mountains, gushing rivers, crashing 
 
 ## A Day of Cultural Discovery
 
-Our visit to Akre was more than just a sightseeing trip—it was a comprehensive cultural immersion experience. The students had the opportunity to explore historic sites and ancient castles that have stood as witnesses to centuries of Kurdish history. These old houses, superimposed on top of each other on the mountainside, are breathtakingly beautiful <mcreference link="https://spirit-travelers.com/en/visit-akre-iraqi-kurdistan/" index="1">1</mcreference>.
+Our visit to Akre was more than just a sightseeing trip - it was a comprehensive cultural immersion experience. The students had the opportunity to explore historic sites and ancient castles that have stood as witnesses to centuries of Kurdish history. These old houses, superimposed on top of each other on the mountainside, are breathtakingly beautiful <mcreference link="https://spirit-travelers.com/en/visit-akre-iraqi-kurdistan/" index="1">1</mcreference>.
 
 Akre was once a mixed city of Jews, Christians and Muslims, and today, besides Islam and the many mosques, you can still find some scattered churches because a Christian minority still resides there <mcreference link="https://spirit-travelers.com/en/visit-akre-iraqi-kurdistan/" index="1">1</mcreference>.
 
@@ -77,7 +77,7 @@ Our cultural day in Akre was a resounding success, combining historical explorat
 
 As we returned in the evening, the students carried with them not just memories of a beautiful historic town, but also a renewed connection to their cultural roots and an understanding of their role as guardians of Kurdistan's precious heritage.
 
-This trip exemplified our university's commitment to holistic education—one that values cultural heritage, environmental responsibility, and active citizenship alongside academic excellence.
+This trip exemplified our university's commitment to holistic education - one that values cultural heritage, environmental responsibility, and active citizenship alongside academic excellence.
 
 ---
 

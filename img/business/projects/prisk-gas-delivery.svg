@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 500" role="img" aria-label="PRISK APP">
+  <defs>
+    <linearGradient id="winBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0f172a"/>
+      <stop offset="1" stop-color="#131d31"/>
+    </linearGradient>
+    <linearGradient id="goldFill" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#c9973f"/>
+      <stop offset="1" stop-color="#dfa94e"/>
+    </linearGradient>
+  </defs>
+  <!-- Outer App Window -->
+  <rect width="920" height="500" rx="14" fill="#11192c"/>
+  <rect width="920" height="500" rx="14" fill="url(#winBg)"/>
+  <!-- Top Window Chrome -->
+  <rect width="920" height="44" rx="14" fill="#182338"/>
+  <rect y="30" width="920" height="14" fill="#182338"/>
+  <line x1="0" y1="44" x2="920" y2="44" stroke="#26354d" stroke-width="1"/>
+  <circle cx="24" cy="22" r="5.5" fill="#475569"/>
+  <circle cx="42" cy="22" r="5.5" fill="#475569"/>
+  <circle cx="60" cy="22" r="5.5" fill="#475569"/>
+  <rect x="260" y="10" width="400" height="24" rx="6" fill="#0f172a" stroke="#26354d" stroke-width="1"/>
+  <text x="460" y="26" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#94a3b8">prisk / mobile-order &amp; driver-dispatch</text>
+  <text x="896" y="26" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#c9973f">PRISK APP</text>
+  
+        <!-- Left: Customer Mobile App -->
+        <rect x="34" y="62" width="276" height="416" rx="22" fill="#141e30" stroke="#334866" stroke-width="2"/>
+        <rect x="138" y="74" width="68" height="5" rx="2.5" fill="#334155"/>
+        <text x="60" y="110" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="16" font-weight="700" fill="#f8fafc">Prisk Gas Delivery</text>
+        <text x="60" y="130" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#94a3b8">Erbil · Zone 04 Instant Dispatch</text>
+
+        <rect x="56" y="148" width="232" height="86" rx="10" fill="#1d2c45" stroke="#c9973f" stroke-opacity="0.6"/>
+        <text x="74" y="176" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13.5" font-weight="600" fill="#f8fafc">Domestic Gas Cylinder</text>
+        <text x="74" y="198" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#e5b869">Qty: 2 Cylinders  ·  Standard Valve</text>
+        <text x="74" y="218" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#6ee7b7">● Driver 1.4 km away (8 mins)</text>
+
+        <rect x="56" y="250" width="232" height="68" rx="10" fill="#121b2d" stroke="#243249"/>
+        <text x="74" y="276" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="600" fill="#e2e8f0">Commercial Bulk Refill</text>
+        <text x="74" y="298" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#94a3b8">Scheduled morning route</text>
+
+        <rect x="56" y="416" width="232" height="40" rx="9" fill="#c9973f"/>
+        <text x="172" y="441" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#0f172a">CONFIRM ORDER</text>
+
+        <!-- Right: Live Zone Dispatch & Driver Queue -->
+        <rect x="336" y="64" width="560" height="412" rx="10" fill="#162236" stroke="#26354d"/>
+        <text x="360" y="96" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="600" fill="#f1f5f9">Live Zone Dispatch &amp; Driver Routing</text>
+        <rect x="742" y="76" width="132" height="26" rx="6" fill="#1e3a2f" stroke="#34d399" stroke-opacity="0.5"/>
+        <text x="808" y="93" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#6ee7b7">14 TRUCKS ACTIVE</text>
+
+        <!-- Stylized city route grid -->
+        <rect x="358" y="116" width="516" height="214" rx="9" fill="#0f172a" stroke="#243249"/>
+        <g stroke="#1e293b" stroke-width="1.5">
+          <line x1="358" y1="168" x2="874" y2="168"/>
+          <line x1="358" y1="222" x2="874" y2="222"/>
+          <line x1="358" y1="276" x2="874" y2="276"/>
+          <line x1="460" y1="116" x2="460" y2="330"/>
+          <line x1="590" y1="116" x2="590" y2="330"/>
+          <line x1="730" y1="116" x2="730" y2="330"/>
+        </g>
+        <!-- Active route path -->
+        <path d="M 425 276 L 590 276 L 590 168 L 775 168" fill="none" stroke="#c9973f" stroke-width="4" stroke-dasharray="8 6"/>
+        <circle cx="425" cy="276" r="10" fill="#60a5fa"/>
+        <circle cx="590" cy="222" r="9" fill="#34d399"/>
+        <circle cx="775" cy="168" r="11" fill="#c9973f"/>
+        <text x="775" y="148" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#e5b869">Order #PRK-412</text>
+
+        <!-- Bottom dispatch metrics -->
+        <g transform="translate(358 348)" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
+          <rect width="162" height="104" rx="8" fill="#121b2d" stroke="#243249"/>
+          <text x="16" y="28" font-size="10" fill="#94a3b8">TODAY DELIVERED</text>
+          <text x="16" y="64" font-size="24" font-weight="700" fill="#f8fafc">186</text>
+          <text x="16" y="86" font-size="10" fill="#6ee7b7">Avg 14m fulfillment</text>
+
+          <g transform="translate(177 0)">
+            <rect width="162" height="104" rx="8" fill="#121b2d" stroke="#243249"/>
+            <text x="16" y="28" font-size="10" fill="#94a3b8">IN TRANSIT</text>
+            <text x="16" y="64" font-size="24" font-weight="700" fill="#e5b869">23</text>
+            <text x="16" y="86" font-size="10" fill="#94a3b8">Across 6 city zones</text>
+          </g>
+
+          <g transform="translate(354 0)">
+            <rect width="162" height="104" rx="8" fill="#121b2d" stroke="#243249"/>
+            <text x="16" y="28" font-size="10" fill="#94a3b8">STOCK CYLINDERS</text>
+            <text x="16" y="64" font-size="24" font-weight="700" fill="#60a5fa">640</text>
+            <text x="16" y="86" font-size="10" fill="#94a3b8">Loaded on fleet</text>
+          </g>
+        </g>
+        
+</svg>

@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 500" role="img" aria-label="HEZHIN SITE">
+  <defs>
+    <linearGradient id="winBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0f172a"/>
+      <stop offset="1" stop-color="#131d31"/>
+    </linearGradient>
+    <linearGradient id="goldFill" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#c9973f"/>
+      <stop offset="1" stop-color="#dfa94e"/>
+    </linearGradient>
+  </defs>
+  <!-- Outer App Window -->
+  <rect width="920" height="500" rx="14" fill="#11192c"/>
+  <rect width="920" height="500" rx="14" fill="url(#winBg)"/>
+  <!-- Top Window Chrome -->
+  <rect width="920" height="44" rx="14" fill="#182338"/>
+  <rect y="30" width="920" height="14" fill="#182338"/>
+  <line x1="0" y1="44" x2="920" y2="44" stroke="#26354d" stroke-width="1"/>
+  <circle cx="24" cy="22" r="5.5" fill="#475569"/>
+  <circle cx="42" cy="22" r="5.5" fill="#475569"/>
+  <circle cx="60" cy="22" r="5.5" fill="#475569"/>
+  <rect x="260" y="10" width="400" height="24" rx="6" fill="#0f172a" stroke="#26354d" stroke-width="1"/>
+  <text x="460" y="26" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#94a3b8">hezhin / services &amp; team</text>
+  <text x="896" y="26" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#c9973f">HEZHIN SITE</text>
+  
+        <rect x="24" y="64" width="872" height="168" rx="10" fill="#162236" stroke="#26354d"/>
+        <text x="56" y="96" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#60a5fa">HEZHIN IT SOLUTIONS</text>
+        <text x="56" y="142" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="24" font-weight="700" fill="#f8fafc">IT Services &amp; Business Software Delivery</text>
+        <text x="56" y="172" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13.5" fill="#94a3b8">Static Jekyll architecture with structured service collections and sub-second page loads.</text>
+
+        <g transform="translate(24 250)">
+          <rect width="426" height="224" rx="10" fill="#162236" stroke="#26354d"/>
+          <text x="26" y="34" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#e5b869">SERVICES COLLECTION (SORTED BY WEIGHT)</text>
+          <g transform="translate(26 52)" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" fill="#e2e8f0">
+            <rect width="374" height="42" rx="7" fill="#121b2d" stroke="#243249"/><text x="16" y="26">01 · Enterprise Software &amp; ERP</text>
+            <g transform="translate(0 54)"><rect width="374" height="42" rx="7" fill="#121b2d" stroke="#243249"/><text x="16" y="26">02 · Network &amp; Infrastructure Setup</text></g>
+            <g transform="translate(0 108)"><rect width="374" height="42" rx="7" fill="#121b2d" stroke="#243249"/><text x="16" y="26">03 · Technical Support &amp; Maintenance</text></g>
+          </g>
+        </g>
+
+        <g transform="translate(470 250)">
+          <rect width="426" height="224" rx="10" fill="#162236" stroke="#26354d"/>
+          <text x="26" y="34" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#60a5fa">BUILD &amp; PERFORMANCE PROFILE</text>
+          <g transform="translate(26 56)" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">
+            <text x="0" y="22" fill="#94a3b8">Generator:</text><text x="165" y="22" fill="#f8fafc">Jekyll + Compressed Sass</text>
+            <text x="0" y="56" fill="#94a3b8">Database Attack Surface:</text><text x="205" y="56" fill="#6ee7b7">Zero (100% Static)</text>
+            <text x="0" y="90" fill="#94a3b8">Content Editing:</text><text x="165" y="90" fill="#e5b869">Markdown Collections</text>
+            <text x="0" y="124" fill="#94a3b8">Responsive Viewports:</text><text x="185" y="124" fill="#f8fafc">Mobile &amp; Desktop Logos</text>
+          </g>
+        </g>
+        
+</svg>

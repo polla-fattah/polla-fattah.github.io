@@ -46,7 +46,7 @@ Students should embrace lifelong learning by staying updated with industry trend
 
 ## Looking Forward
 
-The conversation at HITEX reinforced that the transition from student to professional is not just an individual journey—it requires collective effort from educational institutions, government bodies, and industry leaders. By working together, we can create pathways that not only help students navigate the current job market but also prepare them for the careers of tomorrow.
+The conversation at HITEX reinforced that the transition from student to professional is not just an individual journey - it requires collective effort from educational institutions, government bodies, and industry leaders. By working together, we can create pathways that not only help students navigate the current job market but also prepare them for the careers of tomorrow.
 
 The presence of ministry representatives in such discussions is encouraging, as it demonstrates a commitment to addressing these challenges at a policy level. As we continue to witness rapid technological advancement, these conversations become increasingly crucial for ensuring that our educational systems remain relevant and our graduates remain competitive.
 

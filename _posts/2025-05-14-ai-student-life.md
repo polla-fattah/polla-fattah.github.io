@@ -17,9 +17,9 @@ Last week, I had the pleasure of speaking at a symposium on **artificial intelli
 
 ## Why I Spoke About AI's Urgency
 
-I opened my talk with a simple truth — **AI is no longer a future trend, it's here now, changing the way we work.** We're seeing it in tools like Grammarly and ChatGPT that check grammar and rewrite text faster than any human, in customer service chatbots working 24/7, and in transcription tools like Whisper that can turn hours of speech into accurate text in minutes.
+I opened my talk with a simple truth, **AI is no longer a future trend, it's here now, changing the way we work.** We're seeing it in tools like Grammarly and ChatGPT that check grammar and rewrite text faster than any human, in customer service chatbots working 24/7, and in transcription tools like Whisper that can turn hours of speech into accurate text in minutes.
 
-The message I wanted to share was clear: AI often replaces **tasks**, not entire jobs. But this means jobs themselves are evolving. The skills that will matter most in the future are judgment, ethics, creativity, and design thinking — the things AI can't do.
+The message I wanted to share was clear: AI often replaces **tasks**, not entire jobs. But this means jobs themselves are evolving. The skills that will matter most in the future are judgment, ethics, creativity, and design thinking, the things AI can't do.
 
 {% include image.html url="/img/posts/2025-05-14-ai-student-life/During the talk (1).jpg" description="Engaging with students and faculty during the presentation"  %}
 
@@ -67,7 +67,7 @@ For those interested in diving deeper into the topics discussed during my presen
 
 ## Looking Ahead
 
-Preparing our students for the future isn't just about teaching technology — it's about giving them the skills and mindset to thrive in a world where change is the only constant. The enthusiasm I witnessed at Kurdistan Institute gives me great hope for the future of AI education in our region.
+Preparing our students for the future isn't just about teaching technology, it's about giving them the skills and mindset to thrive in a world where change is the only constant. The enthusiasm I witnessed at Kurdistan Institute gives me great hope for the future of AI education in our region.
 
 As we continue to navigate this AI revolution, collaboration between institutions, industry, and government will be crucial. The conversation we started in Sulaimani is just the beginning of a larger movement to ensure our students are not just prepared for the AI-driven future, but are positioned to lead it.
 

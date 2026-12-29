@@ -26,14 +26,14 @@ The Kurdistan Region of Iraq (KRI) has been witnessing a rapid transformation in
 
 ## Historical Foundations of AI
 
-The evolution of AI technologies traces back to the conceptualization of the artificial neuron by McCulloch and Pitts in 1943. In 1957, Frank Rosenblatt introduced the **Perceptron**, the first artificial neural network. Over the decades, limitations such as high training time and convergence issues demanded more advanced hardware—ushering in the era of the **GPU**, starting with Nvidia's GeForce 256 in 1999.
+The evolution of AI technologies traces back to the conceptualization of the artificial neuron by McCulloch and Pitts in 1943. In 1957, Frank Rosenblatt introduced the **Perceptron**, the first artificial neural network. Over the decades, limitations such as high training time and convergence issues demanded more advanced hardware - ushering in the era of the **GPU**, starting with Nvidia's GeForce 256 in 1999.
 
 <div class="text-center my-4">
   <img src="/img/posts/2023-03-09-AI-Opportunities-In-Industry/UKH-Talk.jpeg" class="img-fluid rounded shadow" alt="University of Kurdistan Hewlêr AI Talk Flyer" style="max-width: 500px;">
   <p class="mt-2 text-muted"><em>University of Kurdistan Hewlêr AI Talk Flyer</em></p>
 </div>
 
-The internet's growth—from ARPANET (1969) to the IoT era—created a data-rich environment. By 2020, the total global data volume reached 44 zettabytes, fueling breakthroughs in deep learning, including **AlexNet**, which demonstrated the power of GPU acceleration in large-scale neural networks.
+The internet's growth - from ARPANET (1969) to the IoT era - created a data-rich environment. By 2020, the total global data volume reached 44 zettabytes, fueling breakthroughs in deep learning, including **AlexNet**, which demonstrated the power of GPU acceleration in large-scale neural networks.
 
 ## AI in Action: Implementations in Kurdistan
 

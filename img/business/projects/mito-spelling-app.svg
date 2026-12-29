@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 500" role="img" aria-label="SPELLING APP">
+  <defs>
+    <linearGradient id="winBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0f172a"/>
+      <stop offset="1" stop-color="#131d31"/>
+    </linearGradient>
+    <linearGradient id="goldFill" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#c9973f"/>
+      <stop offset="1" stop-color="#dfa94e"/>
+    </linearGradient>
+  </defs>
+  <!-- Outer App Window -->
+  <rect width="920" height="500" rx="14" fill="#11192c"/>
+  <rect width="920" height="500" rx="14" fill="url(#winBg)"/>
+  <!-- Top Window Chrome -->
+  <rect width="920" height="44" rx="14" fill="#182338"/>
+  <rect y="30" width="920" height="14" fill="#182338"/>
+  <line x1="0" y1="44" x2="920" y2="44" stroke="#26354d" stroke-width="1"/>
+  <circle cx="24" cy="22" r="5.5" fill="#475569"/>
+  <circle cx="42" cy="22" r="5.5" fill="#475569"/>
+  <circle cx="60" cy="22" r="5.5" fill="#475569"/>
+  <rect x="260" y="10" width="400" height="24" rx="6" fill="#0f172a" stroke="#26354d" stroke-width="1"/>
+  <text x="460" y="26" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#94a3b8">trilingual-vocab / grade-1-to-6 · sqlite-offline</text>
+  <text x="896" y="26" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#c9973f">SPELLING APP</text>
+  
+        <!-- Left: Tablet/Phone Practice Screen -->
+        <rect x="34" y="64" width="496" height="412" rx="16" fill="#162236" stroke="#334866" stroke-width="1.5"/>
+        <rect x="56" y="84" width="108" height="26" rx="6" fill="#c9973f" fill-opacity="0.18" stroke="#c9973f"/>
+        <text x="110" y="101" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600" fill="#e5b869">GRADE 4 · SET 3</text>
+        <text x="506" y="101" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#6ee7b7">★ 18 / 20 Correct</text>
+
+        <!-- Prompt Card with Trilingual Equivalents -->
+        <rect x="56" y="126" width="452" height="138" rx="12" fill="#1c2b44" stroke="#2e4366"/>
+        <text x="282" y="154" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#94a3b8">SPELL THE ENGLISH WORD FOR</text>
+        <text x="195" y="196" text-anchor="middle" direction="rtl" font-family="'Noto Sans Arabic', 'Segoe UI', Tahoma, sans-serif" font-size="22" font-weight="700" fill="#f8fafc">زانست</text>
+        <line x1="282" y1="170" x2="282" y2="210" stroke="#334866"/>
+        <text x="370" y="196" text-anchor="middle" direction="rtl" font-family="'Noto Sans Arabic', 'Segoe UI', Tahoma, sans-serif" font-size="22" font-weight="700" fill="#60a5fa">عِلم</text>
+        <text x="282" y="242" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12.5" fill="#e5b869">Hint: Study of the natural world through experiments (7 letters)</text>
+
+        <!-- Letter Input Tiles -->
+        <g transform="translate(68 290)" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="20" font-weight="700" text-anchor="middle">
+          <rect x="0" width="52" height="58" rx="9" fill="#0f172a" stroke="#c9973f" stroke-width="2"/><text x="26" y="37" fill="#f8fafc">S</text>
+          <rect x="62" width="52" height="58" rx="9" fill="#0f172a" stroke="#c9973f" stroke-width="2"/><text x="88" y="37" fill="#f8fafc">C</text>
+          <rect x="124" width="52" height="58" rx="9" fill="#0f172a" stroke="#c9973f" stroke-width="2"/><text x="150" y="37" fill="#f8fafc">I</text>
+          <rect x="186" width="52" height="58" rx="9" fill="#0f172a" stroke="#c9973f" stroke-width="2"/><text x="212" y="37" fill="#f8fafc">E</text>
+          <rect x="248" width="52" height="58" rx="9" fill="#0f172a" stroke="#c9973f" stroke-width="2"/><text x="274" y="37" fill="#f8fafc">N</text>
+          <rect x="310" width="52" height="58" rx="9" fill="#1d2c45" stroke="#60a5fa" stroke-width="2"/><text x="336" y="37" fill="#60a5fa">C</text>
+          <rect x="372" width="52" height="58" rx="9" fill="#0f172a" stroke="#334866" stroke-dasharray="4 4"/><text x="398" y="37" fill="#475569">_</text>
+        </g>
+
+        <rect x="182" y="382" width="200" height="40" rx="9" fill="#c9973f"/>
+        <text x="282" y="407" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#0f172a">CHECK SPELLING</text>
+
+        <!-- Right: Grade 1-6 Offline SQLite Word Bank -->
+        <rect x="550" y="64" width="346" height="412" rx="10" fill="#162236" stroke="#26354d"/>
+        <text x="574" y="96" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14.5" font-weight="600" fill="#f1f5f9">Grades 1 to 6 Word Bank</text>
+        <line x1="550" y1="112" x2="896" y2="112" stroke="#26354d"/>
+
+        <g transform="translate(572 132)" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">
+          <text x="0" y="16" fill="#e2e8f0">Grade 1 &amp; 2 Foundations</text><text x="302" y="16" text-anchor="end" fill="#6ee7b7">100%</text>
+          <rect y="26" width="302" height="8" rx="4" fill="#0f172a"/><rect y="26" width="302" height="8" rx="4" fill="#34d399"/>
+
+          <g transform="translate(0 64)">
+            <text x="0" y="16" fill="#e2e8f0">Grade 3 &amp; 4 Core Vocab</text><text x="302" y="16" text-anchor="end" fill="#e5b869">78%</text>
+            <rect y="26" width="302" height="8" rx="4" fill="#0f172a"/><rect y="26" width="236" height="8" rx="4" fill="#c9973f"/>
+          </g>
+
+          <g transform="translate(0 128)">
+            <text x="0" y="16" fill="#e2e8f0">Grade 5 &amp; 6 Advanced</text><text x="302" y="16" text-anchor="end" fill="#60a5fa">42%</text>
+            <rect y="26" width="302" height="8" rx="4" fill="#0f172a"/><rect y="26" width="128" height="8" rx="4" fill="#60a5fa"/>
+          </g>
+
+          <rect y="204" width="302" height="114" rx="8" fill="#0f172a" stroke="#243249"/>
+          <text x="16" y="230" font-size="10.5" fill="#e5b869">CURATED PYTHON DATA PIPELINE</text>
+          <text x="16" y="254" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" fill="#cbd5e1">Cleaned Excel sheets -> SQLite DB</text>
+          <text x="16" y="276" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" fill="#cbd5e1">English · Kurdish · Arabic + Hints</text>
+          <text x="16" y="298" font-size="10.5" fill="#94a3b8">Works 100% offline on Flutter</text>
+        </g>
+        
+</svg>

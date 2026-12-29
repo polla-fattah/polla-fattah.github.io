@@ -2,18 +2,27 @@
 layout: default
 ---
 
-{% capture hero_meta %}
-  {% if page.date %}
-  <div class="meta-item"><i class="fas fa-calendar"></i> {{ page.date | date: '%B %d, %Y' }}</div>
-  {% endif %}
-  {% if page.organization %}
-  <div class="meta-item"><i class="fas fa-award"></i> {{ page.organization }}</div>
-  {% endif %}
-  {% if page.category %}
-  <div class="meta-item"><i class="fas fa-trophy"></i> {{ page.category | capitalize }}</div>
-  {% endif %}
-{% endcapture %}
-{% include entry-hero.html default_image="/img/heroes/awards.svg" meta_html=hero_meta %}
+{% assign awd_bg = page.background | default: '/img/heroes/awards.svg' %}
+{% assign awd_is_svg = false %}
+{% if awd_bg contains '.svg' %}{% assign awd_is_svg = true %}{% endif %}
+{% assign awd_org = page.awardingBody | default: page.organization %}
+
+<div class="hero hero--pub {% if page.background and awd_is_svg == false %}has-image{% else %}has-art{% endif %}"
+     style="--hero-image: url('{{ awd_bg }}')">
+  <div class="container">
+    <div class="hero-content">
+      <h1>{{ page.title }}</h1>
+      {% if awd_org and awd_org != "" %}
+      <p class="hero-byline">{{ awd_org }}</p>
+      {% endif %}
+      <p class="pub-meta-line">
+        {%- if page.date %}{{ page.date | date: '%B %d, %Y' }}{% endif -%}
+        {%- if page.category and page.category != "" %} &middot; {{ page.category | capitalize }}{% endif -%}
+        &middot; {% include read_time.html content=page.content %}
+      </p>
+    </div>
+  </div>
+</div>
 
 <div class="entry-content">
   <div class="container">
@@ -23,4 +32,4 @@ layout: default
   </div>
 </div>
 
-{% include entry-navigation.html back_url="/academy/awards/" back_label="All Awards" back_icon="fa-trophy" %}
+{% include entry-navigation.html back_url="/academy/awards/" back_label="All Awards" %}

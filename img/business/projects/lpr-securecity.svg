@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 500" role="img" aria-label="LPR ENGINE">
+  <defs>
+    <linearGradient id="winBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0f172a"/>
+      <stop offset="1" stop-color="#131d31"/>
+    </linearGradient>
+    <linearGradient id="goldFill" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#c9973f"/>
+      <stop offset="1" stop-color="#dfa94e"/>
+    </linearGradient>
+  </defs>
+  <!-- Outer App Window -->
+  <rect width="920" height="500" rx="14" fill="#11192c"/>
+  <rect width="920" height="500" rx="14" fill="url(#winBg)"/>
+  <!-- Top Window Chrome -->
+  <rect width="920" height="44" rx="14" fill="#182338"/>
+  <rect y="30" width="920" height="14" fill="#182338"/>
+  <line x1="0" y1="44" x2="920" y2="44" stroke="#26354d" stroke-width="1"/>
+  <circle cx="24" cy="22" r="5.5" fill="#475569"/>
+  <circle cx="42" cy="22" r="5.5" fill="#475569"/>
+  <circle cx="60" cy="22" r="5.5" fill="#475569"/>
+  <rect x="260" y="10" width="400" height="24" rx="6" fill="#0f172a" stroke="#26354d" stroke-width="1"/>
+  <text x="460" y="26" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#94a3b8">lpr-monitor / stream-01 · tensorrt-fp16</text>
+  <text x="896" y="26" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#c9973f">LPR ENGINE</text>
+  
+        <!-- Left: Live Camera Stream Frame -->
+        <rect x="24" y="64" width="540" height="412" rx="10" fill="#111827" stroke="#26354d"/>
+        <rect x="40" y="80" width="118" height="24" rx="5" fill="#1e3a2f" stroke="#34d399" stroke-opacity="0.6"/>
+        <circle cx="54" cy="92" r="4" fill="#34d399"/>
+        <text x="66" y="96" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#6ee7b7">LIVE · 48 FPS</text>
+        <text x="546" y="96" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#94a3b8">CAM-04 · NORTH GATE</text>
+
+        <!-- Stylized vehicle rear/front silhouette inside camera frame -->
+        <g transform="translate(110 140)">
+          <path d="M 55 95 L 90 35 H 270 L 305 95 H 335 V 205 H 25 V 95 Z" fill="#182438" stroke="#475569" stroke-width="2.5"/>
+          <path d="M 98 48 H 262 L 286 92 H 74 Z" fill="#0f172a" stroke="#334155" stroke-width="2"/>
+          <rect x="44" y="118" width="52" height="24" rx="5" fill="#3b82f6" fill-opacity="0.25" stroke="#60a5fa"/>
+          <rect x="264" y="118" width="52" height="24" rx="5" fill="#3b82f6" fill-opacity="0.25" stroke="#60a5fa"/>
+          <rect x="48" y="205" width="44" height="26" rx="5" fill="#0b101b" stroke="#475569"/>
+          <rect x="268" y="205" width="44" height="26" rx="5" fill="#0b101b" stroke="#475569"/>
+
+          <!-- YOLOv8 Vehicle Bounding Box -->
+          <rect x="10" y="18" width="340" height="226" rx="4" fill="none" stroke="#60a5fa" stroke-width="1.8" stroke-dasharray="7 5"/>
+          <rect x="10" y="0" width="132" height="18" rx="3" fill="#60a5fa"/>
+          <text x="16" y="13" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#0f172a">VEHICLE 0.98</text>
+
+          <!-- Plate Detection Box -->
+          <rect x="116" y="148" width="128" height="40" rx="4" fill="#c9973f" fill-opacity="0.14" stroke="#e5b869" stroke-width="2.5"/>
+          <text x="180" y="173" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="700" fill="#f8fafc">22 · A 48192</text>
+        </g>
+
+        <!-- Bottom telemetry bar -->
+        <rect x="40" y="418" width="508" height="42" rx="7" fill="#162236" stroke="#26354d"/>
+        <text x="58" y="443" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#94a3b8">YOLOv8-TensorRT: <tspan fill="#e5b869">6.4 ms</tspan>   ·   OCR Decode: <tspan fill="#6ee7b7">3.1 ms</tspan>   ·   Tracker ID: <tspan fill="#f8fafc">#1084</tspan></text>
+
+        <!-- Right: Real-time OCR Recognition Log -->
+        <rect x="582" y="64" width="314" height="412" rx="10" fill="#162236" stroke="#26354d"/>
+        <text x="604" y="94" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14.5" font-weight="600" fill="#f1f5f9">Recognized Plates Stream</text>
+        <line x1="582" y1="110" x2="896" y2="110" stroke="#26354d"/>
+
+        <g transform="translate(600 126)" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
+          <rect width="278" height="72" rx="8" fill="#1d2c45" stroke="#c9973f" stroke-opacity="0.6"/>
+          <text x="14" y="26" font-size="14" font-weight="700" fill="#f8fafc">22 · A 48192</text>
+          <text x="264" y="25" text-anchor="end" font-size="11" fill="#6ee7b7">99.1%</text>
+          <text x="14" y="50" font-size="10.5" fill="#94a3b8">12:04:18  ·  Erbil  ·  Fused 5 frames</text>
+
+          <g transform="translate(0 86)">
+            <rect width="278" height="68" rx="8" fill="#121b2d" stroke="#243249"/>
+            <text x="14" y="25" font-size="13.5" font-weight="600" fill="#e2e8f0">21 · B 73015</text>
+            <text x="264" y="25" text-anchor="end" font-size="11" fill="#6ee7b7">98.4%</text>
+            <text x="14" y="48" font-size="10.5" fill="#94a3b8">12:03:54  ·  Sulaymaniyah  ·  4 frames</text>
+          </g>
+          <g transform="translate(0 168)">
+            <rect width="278" height="68" rx="8" fill="#121b2d" stroke="#243249"/>
+            <text x="14" y="25" font-size="13.5" font-weight="600" fill="#e2e8f0">24 · H 19408</text>
+            <text x="264" y="25" text-anchor="end" font-size="11" fill="#6ee7b7">97.8%</text>
+            <text x="14" y="48" font-size="10.5" fill="#94a3b8">12:03:11  ·  Duhok  ·  6 frames</text>
+          </g>
+          <g transform="translate(0 250)">
+            <rect width="278" height="68" rx="8" fill="#121b2d" stroke="#243249"/>
+            <text x="14" y="25" font-size="13.5" font-weight="600" fill="#e2e8f0">22 · K 60511</text>
+            <text x="264" y="25" text-anchor="end" font-size="11" fill="#e5b869">96.2%</text>
+            <text x="14" y="48" font-size="10.5" fill="#94a3b8">12:02:39  ·  Erbil  ·  3 frames</text>
+          </g>
+        </g>
+        
+</svg>

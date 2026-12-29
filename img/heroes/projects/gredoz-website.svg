@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1b2230"/>
+      <stop offset="0.55" stop-color="#232e40"/>
+      <stop offset="1" stop-color="#2b384d"/>
+    </linearGradient>
+    <radialGradient id="glowR" cx="0.78" cy="0.48" r="0.46">
+      <stop offset="0" stop-color="#c9973f" stop-opacity="0.16"/>
+      <stop offset="0.6" stop-color="#7aa2cc" stop-opacity="0.05"/>
+      <stop offset="1" stop-color="#c9973f" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowL" cx="0.16" cy="0.72" r="0.34">
+      <stop offset="0" stop-color="#7aa2cc" stop-opacity="0.10"/>
+      <stop offset="1" stop-color="#7aa2cc" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="fineGrid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#c9973f" stroke-opacity="0.035" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1600" height="900" fill="#222c3d"/>
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <rect width="1600" height="900" fill="url(#fineGrid)"/>
+  <rect width="1600" height="900" fill="url(#glowR)"/>
+  <rect width="1600" height="900" fill="url(#glowL)"/>
+  <g stroke="#c9973f" stroke-opacity="0.06" stroke-width="1.5" fill="none">
+    <line x1="-80" y1="880" x2="680" y2="-80"/>
+    <line x1="940" y1="960" x2="1680" y2="40"/>
+  </g>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    
+        <g transform="translate(85 560)" stroke="#7aa2cc" stroke-opacity="0.14" stroke-width="4">
+          <polyline points="75,30 25,80 75,130"/>
+          <polyline points="155,30 205,80 155,130"/>
+          <line x1="130" y1="20" x2="100" y2="140" stroke="#c9973f" stroke-opacity="0.15"/>
+        </g>
+  </g>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    
+        <g transform="translate(1015 160)">
+          <rect x="20" y="30" width="465" height="340" rx="18" stroke="#c9973f" stroke-opacity="0.30" stroke-width="4.5" fill="#c9973f" fill-opacity="0.02"/>
+          <line x1="20" y1="84" x2="485" y2="84" stroke="#c9973f" stroke-opacity="0.22" stroke-width="3"/>
+          <circle cx="52" cy="57" r="6" stroke="#c9973f" stroke-opacity="0.32" stroke-width="2.5"/>
+          <circle cx="74" cy="57" r="6" stroke="#c9973f" stroke-opacity="0.24" stroke-width="2.5"/>
+          <circle cx="96" cy="57" r="6" stroke="#7aa2cc" stroke-opacity="0.24" stroke-width="2.5"/>
+          <rect x="52" y="116" width="400" height="96" rx="10" stroke="#c9973f" stroke-opacity="0.24" stroke-width="3"/>
+          <rect x="52" y="234" width="122" height="104" rx="10" stroke="#7aa2cc" stroke-opacity="0.24" stroke-width="3"/>
+          <rect x="191" y="234" width="122" height="104" rx="10" stroke="#7aa2cc" stroke-opacity="0.24" stroke-width="3"/>
+          <rect x="330" y="234" width="122" height="104" rx="10" stroke="#c9973f" stroke-opacity="0.26" stroke-width="3"/>
+          <!-- Overlapping mobile frame -->
+          <rect x="375" y="280" width="135" height="245" rx="18" stroke="#c9973f" stroke-opacity="0.34" stroke-width="4.5" fill="#1b2230" fill-opacity="0.9"/>
+          <line x1="425" y1="302" x2="460" y2="302" stroke="#c9973f" stroke-opacity="0.3" stroke-width="3"/>
+          <rect x="395" y="325" width="95" height="65" rx="7" stroke="#7aa2cc" stroke-opacity="0.25" stroke-width="2.5"/>
+          <rect x="395" y="406" width="95" height="42" rx="7" stroke="#c9973f" stroke-opacity="0.25" stroke-width="2.5"/>
+        </g>
+  </g>
+</svg>

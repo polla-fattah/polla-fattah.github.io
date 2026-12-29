@@ -50,7 +50,7 @@ Our long-term vision encompasses three interconnected objectives that will trans
 
 ## Proven Success: Pilot Tests and Accomplishments
 
-Our approach isn't just theoretical—we have concrete examples of successful academia-business collaborations:
+Our approach isn't just theoretical - we have concrete examples of successful academia-business collaborations:
 
 ### **Smart Gate Collaboration**
 *Efficient Innovation with Minimal Investment*
@@ -109,8 +109,8 @@ The future of Kurdistan's technological development fundamentally depends on our
 
 ## Conclusion
 
-The journey of connecting academia and business through AI in Kurdistan is not just about technology—it's about building a sustainable future for our region. Our pilot projects have proven that with strategic thinking, minimal investment, and strong partnerships, we can achieve remarkable results.
+The journey of connecting academia and business through AI in Kurdistan is not just about technology - it's about building a sustainable future for our region. Our pilot projects have proven that with strategic thinking, minimal investment, and strong partnerships, we can achieve remarkable results.
 
-The University of Kurdistan Hewlêr stands ready to lead this transformation, but success requires collaboration from all stakeholders—businesses, government, students, and the broader community. Together, we can build an AI-powered future that benefits everyone.
+The University of Kurdistan Hewlêr stands ready to lead this transformation, but success requires collaboration from all stakeholders - businesses, government, students, and the broader community. Together, we can build an AI-powered future that benefits everyone.
 
 *The question is not whether AI will transform our region, but whether we will be the ones leading that transformation.*

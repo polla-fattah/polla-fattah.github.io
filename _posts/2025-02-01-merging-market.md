@@ -15,13 +15,13 @@ In today's rapidly evolving technological landscape, the traditional model of hi
 
 ## The New Reality of Higher Education
 
-A university degree is no longer just about learning theory—it's about preparing for a lifetime of continuous learning. The workplace of tomorrow will demand professionals who can think critically, solve complex problems, work effectively in teams, and confidently navigate constant change.
+A university degree is no longer just about learning theory - it's about preparing for a lifetime of continuous learning. The workplace of tomorrow will demand professionals who can think critically, solve complex problems, work effectively in teams, and confidently navigate constant change.
 
 This shift requires universities to fundamentally rethink their approach to education, moving beyond traditional lecture-based learning to create programs that truly prepare students for the realities of modern industry.
 
 ## From Classrooms to Real-World Skills
 
-To meet these evolving demands, universities must continually update their curricula. This transformation involves more than simply adding the latest tools to the syllabus—it's about teaching foundational concepts that will remain relevant regardless of how technology shifts. It also means establishing direct connections with industry leaders, alumni, and experts to ensure courses align with real-world needs.
+To meet these evolving demands, universities must continually update their curricula. This transformation involves more than simply adding the latest tools to the syllabus - it's about teaching foundational concepts that will remain relevant regardless of how technology shifts. It also means establishing direct connections with industry leaders, alumni, and experts to ensure courses align with real-world needs.
 
 ### Today's Most Sought-After Skills
 
@@ -102,7 +102,7 @@ This success story shows how students can leverage their academic foundation to 
 
 A pioneering data analytics organization that collects and analyzes local data to inform business and government decisions. This initiative demonstrates the power of data-driven decision making and the importance of local expertise in understanding regional challenges.
 
-These projects prove that when students are given the right tools, guidance, and industry exposure, they can create solutions that matter—both locally and globally.
+These projects prove that when students are given the right tools, guidance, and industry exposure, they can create solutions that matter - both locally and globally.
 
 {% include image.html url="/img/posts/2025-02-01-merging-market/discussion-participants-2.jpg" description="conclusion of the event group photo" %}
 
@@ -180,7 +180,7 @@ The ultimate goal is to create an educational ecosystem where:
 
 ## Shaping the Leaders of Tomorrow
 
-The mission of higher education is evolving rapidly. Universities are no longer just knowledge providers; they are launchpads for innovators, problem-solvers, and leaders. By blending strong academic foundations with practical experience, industry partnerships, and cutting-edge skills development, we can prepare graduates who are ready to meet the challenges—and seize the opportunities—of the future.
+The mission of higher education is evolving rapidly. Universities are no longer just knowledge providers; they are launchpads for innovators, problem-solvers, and leaders. By blending strong academic foundations with practical experience, industry partnerships, and cutting-edge skills development, we can prepare graduates who are ready to meet the challenges - and seize the opportunities - of the future.
 
 ### Key Success Factors
 

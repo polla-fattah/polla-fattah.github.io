@@ -31,7 +31,7 @@ My remarks centered on three themes:
   AI can document, standardize, and enrich Kurdish, ensuring its dialects and idioms are not lost in translation as education systems digitize.
 
 * **A Unified Kurdish Dictionary**
-  I announced an effort to create a **comprehensive Kurdish dictionary**, building on research I've been engaged in for years. This project links directly to my broader academic work — such as my studies on terminology standardization, the **Consensus Score** for evaluating expert agreement, and the use of fuzzy logic frameworks to select standardized Kurdish IT terms. A unified dictionary is not only a linguistic milestone but also a foundation for training AI systems that *truly understand Kurdish*.
+  I announced an effort to create a **comprehensive Kurdish dictionary**, building on research I've been engaged in for years. This project links directly to my broader academic work, such as my studies on terminology standardization, the **Consensus Score** for evaluating expert agreement, and the use of fuzzy logic frameworks to select standardized Kurdish IT terms. A unified dictionary is not only a linguistic milestone but also a foundation for training AI systems that *truly understand Kurdish*.
 
 * **Introducing Kurdish to the AI Era**
   I stressed that our responsibility is not just to adopt technology but to **teach technology about Kurdish**. This aligns with my other research efforts in **Kurdish NLP**, including work on **OCR**, **machine translation**, and **speech technologies**. AI systems are only as good as the data they are fed, which is why research and data collection on Kurdish must be a priority.
@@ -79,7 +79,7 @@ As I reflected on the day, I realized how strongly it ties into the arc of my re
 * Projects in **machine translation**, **OCR**, and **speech technologies** for Kurdish aim to give our language a stronger digital presence.
 * The announcement of the **unified Kurdish dictionary** is a natural continuation of these efforts, offering a foundation for both scholarship and AI integration.
 
-Together, these strands point toward a single vision: **to bring Kurdish fully into the AI era — not as an afterthought, but as a language and culture that can thrive in digital systems, research, and education.**
+Together, these strands point toward a single vision: **to bring Kurdish fully into the AI era, not as an afterthought, but as a language and culture that can thrive in digital systems, research, and education.**
 
 ---
 

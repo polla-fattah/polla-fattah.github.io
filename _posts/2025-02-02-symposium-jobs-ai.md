@@ -27,7 +27,7 @@ During the main panel discussion, I argued for a proactive approach to AI integr
 
 ### Why Avoidance is Not an Option
 
-The reality is that artificial intelligence is not a distant future concept—it's here, it's transformative, and it's accelerating. Universities that choose to ignore or resist these changes risk graduating students unprepared for an AI-integrated workforce, falling behind in research and innovation capabilities, losing relevance in an increasingly competitive educational landscape, and missing opportunities to enhance learning outcomes through AI tools.
+The reality is that artificial intelligence is not a distant future concept - it's here, it's transformative, and it's accelerating. Universities that choose to ignore or resist these changes risk graduating students unprepared for an AI-integrated workforce, falling behind in research and innovation capabilities, losing relevance in an increasingly competitive educational landscape, and missing opportunities to enhance learning outcomes through AI tools.
 
 {% include image.html url="/img/posts/2025-02-02-symposium-jobs-ai/AUdience%201.jpg" description="Engaged audience members participating in the crucial conversation about educational transformation" %}
 
@@ -104,7 +104,7 @@ As I emphasized during the panel, we face a fundamental choice between being pas
 
 ## Conclusion: Embracing the Future
 
-The symposium at Knowledge University was more than just a discussion about technology in education—it was a call to action. As educators and administrators, we have a responsibility to prepare our students for a future that is already arriving.
+The symposium at Knowledge University was more than just a discussion about technology in education - it was a call to action. As educators and administrators, we have a responsibility to prepare our students for a future that is already arriving.
 
 The message I shared during the panel remains as relevant as ever: **We cannot hide from change; we must embrace it, learn from it, and use it to create better educational experiences for our students.**
 

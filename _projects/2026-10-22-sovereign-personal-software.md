@@ -37,7 +37,7 @@ technologies:
 
 {{ page.description }}
 
-The manifesto sets out four foundational principles—**Sovereignty**, **Longevity**, **Locality**, and **Transparency and Control**—and pairs them with an unscored, evidence-led evaluation methodology built around five domain preservation profiles, five non-compensatory eligibility requirements (`E1–E5`), and a six-stage laboratory verification protocol (`T1–T7`).
+The manifesto sets out four foundational principles - **Sovereignty**, **Longevity**, **Locality**, and **Transparency and Control** - and pairs them with an unscored, evidence-led evaluation methodology built around five domain preservation profiles, five non-compensatory eligibility requirements (`E1–E5`), and a six-stage laboratory verification protocol (`T1–T7`).
 
 The site publishes the full manifesto with a reading/print edition, downloadable Markdown editions, and a self-hosted Marp presentation deck; ten chronological intellectual-lineage dossiers (from Free Software and OAIS digital preservation to Local-First computing and AI governance); the Sovereign Index of 39 reference tools across six disciplines with their storage substrates, extraction commands, and verification plans; and four-stage Escape Hatches migration runbooks for leaving cloud silos safely.
 

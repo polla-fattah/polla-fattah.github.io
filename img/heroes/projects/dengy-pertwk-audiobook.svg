@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1b2230"/>
+      <stop offset="0.55" stop-color="#232e40"/>
+      <stop offset="1" stop-color="#2b384d"/>
+    </linearGradient>
+    <radialGradient id="glowR" cx="0.78" cy="0.48" r="0.46">
+      <stop offset="0" stop-color="#c9973f" stop-opacity="0.16"/>
+      <stop offset="0.6" stop-color="#7aa2cc" stop-opacity="0.05"/>
+      <stop offset="1" stop-color="#c9973f" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowL" cx="0.16" cy="0.72" r="0.34">
+      <stop offset="0" stop-color="#7aa2cc" stop-opacity="0.10"/>
+      <stop offset="1" stop-color="#7aa2cc" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="fineGrid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#c9973f" stroke-opacity="0.035" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1600" height="900" fill="#222c3d"/>
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <rect width="1600" height="900" fill="url(#fineGrid)"/>
+  <rect width="1600" height="900" fill="url(#glowR)"/>
+  <rect width="1600" height="900" fill="url(#glowL)"/>
+  <g stroke="#c9973f" stroke-opacity="0.06" stroke-width="1.5" fill="none">
+    <line x1="-80" y1="880" x2="680" y2="-80"/>
+    <line x1="940" y1="960" x2="1680" y2="40"/>
+  </g>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    
+        <g transform="translate(80 510)" stroke="#c9973f" stroke-opacity="0.13" stroke-width="3">
+          <path d="M 40 160 Q 95 140 150 160 Q 205 140 260 160 L 260 235 Q 205 215 150 235 Q 95 215 40 235 Z"/>
+          <line x1="150" y1="160" x2="150" y2="235"/>
+          <path d="M 95 110 A 75 75 0 0 1 205 110" stroke-opacity="0.16"/>
+          <path d="M 70 88 A 105 105 0 0 1 230 88" stroke-opacity="0.10"/>
+        </g>
+  </g>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    
+        <g transform="translate(1060 150)">
+          <circle cx="220" cy="280" r="240" stroke="#c9973f" stroke-opacity="0.08" stroke-width="1.5" stroke-dasharray="6 10"/>
+          <circle cx="220" cy="280" r="185" stroke="#7aa2cc" stroke-opacity="0.11" stroke-width="1.5"/>
+          <!-- Headphones arch & earcups -->
+          <path d="M 95 275 A 125 125 0 0 1 345 275" stroke="#c9973f" stroke-opacity="0.28" stroke-width="9"/>
+          <path d="M 112 275 A 108 108 0 0 1 328 275" stroke="#c9973f" stroke-opacity="0.14" stroke-width="3"/>
+          <rect x="70" y="255" width="44" height="105" rx="20" stroke="#c9973f" stroke-opacity="0.30" stroke-width="6" fill="#c9973f" fill-opacity="0.05"/>
+          <rect x="326" y="255" width="44" height="105" rx="20" stroke="#c9973f" stroke-opacity="0.30" stroke-width="6" fill="#c9973f" fill-opacity="0.05"/>
+          <!-- Equalizer / voice waveform bars in center -->
+          <g stroke="#7aa2cc" stroke-opacity="0.30" stroke-width="6">
+            <line x1="152" y1="295" x2="152" y2="325"/>
+            <line x1="174" y1="270" x2="174" y2="350"/>
+            <line x1="196" y1="245" x2="196" y2="375"/>
+            <line x1="220" y1="225" x2="220" y2="395" stroke="#c9973f" stroke-opacity="0.34"/>
+            <line x1="244" y1="250" x2="244" y2="370"/>
+            <line x1="266" y1="275" x2="266" y2="345"/>
+            <line x1="288" y1="295" x2="288" y2="325"/>
+          </g>
+          <!-- Open book pages below -->
+          <path d="M 220 430 Q 155 405 85 425 L 85 520 Q 155 500 220 525 Q 285 500 355 520 L 355 425 Q 285 405 220 430 Z" stroke="#c9973f" stroke-opacity="0.24" stroke-width="4.5" fill="#c9973f" fill-opacity="0.03"/>
+          <line x1="220" y1="430" x2="220" y2="525" stroke="#c9973f" stroke-opacity="0.24" stroke-width="4"/>
+        </g>
+  </g>
+</svg>

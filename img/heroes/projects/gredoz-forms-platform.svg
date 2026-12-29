@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1b2230"/>
+      <stop offset="0.55" stop-color="#232e40"/>
+      <stop offset="1" stop-color="#2b384d"/>
+    </linearGradient>
+    <radialGradient id="glowR" cx="0.78" cy="0.48" r="0.46">
+      <stop offset="0" stop-color="#c9973f" stop-opacity="0.16"/>
+      <stop offset="0.6" stop-color="#7aa2cc" stop-opacity="0.05"/>
+      <stop offset="1" stop-color="#c9973f" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowL" cx="0.16" cy="0.72" r="0.34">
+      <stop offset="0" stop-color="#7aa2cc" stop-opacity="0.10"/>
+      <stop offset="1" stop-color="#7aa2cc" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="fineGrid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#c9973f" stroke-opacity="0.035" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1600" height="900" fill="#222c3d"/>
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <rect width="1600" height="900" fill="url(#fineGrid)"/>
+  <rect width="1600" height="900" fill="url(#glowR)"/>
+  <rect width="1600" height="900" fill="url(#glowL)"/>
+  <g stroke="#c9973f" stroke-opacity="0.06" stroke-width="1.5" fill="none">
+    <line x1="-80" y1="880" x2="680" y2="-80"/>
+    <line x1="940" y1="960" x2="1680" y2="40"/>
+  </g>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    
+        <g transform="translate(85 540)" stroke="#c9973f" stroke-opacity="0.13" stroke-width="3">
+          <rect x="20" y="20" width="170" height="210" rx="14"/>
+          <line x1="50" y1="70" x2="160" y2="70"/>
+          <line x1="50" y1="110" x2="160" y2="110"/>
+          <line x1="50" y1="150" x2="125" y2="150"/>
+        </g>
+  </g>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    
+        <g transform="translate(1050 135)">
+          <!-- Back layered sheets -->
+          <rect x="85" y="30" width="320" height="420" rx="18" stroke="#7aa2cc" stroke-opacity="0.15" stroke-width="3.5"/>
+          <rect x="52" y="62" width="320" height="420" rx="18" stroke="#7aa2cc" stroke-opacity="0.20" stroke-width="3.5"/>
+          <!-- Front form sheet -->
+          <rect x="20" y="95" width="320" height="430" rx="18" stroke="#c9973f" stroke-opacity="0.32" stroke-width="5" fill="#1b2230" fill-opacity="0.65"/>
+          <!-- Checkboxes + field lines -->
+          <rect x="58" y="155" width="34" height="34" rx="7" stroke="#c9973f" stroke-opacity="0.36" stroke-width="4"/>
+          <polyline points="66,172 74,180 86,164" stroke="#c9973f" stroke-opacity="0.45" stroke-width="4"/>
+          <line x1="114" y1="165" x2="292" y2="165" stroke="#c9973f" stroke-opacity="0.25" stroke-width="5"/>
+          <line x1="114" y1="183" x2="235" y2="183" stroke="#7aa2cc" stroke-opacity="0.18" stroke-width="4"/>
+
+          <rect x="58" y="235" width="34" height="34" rx="7" stroke="#c9973f" stroke-opacity="0.36" stroke-width="4"/>
+          <polyline points="66,252 74,260 86,244" stroke="#c9973f" stroke-opacity="0.45" stroke-width="4"/>
+          <line x1="114" y1="245" x2="280" y2="245" stroke="#c9973f" stroke-opacity="0.25" stroke-width="5"/>
+          <line x1="114" y1="263" x2="215" y2="263" stroke="#7aa2cc" stroke-opacity="0.18" stroke-width="4"/>
+
+          <rect x="58" y="315" width="244" height="72" rx="10" stroke="#7aa2cc" stroke-opacity="0.24" stroke-width="3.5"/>
+          <rect x="58" y="420" width="130" height="42" rx="10" stroke="#c9973f" stroke-opacity="0.34" stroke-width="4" fill="#c9973f" fill-opacity="0.08"/>
+          <!-- Security shield badge -->
+          <path d="M 355 370 L 415 392 L 415 448 C 415 488 388 515 355 530 C 322 515 295 488 295 448 L 295 392 Z" stroke="#c9973f" stroke-opacity="0.34" stroke-width="4.5" fill="#1b2230" fill-opacity="0.85"/>
+          <polyline points="335,448 350,463 378,433" stroke="#c9973f" stroke-opacity="0.42" stroke-width="4.5"/>
+        </g>
+  </g>
+</svg>

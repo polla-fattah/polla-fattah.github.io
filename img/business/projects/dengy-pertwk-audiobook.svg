@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 500" role="img" aria-label="DENGY PERTWK">
+  <defs>
+    <linearGradient id="winBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0f172a"/>
+      <stop offset="1" stop-color="#131d31"/>
+    </linearGradient>
+    <linearGradient id="goldFill" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#c9973f"/>
+      <stop offset="1" stop-color="#dfa94e"/>
+    </linearGradient>
+  </defs>
+  <!-- Outer App Window -->
+  <rect width="920" height="500" rx="14" fill="#11192c"/>
+  <rect width="920" height="500" rx="14" fill="url(#winBg)"/>
+  <!-- Top Window Chrome -->
+  <rect width="920" height="44" rx="14" fill="#182338"/>
+  <rect y="30" width="920" height="14" fill="#182338"/>
+  <line x1="0" y1="44" x2="920" y2="44" stroke="#26354d" stroke-width="1"/>
+  <circle cx="24" cy="22" r="5.5" fill="#475569"/>
+  <circle cx="42" cy="22" r="5.5" fill="#475569"/>
+  <circle cx="60" cy="22" r="5.5" fill="#475569"/>
+  <rect x="260" y="10" width="400" height="24" rx="6" fill="#0f172a" stroke="#26354d" stroke-width="1"/>
+  <text x="460" y="26" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#94a3b8">pertwk / audiobook-studio &amp; player</text>
+  <text x="896" y="26" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#c9973f">DENGY PERTWK</text>
+  
+        <!-- Left: Admin Catalog & Chapter List -->
+        <rect x="24" y="66" width="540" height="410" rx="10" fill="#162236" stroke="#26354d"/>
+        <text x="46" y="96" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="600" fill="#f1f5f9">Audiobook Catalog &amp; Chapter Queue</text>
+        <rect x="440" y="78" width="104" height="26" rx="6" fill="#c9973f" fill-opacity="0.16" stroke="#c9973f" stroke-opacity="0.5"/>
+        <text x="492" y="95" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#e5b869">142 Titles</text>
+        <line x1="24" y1="114" x2="564" y2="114" stroke="#26354d"/>
+
+        <!-- Book rows -->
+        <g transform="translate(44 132)">
+          <rect width="500" height="64" rx="8" fill="#1c2b44" stroke="#c9973f" stroke-opacity="0.55"/>
+          <rect x="12" y="10" width="42" height="44" rx="5" fill="#c9973f" fill-opacity="0.22" stroke="#c9973f"/>
+          <text x="33" y="37" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#e5b869">01</text>
+          <text x="68" y="28" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13.5" font-weight="600" fill="#f8fafc">Mem u Zin (Complete Narration)</text>
+          <text x="68" y="48" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#94a3b8">18 Chapters  ·  06h 42m  ·  MP3 + PDF Synced</text>
+          <rect x="414" y="20" width="70" height="24" rx="5" fill="#1e3a2f" stroke="#34d399" stroke-opacity="0.5"/>
+          <text x="449" y="36" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#6ee7b7">PUBLISHED</text>
+        </g>
+
+        <g transform="translate(44 208)">
+          <rect width="500" height="64" rx="8" fill="#121b2d" stroke="#243249"/>
+          <rect x="12" y="10" width="42" height="44" rx="5" fill="#1e293b" stroke="#334155"/>
+          <text x="33" y="37" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#94a3b8">02</text>
+          <text x="68" y="28" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13.5" font-weight="600" fill="#e2e8f0">Diwani Nali: Selected Readings</text>
+          <text x="68" y="48" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#94a3b8">12 Chapters  ·  04h 15m  ·  Audio Verified</text>
+          <rect x="414" y="20" width="70" height="24" rx="5" fill="#1e3a2f" stroke="#34d399" stroke-opacity="0.5"/>
+          <text x="449" y="36" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#6ee7b7">PUBLISHED</text>
+        </g>
+
+        <g transform="translate(44 284)">
+          <rect width="500" height="64" rx="8" fill="#121b2d" stroke="#243249"/>
+          <rect x="12" y="10" width="42" height="44" rx="5" fill="#1e293b" stroke="#334155"/>
+          <text x="33" y="37" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#94a3b8">03</text>
+          <text x="68" y="28" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13.5" font-weight="600" fill="#e2e8f0">Kurdish Folktales Archive Vol. II</text>
+          <text x="68" y="48" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#94a3b8">24 Chapters  ·  08h 10m  ·  Ingested from Channel</text>
+          <rect x="414" y="20" width="70" height="24" rx="5" fill="#2d2618" stroke="#c9973f" stroke-opacity="0.5"/>
+          <text x="449" y="36" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#e5b869">REVIEW</text>
+        </g>
+
+        <!-- Bottom ingestion bar -->
+        <rect x="44" y="368" width="500" height="88" rx="8" fill="#0f172a" stroke="#243249"/>
+        <text x="62" y="394" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#94a3b8">INGESTION PIPELINE STATUS</text>
+        <rect x="62" y="408" width="360" height="8" rx="4" fill="#1e293b"/>
+        <rect x="62" y="408" width="288" height="8" rx="4" fill="url(#goldFill)"/>
+        <text x="438" y="416" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#e5b869">80% Synced</text>
+        <text x="62" y="438" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#64748b">Cover boundary grouping + missing-title tracker active</text>
+
+        <!-- Right: Mobile App Player Frame -->
+        <rect x="592" y="62" width="304" height="416" rx="24" fill="#141e30" stroke="#334866" stroke-width="2"/>
+        <rect x="708" y="74" width="72" height="5" rx="2.5" fill="#334155"/>
+        <!-- Cover artwork card inside phone -->
+        <rect x="624" y="96" width="240" height="156" rx="12" fill="#1d2c45" stroke="#c9973f" stroke-opacity="0.45"/>
+        <circle cx="744" cy="174" r="44" fill="#c9973f" fill-opacity="0.14" stroke="#c9973f" stroke-width="2"/>
+        <polygon points="736,156 764,174 736,192" fill="#e5b869"/>
+        <text x="744" y="278" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14.5" font-weight="600" fill="#f8fafc">Chapter 04: Hawler</text>
+        <text x="744" y="298" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#94a3b8">Mem u Zin  ·  1.25x Speed</text>
+        <!-- Waveform bars -->
+        <g stroke="#60a5fa" stroke-width="3.5" stroke-linecap="round">
+          <line x1="636" y1="336" x2="636" y2="348" stroke="#c9973f"/>
+          <line x1="650" y1="326" x2="650" y2="358" stroke="#c9973f"/>
+          <line x1="664" y1="318" x2="664" y2="366" stroke="#c9973f"/>
+          <line x1="678" y1="328" x2="678" y2="356" stroke="#c9973f"/>
+          <line x1="692" y1="314" x2="692" y2="370" stroke="#c9973f"/>
+          <line x1="706" y1="322" x2="706" y2="362" stroke="#c9973f"/>
+          <line x1="720" y1="330" x2="720" y2="354" stroke="#c9973f"/>
+          <line x1="734" y1="320" x2="734" y2="364" stroke="#c9973f"/>
+          <line x1="748" y1="332" x2="748" y2="352" stroke="#475569"/>
+          <line x1="762" y1="324" x2="762" y2="360" stroke="#475569"/>
+          <line x1="776" y1="318" x2="776" y2="366" stroke="#475569"/>
+          <line x1="790" y1="328" x2="790" y2="356" stroke="#475569"/>
+          <line x1="804" y1="334" x2="804" y2="350" stroke="#475569"/>
+          <line x1="818" y1="324" x2="818" y2="360" stroke="#475569"/>
+          <line x1="832" y1="330" x2="832" y2="354" stroke="#475569"/>
+          <line x1="846" y1="336" x2="846" y2="348" stroke="#475569"/>
+        </g>
+        <text x="628" y="388" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#94a3b8">14:22</text>
+        <text x="860" y="388" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#94a3b8">28:05</text>
+        <!-- Player buttons -->
+        <circle cx="744" cy="428" r="24" fill="#c9973f"/>
+        <rect x="737" y="418" width="5" height="20" rx="1.5" fill="#0f172a"/>
+        <rect x="746" y="418" width="5" height="20" rx="1.5" fill="#0f172a"/>
+        <circle cx="688" cy="428" r="15" fill="#1e293b"/>
+        <circle cx="800" cy="428" r="15" fill="#1e293b"/>
+        
+</svg>

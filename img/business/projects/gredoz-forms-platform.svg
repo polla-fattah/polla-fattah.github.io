@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 500" role="img" aria-label="SECURE FORMS">
+  <defs>
+    <linearGradient id="winBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0f172a"/>
+      <stop offset="1" stop-color="#131d31"/>
+    </linearGradient>
+    <linearGradient id="goldFill" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#c9973f"/>
+      <stop offset="1" stop-color="#dfa94e"/>
+    </linearGradient>
+  </defs>
+  <!-- Outer App Window -->
+  <rect width="920" height="500" rx="14" fill="#11192c"/>
+  <rect width="920" height="500" rx="14" fill="url(#winBg)"/>
+  <!-- Top Window Chrome -->
+  <rect width="920" height="44" rx="14" fill="#182338"/>
+  <rect y="30" width="920" height="14" fill="#182338"/>
+  <line x1="0" y1="44" x2="920" y2="44" stroke="#26354d" stroke-width="1"/>
+  <circle cx="24" cy="22" r="5.5" fill="#475569"/>
+  <circle cx="42" cy="22" r="5.5" fill="#475569"/>
+  <circle cx="60" cy="22" r="5.5" fill="#475569"/>
+  <rect x="260" y="10" width="400" height="24" rx="6" fill="#0f172a" stroke="#26354d" stroke-width="1"/>
+  <text x="460" y="26" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#94a3b8">forms / builder &amp; section-inbox</text>
+  <text x="896" y="26" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#c9973f">SECURE FORMS</text>
+  
+        <!-- Left Sidebar: Sections & Controls -->
+        <rect x="24" y="64" width="220" height="412" rx="10" fill="#162236" stroke="#26354d"/>
+        <text x="42" y="92" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#94a3b8">FORM CONTROLS</text>
+        <g transform="translate(38 108)" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12.5" fill="#e2e8f0">
+          <rect width="192" height="36" rx="6" fill="#1d2c45" stroke="#c9973f" stroke-opacity="0.5"/>
+          <text x="14" y="23" fill="#f8fafc">+ Short Text Field</text>
+          <g transform="translate(0 46)"><rect width="192" height="36" rx="6" fill="#121b2d" stroke="#243249"/><text x="14" y="23">+ Dual Calendar Date</text></g>
+          <g transform="translate(0 92)"><rect width="192" height="36" rx="6" fill="#121b2d" stroke="#243249"/><text x="14" y="23">+ Multiple Choice</text></g>
+          <g transform="translate(0 138)"><rect width="192" height="36" rx="6" fill="#121b2d" stroke="#243249"/><text x="14" y="23">+ File Attachment</text></g>
+        </g>
+        <line x1="38" y1="308" x2="230" y2="308" stroke="#26354d"/>
+        <text x="42" y="332" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#94a3b8">ACCESS POLICY</text>
+        <text x="42" y="356" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#6ee7b7">● 2FA Enabled</text>
+        <text x="42" y="378" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#e5b869">● Working-Hours Lock</text>
+        <text x="42" y="400" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#60a5fa">● KU / EN / AR UI</text>
+
+        <!-- Center/Right: Live Standing Form Canvas -->
+        <rect x="260" y="64" width="636" height="412" rx="10" fill="#162236" stroke="#26354d"/>
+        <text x="288" y="98" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="16" font-weight="700" fill="#f8fafc">Monthly Section Activity Report</text>
+        <rect x="738" y="78" width="134" height="26" rx="6" fill="#1e3a2f" stroke="#34d399" stroke-opacity="0.5"/>
+        <text x="805" y="95" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#6ee7b7">STANDING FORM</text>
+        <line x1="260" y1="116" x2="896" y2="116" stroke="#26354d"/>
+
+        <g transform="translate(288 136)">
+          <text x="0" y="16" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#94a3b8">01. ORGANIZATIONAL UNIT *</text>
+          <rect x="0" y="26" width="580" height="40" rx="7" fill="#0f172a" stroke="#334866"/>
+          <text x="16" y="51" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" fill="#e2e8f0">Section 04: Operations &amp; Records</text>
+
+          <text x="0" y="96" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#94a3b8">02. REPORTING DATE (GREGORIAN / KURDISH) *</text>
+          <rect x="0" y="106" width="278" height="40" rx="7" fill="#0f172a" stroke="#334866"/>
+          <text x="16" y="131" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" fill="#e5b869">2026-10-01</text>
+          <rect x="302" y="106" width="278" height="40" rx="7" fill="#0f172a" stroke="#334866"/>
+          <text x="318" y="131" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" fill="#94a3b8">2726 Kurdish Calendar</text>
+
+          <text x="0" y="176" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#94a3b8">03. SUMMARY &amp; STRUCTURED SUBMISSION *</text>
+          <rect x="0" y="186" width="580" height="74" rx="7" fill="#0f172a" stroke="#c9973f" stroke-opacity="0.6"/>
+          <text x="16" y="214" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12.5" fill="#cbd5e1">Completed 42 verified cases with encrypted attachments stored locally.</text>
+
+          <rect x="0" y="280" width="164" height="38" rx="7" fill="#c9973f"/>
+          <text x="82" y="304" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#0f172a">SUBMIT RECORD</text>
+        </g>
+        
+</svg>

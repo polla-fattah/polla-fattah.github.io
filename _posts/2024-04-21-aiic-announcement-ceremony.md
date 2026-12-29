@@ -45,7 +45,7 @@ The event drew significant media attention, with local news outlets and academic
 
 ## Why This Day Matters
 
-The AIIC launch was more than just an academic ceremony—it was a statement of intent. By creating a dedicated hub for AI research and innovation, UKH is taking a leadership role in preparing Kurdistan for the Fourth Industrial Revolution. The center will not only drive technological development but also serve as a bridge between local challenges and global solutions, ensuring that AI benefits are felt across every sector of society.
+The AIIC launch was more than just an academic ceremony - it was a statement of intent. By creating a dedicated hub for AI research and innovation, UKH is taking a leadership role in preparing Kurdistan for the Fourth Industrial Revolution. The center will not only drive technological development but also serve as a bridge between local challenges and global solutions, ensuring that AI benefits are felt across every sector of society.
 
 ## Looking Forward
 
@@ -53,6 +53,6 @@ With the AIIC now officially established, the center is positioned to become a c
 
 For more information about the Artificial Intelligence and Innovation Center, visit the [official AIIC website](https://www.ukh.edu.krd/centres/artificial-intelligence-and-innovation-centre-aiic/).
 
-**In reflection**, the symposium was a defining moment for UKH and the Kurdistan Region—a day when vision, expertise, and collaboration converged under the spotlight of media attention. With the AIIC now officially on the map, the stage is set for a future where Kurdistan is not just adopting technology, but actively shaping it.
+**In reflection**, the symposium was a defining moment for UKH and the Kurdistan Region - a day when vision, expertise, and collaboration converged under the spotlight of media attention. With the AIIC now officially on the map, the stage is set for a future where Kurdistan is not just adopting technology, but actively shaping it.
 
 *This milestone represents the beginning of a new chapter in Kurdistan's technological journey, where academic excellence meets practical innovation to address real-world challenges.*

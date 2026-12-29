@@ -21,7 +21,7 @@ The partnership documentation and detailed project specifications were formalize
 
 ## Comprehensive Kurdish Language Technology Vision
 
-Our collaboration represents more than just an academic partnership—it constitutes a fundamental commitment to ensuring that the Kurdish language thrives in the age of artificial intelligence. The strategic meetings have resulted in a comprehensive project portfolio that addresses the most critical needs in Kurdish language technology, establishing a framework for sustainable technological advancement.
+Our collaboration represents more than just an academic partnership - it constitutes a fundamental commitment to ensuring that the Kurdish language thrives in the age of artificial intelligence. The strategic meetings have resulted in a comprehensive project portfolio that addresses the most critical needs in Kurdish language technology, establishing a framework for sustainable technological advancement.
 
 {% include image.html url="/img/posts/2024-12-01-ukh-kurdish-academy/meetingphotos (2).jpg" description="Detailed discussion on Kurdish language technology challenges and opportunities" %}
 

@@ -1,0 +1,30 @@
+{% assign post = include.post %}
+{% assign post_bg = post.background | default: '/img/heroes/posts.svg' %}
+<article class="post-row">
+  <a class="post-row__link" href="{{ post.url | relative_url }}">
+    <div class="post-row__thumb">
+      <img src="{{ post_bg | relative_url }}"
+           alt="{{ post.title | escape }}"
+           loading="lazy"
+           {% if post.background_position %}style="object-position: {{ post.background_position }};"{% endif %}>
+    </div>
+    <div class="post-row__body">
+      <div class="post-row__meta">
+        <span>{{ post.date | date: '%b %d, %Y' }}</span>
+        <span>&middot;</span>
+        <span>{% include read_time.html content=post.content %}</span>
+        {% if post.categories and post.categories.size > 0 %}
+        <span>&middot;</span>
+        <span class="post-row__cat">{{ post.categories.first }}</span>
+        {% endif %}
+      </div>
+      <h3 class="post-row__title">{{ post.title }}</h3>
+      {% if post.subtitle and post.subtitle != "" %}
+      <p class="post-row__sub">{{ post.subtitle }}</p>
+      {% elsif post.excerpt %}
+      <p class="post-row__sub">{{ post.excerpt | strip_html | truncatewords: 24 }}</p>
+      {% endif %}
+      <span class="post-row__more">Read article <span aria-hidden="true">&rarr;</span></span>
+    </div>
+  </a>
+</article>

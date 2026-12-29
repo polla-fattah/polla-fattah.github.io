@@ -1,14 +1,14 @@
 ---
 layout: education
-title: "MSc: Information Technology "
-establishment: "Electrical Engineering Dept"
+title: "MSc: Information Technology"
+establishment: "Electrical Engineering Dept."
 rank: "MSc"
 final_work_label: "Thesis"
 final_work: "Design and Implementation of a Proposed Technique for Association Rule Mining"
 permalink: "educations/MSc-Information-Technology"
 awarding_body: "Salahaddin University-Erbil"
 date: 2008-07-15
-start_date: 2000-10-01
+start_date: 2007-10-01
 end_date: 2008-07-15
 
 background: "/img/academy/educations/it.jpg"
@@ -46,7 +46,7 @@ You can find the MS OfficeWord version of my Thesis in the [GitHub repository](h
 
 ## Transcript
 
-The transcript of my MSc is available [here]("/img/academy/educations/msc-transcript.jpg"){:target="Transcript"}.
+The transcript of my MSc is available [here](/img/academy/educations/msc-transcript.jpg){:target="Transcript"}.
 
 ## References
 
@@ -59,7 +59,7 @@ I have worked under the supervision of [Dr Ibrahim Hamarash](https://www.researc
     <ul>
       <li style="list-style: none;">
           <i class="fas fa-map-marker"></i>
-          <span class="address-label">Electrical&nbsp;Engineerign</span>
+          <span class="address-label">Electrical&nbsp;Engineering</span>
       </li>
       <li style="list-style: none;">
           <i class="fas fa-university"></i>
@@ -71,7 +71,7 @@ I have worked under the supervision of [Dr Ibrahim Hamarash](https://www.researc
       </li>
       <li style="list-style: none;">
           <i class="fas fa-road"></i>
-          <span class="address-label">Kurkuk&nbsp;Road</span>
+          <span class="address-label">Kirkuk&nbsp;Road</span>
       </li>
       <li style="list-style: none;">
           <i class="fas fa-city"></i>

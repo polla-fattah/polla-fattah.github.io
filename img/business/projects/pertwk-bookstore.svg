@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 500" role="img" aria-label="PERTWK STORE">
+  <defs>
+    <linearGradient id="winBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0f172a"/>
+      <stop offset="1" stop-color="#131d31"/>
+    </linearGradient>
+    <linearGradient id="goldFill" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#c9973f"/>
+      <stop offset="1" stop-color="#dfa94e"/>
+    </linearGradient>
+  </defs>
+  <!-- Outer App Window -->
+  <rect width="920" height="500" rx="14" fill="#11192c"/>
+  <rect width="920" height="500" rx="14" fill="url(#winBg)"/>
+  <!-- Top Window Chrome -->
+  <rect width="920" height="44" rx="14" fill="#182338"/>
+  <rect y="30" width="920" height="14" fill="#182338"/>
+  <line x1="0" y1="44" x2="920" y2="44" stroke="#26354d" stroke-width="1"/>
+  <circle cx="24" cy="22" r="5.5" fill="#475569"/>
+  <circle cx="42" cy="22" r="5.5" fill="#475569"/>
+  <circle cx="60" cy="22" r="5.5" fill="#475569"/>
+  <rect x="260" y="10" width="400" height="24" rx="6" fill="#0f172a" stroke="#26354d" stroke-width="1"/>
+  <text x="460" y="26" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#94a3b8">pertwk / catalog &amp; eaglepost-dispatch</text>
+  <text x="896" y="26" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#c9973f">PERTWK STORE</text>
+  
+        <!-- Left: Book Storefront Grid -->
+        <rect x="24" y="64" width="560" height="412" rx="10" fill="#162236" stroke="#26354d"/>
+        <text x="46" y="96" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="600" fill="#f1f5f9">Print Catalog &amp; Curated Collections</text>
+        <rect x="430" y="76" width="134" height="26" rx="6" fill="#0f172a" stroke="#26354d"/>
+        <text x="497" y="93" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#94a3b8">Filament v3 Admin</text>
+
+        <!-- 3 Book Cards -->
+        <g transform="translate(44 120)">
+          <rect width="160" height="232" rx="8" fill="#121b2d" stroke="#26354d"/>
+          <rect x="16" y="16" width="128" height="134" rx="5" fill="#1f2e47" stroke="#c9973f" stroke-opacity="0.45"/>
+          <line x1="34" y1="54" x2="126" y2="54" stroke="#e5b869" stroke-width="3"/>
+          <line x1="34" y1="72" x2="104" y2="72" stroke="#94a3b8" stroke-width="2"/>
+          <text x="16" y="174" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12.5" font-weight="600" fill="#f1f5f9">Kurdish History</text>
+          <text x="16" y="194" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#e5b869">12,000 IQD</text>
+          <text x="16" y="214" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#6ee7b7">● In Stock (24)</text>
+        </g>
+        <g transform="translate(224 120)">
+          <rect width="160" height="232" rx="8" fill="#121b2d" stroke="#c9973f" stroke-opacity="0.6"/>
+          <rect x="16" y="16" width="128" height="134" rx="5" fill="#243552" stroke="#60a5fa" stroke-opacity="0.45"/>
+          <line x1="34" y1="54" x2="126" y2="54" stroke="#60a5fa" stroke-width="3"/>
+          <line x1="34" y1="72" x2="112" y2="72" stroke="#94a3b8" stroke-width="2"/>
+          <text x="16" y="174" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12.5" font-weight="600" fill="#f1f5f9">Classical Poetry</text>
+          <text x="16" y="194" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#e5b869">15,000 IQD</text>
+          <text x="16" y="214" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#6ee7b7">● In Stock (18)</text>
+        </g>
+        <g transform="translate(404 120)">
+          <rect width="160" height="232" rx="8" fill="#121b2d" stroke="#26354d"/>
+          <rect x="16" y="16" width="128" height="134" rx="5" fill="#1f2e47" stroke="#34d399" stroke-opacity="0.45"/>
+          <line x1="34" y1="54" x2="126" y2="54" stroke="#6ee7b7" stroke-width="3"/>
+          <line x1="34" y1="72" x2="96" y2="72" stroke="#94a3b8" stroke-width="2"/>
+          <text x="16" y="174" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12.5" font-weight="600" fill="#f1f5f9">Modern Novels</text>
+          <text x="16" y="194" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#e5b869">10,000 IQD</text>
+          <text x="16" y="214" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#6ee7b7">● In Stock (31)</text>
+        </g>
+
+        <rect x="44" y="370" width="520" height="86" rx="8" fill="#0f172a" stroke="#243249"/>
+        <text x="64" y="398" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#94a3b8">READER ENGAGEMENT &amp; STORE MODELS</text>
+        <text x="64" y="424" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12.5" fill="#cbd5e1">Quotes · Literary Awards · Coupons · Reader Achievements · Inventory Logs</text>
+
+        <!-- Right: EaglePost Courier Dispatch Panel -->
+        <rect x="600" y="64" width="296" height="412" rx="10" fill="#162236" stroke="#26354d"/>
+        <text x="622" y="96" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14.5" font-weight="600" fill="#f1f5f9">EaglePost Delivery Sync</text>
+        <line x1="600" y1="112" x2="896" y2="112" stroke="#26354d"/>
+
+        <g transform="translate(620 130)" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
+          <rect width="256" height="84" rx="8" fill="#1c2b44" stroke="#c9973f" stroke-opacity="0.55"/>
+          <text x="14" y="24" font-size="11" fill="#e5b869">ORDER #PTK-2084</text>
+          <text x="14" y="46" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="600" fill="#f8fafc">Erbil -> Sulaymaniyah</text>
+          <text x="14" y="68" font-size="10.5" fill="#6ee7b7">● Webhook: Out for Delivery</text>
+
+          <g transform="translate(0 100)">
+            <rect width="256" height="84" rx="8" fill="#121b2d" stroke="#243249"/>
+            <text x="14" y="24" font-size="11" fill="#60a5fa">ORDER #PTK-2083</text>
+            <text x="14" y="46" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="600" fill="#e2e8f0">Erbil -> Duhok</text>
+            <text x="14" y="68" font-size="10.5" fill="#94a3b8">● Pickup Scheduled (API)</text>
+          </g>
+
+          <g transform="translate(0 200)">
+            <rect width="256" height="84" rx="8" fill="#121b2d" stroke="#243249"/>
+            <text x="14" y="24" font-size="11" fill="#94a3b8">ORDER #PTK-2082</text>
+            <text x="14" y="46" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="600" fill="#e2e8f0">Erbil Local Dispatch</text>
+            <text x="14" y="68" font-size="10.5" fill="#6ee7b7">✓ Delivered &amp; Settled</text>
+          </g>
+        </g>
+        
+</svg>

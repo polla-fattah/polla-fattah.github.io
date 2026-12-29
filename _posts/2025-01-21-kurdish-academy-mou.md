@@ -19,7 +19,7 @@ This partnership represents the culmination of a vision that began during my PhD
 
 {% include image.html url="/img/posts/2025-01-21-kurdish-academy-mou/mou-signing-ceremony.jpg" description="Historic MOU signing ceremony between UKH-AIIC and Kurdish Academy" %}
 
-The MOU was formally signed by Professor Dr. Keith Sharp, President of the University of Kurdistan Hewlêr, and Mr. Hama Saeed Hassan, President of the Kurdish Academy. This partnership represents more than just an institutional agreement—it symbolizes the convergence of cutting-edge technology with deep cultural heritage, creating unprecedented opportunities for Kurdish language advancement.
+The MOU was formally signed by Professor Dr. Keith Sharp, President of the University of Kurdistan Hewlêr, and Mr. Hama Saeed Hassan, President of the Kurdish Academy. This partnership represents more than just an institutional agreement - it symbolizes the convergence of cutting-edge technology with deep cultural heritage, creating unprecedented opportunities for Kurdish language advancement.
 
 {% include image.html url="/img/posts/2025-01-21-kurdish-academy-mou/partnership-handshake.jpg" description="Partnership handshake between the two institutional leaders" %}
 
@@ -130,7 +130,7 @@ This partnership is designed for long-term impact and continuous growth:
 
 ## A New Chapter in Kurdish Language History
 
-The signing of this MOU represents more than just an institutional partnership—it marks the beginning of a new chapter in Kurdish language history. By combining the Kurdish Academy's deep cultural knowledge with UKH-AIIC's technological innovation, we are creating unprecedented opportunities for:
+The signing of this MOU represents more than just an institutional partnership - it marks the beginning of a new chapter in Kurdish language history. By combining the Kurdish Academy's deep cultural knowledge with UKH-AIIC's technological innovation, we are creating unprecedented opportunities for:
 
 - **Cultural Preservation**: Ensuring Kurdish language and traditions are preserved for future generations
 - **Educational Innovation**: Revolutionizing how Kurdish language is taught and learned
@@ -150,8 +150,8 @@ While this partnership provides the institutional framework, its success depends
 
 The MOU between UKH-AIIC and the Kurdish Academy represents a historic convergence of tradition and innovation. By leveraging advanced AI technologies while respecting and preserving Kurdish cultural heritage, this partnership promises to create lasting benefits for Kurdish communities worldwide.
 
-As we embark on this exciting journey, we are not just developing technology—we are building bridges between past and future, between culture and innovation, between local heritage and global connectivity. The Kurdish language, with its rich history and vibrant present, now has the technological foundation it needs to thrive in the digital age.
+As we embark on this exciting journey, we are not just developing technology - we are building bridges between past and future, between culture and innovation, between local heritage and global connectivity. The Kurdish language, with its rich history and vibrant present, now has the technological foundation it needs to thrive in the digital age.
 
 {% include image.html url="/img/posts/2025-01-21-kurdish-academy-mou/partnership-overview.jpg" description="Professor Dr. Keith Sharp and Mr. Hama Saeed Hassan at the partnership ceremony" %}
 
-*Together, UKH-AIIC and the Kurdish Academy are writing the next chapter in the story of Kurdish language preservation and innovation—a chapter that honors the past while embracing the future.*
+*Together, UKH-AIIC and the Kurdish Academy are writing the next chapter in the story of Kurdish language preservation and innovation - a chapter that honors the past while embracing the future.*

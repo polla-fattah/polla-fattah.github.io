@@ -1,145 +1,118 @@
 ---
 layout: default
-title: Contact Me
+title: Contact
 permalink: /contacts/
 ---
 
 <!-- Hero Section -->
-<div class="hero has-art" style="--hero-image: url('/img/heroes/contact.svg')">
-  <div class="hero-content">
-    <h1>Get In Touch</h1>
-    <p class="hero-subtitle">Let's connect and discuss opportunities, collaborations, or just have a conversation about technology and innovation.</p>
+<section class="hero has-art" style="--hero-image: url('/img/heroes/contact.svg')">
+  <div class="container">
+    <div class="hero-content">
+      <h1>Get In Touch</h1>
+      <p class="hero-subtitle">Academic collaboration, research supervision, software architecture, or general inquiries.</p>
+    </div>
   </div>
-</div>
+</section>
 
 <!-- Content Section -->
-<div class="content-section content-section--alt">
-  <div class="container">
-    <!-- Contact Methods -->
-    <div class="section-header">
-      <h2>Contact Information</h2>
-      <p>Choose your preferred way to reach out</p>
+<section class="content-section content-section--alt">
+  <div class="container contact-page-wrap">
+
+    <!-- Direct Contact -->
+    <div class="dir-header-row">
+      <h2 class="section-title">Direct Contact</h2>
+      <span class="dir-count">Erbil, Kurdistan Region</span>
     </div>
 
-    <div class="contact-grid">
-      <!-- Email Card -->
-      <div class="contact-card">
-        <div class="contact-icon">
-          <i class="fas fa-envelope"></i>
-        </div>
-        <div class="contact-title">Email</div>
-        <div class="contact-item">
-          <a href="mailto:polla.fattah@gmail.com">polla.fattah@gmail.com</a>
-        </div>
-        <div class="contact-item">
-          <a href="mailto:polla.fattah@su.edu.krd">polla.fattah@su.edu.krd</a>
-        </div>
-        <div class="contact-item">
-          <a href="mailto:polla.fattah@inforr.co.uk">polla.fattah@inforr.co.uk</a>
-        </div>
+    <div class="contact-flat-grid">
+      <div class="contact-flat-card">
+        <div class="contact-flat-card__label"><i class="fas fa-envelope"></i> Email</div>
+        <ul class="contact-flat-list">
+          <li><a href="mailto:polla.fattah@gmail.com">polla.fattah@gmail.com</a> <span class="contact-tag">Personal</span></li>
+          <li><a href="mailto:polla.fattah@su.edu.krd">polla.fattah@su.edu.krd</a> <span class="contact-tag">SUE</span></li>
+          <li><a href="mailto:polla.fattah@inforr.co.uk">polla.fattah@inforr.co.uk</a> <span class="contact-tag">Business</span></li>
+        </ul>
       </div>
 
-      <!-- Phone Card -->
-      <div class="contact-card">
-        <div class="contact-icon">
-          <i class="fas fa-phone"></i>
-        </div>
-        <div class="contact-title">Phone</div>
-        <div class="contact-item">
-          <a href="tel:+9647504463050">+964 750 446 3050</a>
-        </div>
-        <div class="contact-item">
-          <span>Available for calls and WhatsApp</span>
-        </div>
-      </div>
-
-      <!-- Location Card -->
-      <div class="contact-card">
-        <div class="contact-icon">
-          <i class="fas fa-map-marker-alt"></i>
-        </div>
-        <div class="contact-title">Location</div>
-        <div class="contact-item">
-          <span>Salahaddin University-Erbil</span>
-        </div>
-        <div class="contact-item">
-          <span>Software Engineering Department</span>
-        </div>
-        <div class="contact-item">
-          <span>Erbil, Iraq</span>
-        </div>
+      <div class="contact-flat-card">
+        <div class="contact-flat-card__label"><i class="fas fa-phone"></i> Phone &amp; WhatsApp</div>
+        <ul class="contact-flat-list">
+          <li><a href="tel:+9647504463050">+964 750 446 3050</a></li>
+          <li class="contact-note">Available for direct calls and WhatsApp messages during working hours (UTC+3).</li>
+        </ul>
       </div>
     </div>
 
-    <!-- Social Media -->
-    <div class="section-header">
-      <h2>Connect With Me</h2>
-      <p>Follow me on social media and professional networks</p>
+    <!-- Profiles & Networks -->
+    <div class="dir-header-row contact-section-gap">
+      <h2 class="section-title">Profiles &amp; Networks</h2>
     </div>
 
-    <div class="social-grid">
-      <a class="social-btn" href="https://www.facebook.com/{{ site.facebook_username }}" target="_blank">
-        <i class="fab fa-facebook-f"></i>
+    <div class="contact-social-row">
+      <a class="contact-social-link" href="https://scholar.google.com/citations?user=z1VwmhsAAAAJ&amp;hl=en" target="_blank" rel="noopener">
+        <i class="fas fa-graduation-cap"></i> Google Scholar
       </a>
-      <a class="social-btn" href="https://www.researchgate.net/profile/{{ site.researchgate_username }}" target="_blank">
-        <i class="fab fa-researchgate"></i>
+      {% if site.researchgate_username %}
+      <a class="contact-social-link" href="https://www.researchgate.net/profile/{{ site.researchgate_username }}" target="_blank" rel="noopener">
+        <i class="fab fa-researchgate"></i> ResearchGate
       </a>
-      <a class="social-btn" href="https://github.com/{{ site.github_username }}" target="_blank">
-        <i class="fab fa-github"></i>
+      {% endif %}
+      {% if site.github_username %}
+      <a class="contact-social-link" href="https://github.com/{{ site.github_username }}" target="_blank" rel="noopener">
+        <i class="fab fa-github"></i> GitHub
       </a>
-      <a class="social-btn" href="https://twitter.com/{{ site.twitter_username }}" target="_blank">
-        <i class="fab fa-twitter"></i>
+      {% endif %}
+      {% if site.linkedin_username %}
+      <a class="contact-social-link" href="https://www.linkedin.com/in/{{ site.linkedin_username }}" target="_blank" rel="noopener">
+        <i class="fab fa-linkedin"></i> LinkedIn
       </a>
-      <a class="social-btn" href="https://www.linkedin.com/in/{{ site.linkedin_username }}" target="_blank">
-        <i class="fab fa-linkedin"></i>
+      {% endif %}
+      {% if site.twitter_username %}
+      <a class="contact-social-link" href="https://twitter.com/{{ site.twitter_username }}" target="_blank" rel="noopener">
+        <i class="fab fa-twitter"></i> Twitter / X
       </a>
-      <a class="social-btn" href="https://scholar.google.com/citations?user=z1VwmhsAAAAJ&hl=en" target="_blank">
-        <i class="fab fa-google"></i>
+      {% endif %}
+      {% if site.facebook_username %}
+      <a class="contact-social-link" href="https://www.facebook.com/{{ site.facebook_username }}" target="_blank" rel="noopener">
+        <i class="fab fa-facebook-f"></i> Facebook
       </a>
+      {% endif %}
     </div>
 
-    <!-- Address & Map -->
-    <div class="map-section">
-      <div class="section-header">
-        <h2>Visit My Office</h2>
-        <p>Find me at Salahaddin University-Erbil</p>
+    <!-- Offices & Map -->
+    <div class="dir-header-row contact-section-gap">
+      <h2 class="section-title">Academic Offices</h2>
+      <span class="dir-count">2 locations</span>
+    </div>
+
+    <div class="contact-flat-grid">
+      <div class="contact-flat-card contact-office--sue">
+        <div class="contact-flat-card__label"><i class="fas fa-university"></i> Primary Office &middot; SUE</div>
+        <h3 class="contact-office-title">Salahaddin University-Erbil</h3>
+        <p class="contact-office-addr">
+          Department of Software and Informatics Engineering<br>
+          College of Engineering, Kirkuk Road<br>
+          Engineering College Campus, Erbil, Kurdistan Region, Iraq
+        </p>
       </div>
 
-      <div class="address-grid">
-        <div>
-          <ul class="address-info">
-            <li>
-              <i class="fas fa-building"></i>
-              <span>Software Engineering Department</span>
-            </li>
-            <li>
-              <i class="fas fa-university"></i>
-              <span>Engineering College</span>
-            </li>
-            <li>
-              <i class="fas fa-university"></i>
-              <span>Salahaddin University-Erbil</span>
-            </li>
-            <li>
-              <i class="fas fa-road"></i>
-              <span>Kirkuk Road</span>
-            </li>
-            <li>
-              <i class="fas fa-city"></i>
-              <span>Erbil, Kurdistan Region</span>
-            </li>
-            <li>
-              <i class="fas fa-map"></i>
-              <span>Iraq</span>
-            </li>
-          </ul>
-        </div>
-
-        <div class="map-container">
-          <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3221.9515932666627!2d44.02126981512501!3d36.14339188008909!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x40073b4b050d6863%3A0xaf1bbf2f201d2aea!2sSoftware%20and%20Informatics%20Engineering!5e0!3m2!1sen!2siq!4v1641087102194!5m2!1sen!2siq&amp;output=embed" title="Office location map"></iframe>
-        </div>
+      <div class="contact-flat-card contact-office--ukh">
+        <div class="contact-flat-card__label"><i class="fas fa-flask"></i> Research Centre &middot; UKH</div>
+        <h3 class="contact-office-title">University of Kurdistan Hewl&ecirc;r</h3>
+        <p class="contact-office-addr">
+          Artificial Intelligence and Innovation Centre (AIIC)<br>
+          30m Avenue, Opposite the Main Reception Area<br>
+          Erbil, Kurdistan Region, Iraq
+        </p>
       </div>
+    </div>
+
+    <div class="contact-map-frame">
+      <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3221.9515932666627!2d44.02126981512501!3d36.14339188008909!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x40073b4b050d6863%3A0xaf1bbf2f201d2aea!2sSoftware%20and%20Informatics%20Engineering!5e0!3m2!1sen!2siq!4v1641087102194!5m2!1sen!2siq&amp;output=embed"
+        title="Salahaddin University-Erbil Engineering College map"
+        loading="lazy"></iframe>
     </div>
 
   </div>
-</div>
+</section>

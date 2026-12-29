@@ -25,7 +25,7 @@
   },
   {
     "label": "Database Systems",
-    "explanation": "Designing and tuning relational and embedded databases—including PostgreSQL, MySQL, Oracle, SQLite, and IndexedDB—for production systems."
+    "explanation": "Designing and tuning relational and embedded databases - including PostgreSQL, MySQL, Oracle, SQLite, and IndexedDB - for production systems."
   },
   {
     "label": "Software Design",
@@ -34,13 +34,5 @@
   {
     "label": "Team Leadership & Project Management",
     "explanation": "Leading software development teams (including SmartGate / InfoRR) and delivering enterprise systems using Agile methodologies."
-  },
-  {
-    "label": "DevOps & Self-Hosted Infrastructure",
-    "explanation": "Administering Linux servers, Docker Compose deployments, GitHub Actions CI workflows, and self-hosted team/research tooling."
-  },
-  {
-    "label": "Sovereign & Offline-First Software",
-    "explanation": "Designing local-first, human-controlled software frameworks and tools (such as ToDoz and Sovereign Personal Software) with verifiable cloud exit."
   }
 ]

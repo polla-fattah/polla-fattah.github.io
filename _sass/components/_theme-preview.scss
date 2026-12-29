@@ -2774,3 +2774,539 @@ html[data-theme="midnight"] .cv-page {
     max-width: 100% !important;
   }
 }
+
+// --------------------------------------------------------------------------
+// 23. Entry Content Responsive Figures & Project Visual Framing
+// Ensures inline SVGs/screenshots never overflow the 800px reading column.
+// --------------------------------------------------------------------------
+
+.entry-content {
+  img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    margin: 26px auto;
+    border-radius: 10px;
+  }
+
+  img[src$=".svg"] {
+    width: 100%;
+    border: 1px solid var(--t-border, #d1dae6);
+    box-shadow: 0 8px 24px rgba(15, 23, 42, 0.08);
+  }
+}
+
+html[data-theme="midnight"] .entry-content img[src$=".svg"] {
+  border-color: rgba(148, 163, 184, 0.22);
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.32);
+}
+
+// Clean flat address card at the bottom of education detail pages
+.entry-content .address,
+.entry-content .address-card {
+  margin: 14px 0 28px;
+
+  a {
+    display: block;
+    padding: 16px 20px;
+    background: var(--t-card, #ffffff);
+    border: 1px solid var(--t-border, #d1dae6);
+    border-radius: 8px;
+    text-decoration: none !important;
+    transition: border-color 0.18s ease;
+
+    &:hover {
+      border-color: rgba(201, 151, 63, 0.55);
+    }
+  }
+
+  ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 20px;
+    margin: 0 !important;
+    padding: 0 !important;
+    list-style: none !important;
+  }
+
+  li {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    margin: 0 !important;
+    font-size: 0.88rem;
+    color: var(--t-text-soft, #334155);
+    list-style: none !important;
+
+    i,
+    svg {
+      font-size: 0.8rem;
+      color: var(--t-accent-text, #946a1f);
+    }
+  }
+}
+
+html[data-theme="midnight"] {
+  .entry-content .address,
+  .entry-content .address-card {
+    li {
+      color: #cbd5e1;
+
+      i,
+      svg {
+        color: #e5b869;
+      }
+    }
+  }
+}
+
+// --------------------------------------------------------------------------
+// 24. Flat Editorial Post Rows (Home & /posts/)
+// Replaces legacy diagonal-split .blog-card sliding photo panes.
+// --------------------------------------------------------------------------
+
+.post-list-header {
+  max-width: 920px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.post-list {
+  display: flex;
+  flex-direction: column;
+  max-width: 920px;
+  margin: 0 auto;
+  border-top: 1px solid var(--t-border, #d1dae6);
+}
+
+.post-row {
+  border-bottom: 1px solid var(--t-border, #d1dae6);
+}
+
+.post-row__link {
+  display: grid;
+  grid-template-columns: 220px minmax(0, 1fr);
+  gap: 24px;
+  align-items: center;
+  padding: 22px 6px;
+  text-decoration: none !important;
+  color: inherit;
+  transition: background-color 0.18s ease;
+
+  &:hover,
+  &:focus {
+    text-decoration: none !important;
+
+    .post-row__title {
+      color: var(--t-accent-text, #946a1f);
+    }
+
+    .post-row__more {
+      color: var(--t-accent-text, #946a1f);
+    }
+  }
+}
+
+.post-row__thumb {
+  width: 220px;
+  aspect-ratio: 16 / 10;
+  border-radius: 8px;
+  overflow: hidden;
+  border: 1px solid var(--t-border, #d1dae6);
+  background: var(--t-card-subtle, #f1f5f9);
+  flex-shrink: 0;
+
+  img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+}
+
+.post-row__body {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.post-row__meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 0.74rem;
+  color: var(--t-muted, #64748b);
+  letter-spacing: 0.01em;
+}
+
+.post-row__cat {
+  color: var(--t-accent-text, #946a1f);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.post-row__title {
+  margin: 0;
+  font-size: 1.2rem;
+  line-height: 1.32;
+  font-weight: 600;
+  color: var(--t-heading, #0f172a);
+  transition: color 0.18s ease;
+}
+
+.post-row__sub {
+  margin: 0;
+  font-size: 0.93rem;
+  line-height: 1.55;
+  color: var(--t-text-soft, #334155);
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.post-row__more {
+  margin-top: 2px;
+  font-family: "JetBrains Mono", ui-monospace, monospace;
+  font-size: 0.76rem;
+  font-weight: 600;
+  color: var(--t-link, #2c4a6e);
+  transition: color 0.18s ease;
+}
+
+.post-list-actions {
+  max-width: 920px;
+  margin: 26px auto 0;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.post-list-more {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 8px 18px;
+  border-radius: 6px;
+  border: 1px solid var(--t-border, #d1dae6);
+  background: var(--t-card, #ffffff);
+  color: var(--t-heading, #0f172a) !important;
+  font-family: "JetBrains Mono", ui-monospace, monospace;
+  font-size: 0.78rem;
+  font-weight: 600;
+  text-decoration: none !important;
+  transition: border-color 0.18s ease, color 0.18s ease;
+
+  &:hover,
+  &:focus {
+    border-color: var(--t-accent, #c9973f);
+    color: var(--t-accent-text, #946a1f) !important;
+    text-decoration: none !important;
+  }
+}
+
+.post-pagination {
+  background: transparent !important;
+  padding: 28px 0 8px !important;
+
+  .nav-buttons {
+    max-width: 920px;
+  }
+}
+
+html[data-theme="midnight"] {
+  .post-list,
+  .post-row {
+    border-color: var(--t-border, #263449);
+  }
+
+  .post-row__thumb {
+    border-color: var(--t-border, #263449);
+    background: #162236;
+  }
+
+  .post-row__title {
+    color: #f8fafc;
+  }
+
+  .post-row__sub {
+    color: #cbd5e1;
+  }
+
+  .post-row__meta {
+    color: #94a3b8;
+  }
+
+  .post-row__cat {
+    color: #e5b869;
+  }
+
+  .post-row__more {
+    color: #8ab8e6;
+  }
+
+  .post-list-more {
+    background: var(--t-card, #111b2b);
+    border-color: var(--t-border, #263449);
+    color: #e2e8f0 !important;
+
+    &:hover,
+    &:focus {
+      border-color: #e5b869;
+      color: #e5b869 !important;
+    }
+  }
+
+  .post-row__link:hover,
+  .post-row__link:focus {
+    .post-row__title,
+    .post-row__more {
+      color: #e5b869;
+    }
+  }
+}
+
+@media (max-width: 680px) {
+  .post-row__link {
+    grid-template-columns: 1fr;
+    gap: 14px;
+    padding: 20px 2px;
+  }
+
+  .post-row__thumb {
+    width: 100%;
+  }
+}
+
+// --------------------------------------------------------------------------
+// 25. Unified Flat Contact Page (/contacts/)
+// Replaces oversized icon circles, generic G icon, and single-office list.
+// --------------------------------------------------------------------------
+
+.contact-page-wrap {
+  max-width: 920px;
+}
+
+.contact-section-gap {
+  margin-top: 44px;
+}
+
+.contact-flat-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.contact-flat-card {
+  background: var(--t-card, #ffffff);
+  border: 1px solid var(--t-border, #d1dae6);
+  border-radius: 8px;
+  padding: 22px 24px;
+}
+
+.contact-office--sue {
+  border-left: 3px solid rgba(122, 38, 58, 0.55);
+}
+
+.contact-office--ukh {
+  border-left: 3px solid rgba(43, 92, 138, 0.55);
+}
+
+.contact-flat-card__label {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 14px;
+  font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 0.72rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--t-accent-text, #946a1f);
+
+  i,
+  svg {
+    font-size: 0.82rem;
+  }
+}
+
+.contact-flat-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+
+  li {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    font-size: 0.94rem;
+    color: var(--t-heading, #0f172a);
+  }
+
+  a {
+    color: var(--t-heading, #0f172a);
+    font-weight: 500;
+    text-decoration: none;
+    border-bottom: 1px solid transparent;
+    transition: color 0.18s ease, border-color 0.18s ease;
+
+    &:hover {
+      color: var(--t-accent-text, #946a1f);
+      border-bottom-color: var(--t-accent, #c9973f);
+    }
+  }
+}
+
+.contact-tag {
+  font-family: "JetBrains Mono", ui-monospace, monospace;
+  font-size: 0.68rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--t-muted, #64748b);
+  padding: 2px 7px;
+  border-radius: 4px;
+  border: 1px solid var(--t-border, #d1dae6);
+}
+
+.contact-note {
+  font-size: 0.88rem !important;
+  line-height: 1.55;
+  color: var(--t-text-soft, #334155) !important;
+}
+
+.contact-social-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.contact-social-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 9px 15px;
+  border-radius: 6px;
+  border: 1px solid var(--t-border, #d1dae6);
+  background: var(--t-card, #ffffff);
+  color: var(--t-heading, #0f172a) !important;
+  font-size: 0.88rem;
+  font-weight: 500;
+  text-decoration: none !important;
+  transition: border-color 0.18s ease, color 0.18s ease;
+
+  i,
+  svg {
+    font-size: 0.92rem;
+    color: var(--t-muted, #64748b);
+    transition: color 0.18s ease;
+  }
+
+  &:hover,
+  &:focus {
+    border-color: var(--t-accent, #c9973f);
+    color: var(--t-accent-text, #946a1f) !important;
+
+    i,
+    svg {
+      color: var(--t-accent-text, #946a1f);
+    }
+  }
+}
+
+.contact-office-title {
+  margin: 0 0 8px;
+  font-size: 1.06rem;
+  font-weight: 600;
+  color: var(--t-heading, #0f172a);
+}
+
+.contact-office-addr {
+  margin: 0;
+  font-size: 0.91rem;
+  line-height: 1.65;
+  color: var(--t-text-soft, #334155);
+}
+
+.contact-map-frame {
+  margin-top: 20px;
+  border-radius: 10px;
+  overflow: hidden;
+  border: 1px solid var(--t-border, #d1dae6);
+  background: var(--t-card, #ffffff);
+  height: 320px;
+
+  iframe {
+    width: 100%;
+    height: 100%;
+    border: 0;
+    display: block;
+  }
+}
+
+html[data-theme="midnight"] {
+  .contact-flat-card,
+  .contact-social-link,
+  .contact-map-frame {
+    background: var(--t-card, #111b2b);
+    border-color: var(--t-border, #263449);
+  }
+
+  .contact-office--sue {
+    border-left-color: rgba(212, 122, 142, 0.55);
+  }
+
+  .contact-office--ukh {
+    border-left-color: rgba(127, 178, 229, 0.55);
+  }
+
+  .contact-flat-card__label {
+    color: #e5b869;
+  }
+
+  .contact-flat-list li,
+  .contact-flat-list a,
+  .contact-office-title,
+  .contact-social-link {
+    color: #f8fafc !important;
+  }
+
+  .contact-flat-list a:hover,
+  .contact-social-link:hover {
+    color: #e5b869 !important;
+    border-color: #e5b869;
+
+    i,
+    svg {
+      color: #e5b869;
+    }
+  }
+
+  .contact-office-addr,
+  .contact-note {
+    color: #cbd5e1 !important;
+  }
+
+  .contact-tag {
+    color: #94a3b8;
+    border-color: #263449;
+  }
+
+  .contact-map-frame iframe {
+    filter: grayscale(0.25) invert(0.92) hue-rotate(180deg);
+  }
+}
+
+@media (max-width: 720px) {
+  .contact-flat-grid {
+    grid-template-columns: 1fr;
+  }
+}

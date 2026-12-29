@@ -2,23 +2,29 @@
 layout: default
 ---
 
-{% capture hero_meta %}
-  <div class="meta-item"><i class="fas fa-calendar"></i> {{ page.date | date: '%B %d, %Y' }}</div>
-  {% if page.university %}
-  <div class="meta-item"><i class="fas fa-university"></i> {{ page.university }}</div>
-  {% endif %}
-  {% if page.department %}
-  <div class="meta-item"><i class="fas fa-graduation-cap"></i> {{ page.department }}</div>
-  {% endif %}
-  {% if page.level %}
-  <div class="meta-item"><i class="fas fa-level-up-alt"></i> {{ page.level }}</div>
-  {% endif %}
-  {% if page.year %}
-  <div class="meta-item"><i class="fas fa-calendar-alt"></i> {{ page.year }}</div>
-  {% endif %}
-  <div class="meta-item"><i class="fas fa-clock"></i> {% include read_time.html content=page.content %}</div>
-{% endcapture %}
-{% include entry-hero.html default_image="/img/heroes/lectures.svg" meta_html=hero_meta %}
+{% assign lec_bg = page.background | default: '/img/heroes/lectures.svg' %}
+{% assign lec_is_svg = false %}
+{% if lec_bg contains '.svg' %}{% assign lec_is_svg = true %}{% endif %}
+
+<div class="hero hero--pub {% if page.background and lec_is_svg == false %}has-image{% else %}has-art{% endif %}"
+     style="--hero-image: url('{{ lec_bg }}')">
+  <div class="container">
+    <div class="hero-content">
+      <h1>{{ page.title }}</h1>
+      {% if page.university and page.university != "" %}
+      <p class="hero-byline">{{ page.university }}{% if page.department and page.department != "" %} &middot; {{ page.department }}{% endif %}</p>
+      {% elsif page.subtitle and page.subtitle != "" %}
+      <p class="hero-byline">{{ page.subtitle }}</p>
+      {% endif %}
+      <p class="pub-meta-line">
+        {%- if page.year and page.year != "" %}{{ page.year }}{% elsif page.date %}{{ page.date | date: '%Y' }}{% endif -%}
+        {%- if page.level and page.level != "" %} &middot; {{ page.level }}{% endif -%}
+        {%- if page.myStatus and page.myStatus != "" %} &middot; {{ page.myStatus }}{% endif -%}
+        &middot; {% include read_time.html content=page.content %}
+      </p>
+    </div>
+  </div>
+</div>
 
 <div class="entry-content">
   <div class="container">

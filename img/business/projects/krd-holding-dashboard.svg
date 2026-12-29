@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 500" role="img" aria-label="EXECUTIVE BI">
+  <defs>
+    <linearGradient id="winBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0f172a"/>
+      <stop offset="1" stop-color="#131d31"/>
+    </linearGradient>
+    <linearGradient id="goldFill" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#c9973f"/>
+      <stop offset="1" stop-color="#dfa94e"/>
+    </linearGradient>
+  </defs>
+  <!-- Outer App Window -->
+  <rect width="920" height="500" rx="14" fill="#11192c"/>
+  <rect width="920" height="500" rx="14" fill="url(#winBg)"/>
+  <!-- Top Window Chrome -->
+  <rect width="920" height="44" rx="14" fill="#182338"/>
+  <rect y="30" width="920" height="14" fill="#182338"/>
+  <line x1="0" y1="44" x2="920" y2="44" stroke="#26354d" stroke-width="1"/>
+  <circle cx="24" cy="22" r="5.5" fill="#475569"/>
+  <circle cx="42" cy="22" r="5.5" fill="#475569"/>
+  <circle cx="60" cy="22" r="5.5" fill="#475569"/>
+  <rect x="260" y="10" width="400" height="24" rx="6" fill="#0f172a" stroke="#26354d" stroke-width="1"/>
+  <text x="460" y="26" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#94a3b8">holding-analytics / consolidated-kpis</text>
+  <text x="896" y="26" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#c9973f">EXECUTIVE BI</text>
+  
+        <!-- Top KPI Summary Cards -->
+        <g transform="translate(24 64)">
+          <rect width="204" height="88" rx="9" fill="#162236" stroke="#26354d"/>
+          <text x="18" y="28" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#94a3b8">CONSOLIDATED REVENUE</text>
+          <text x="18" y="58" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="23" font-weight="700" fill="#f8fafc">$14.8M</text>
+          <text x="18" y="76" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#6ee7b7">+11.4% vs prior quarter</text>
+        </g>
+        <g transform="translate(244 64)">
+          <rect width="204" height="88" rx="9" fill="#162236" stroke="#26354d"/>
+          <text x="18" y="28" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#94a3b8">OPERATING MARGIN</text>
+          <text x="18" y="58" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="23" font-weight="700" fill="#e5b869">24.6%</text>
+          <text x="18" y="76" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#94a3b8">Across 6 subsidiaries</text>
+        </g>
+        <g transform="translate(464 64)">
+          <rect width="204" height="88" rx="9" fill="#162236" stroke="#26354d"/>
+          <text x="18" y="28" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#94a3b8">REPORTING COMPLIANCE</text>
+          <text x="18" y="58" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="23" font-weight="700" fill="#f8fafc">100%</text>
+          <text x="18" y="76" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#60a5fa">Unified schema synced</text>
+        </g>
+        <g transform="translate(684 64)">
+          <rect width="212" height="88" rx="9" fill="#162236" stroke="#26354d"/>
+          <text x="18" y="28" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#94a3b8">CASH POSITION</text>
+          <text x="18" y="58" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="23" font-weight="700" fill="#f8fafc">$4.25M</text>
+          <text x="18" y="76" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#6ee7b7"> Monthly close verified</text>
+        </g>
+
+        <!-- Left Main Chart: Subsidiary Performance -->
+        <rect x="24" y="168" width="556" height="308" rx="10" fill="#162236" stroke="#26354d"/>
+        <text x="46" y="198" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14.5" font-weight="600" fill="#f1f5f9">Quarterly Subsidiary Performance</text>
+        <text x="558" y="198" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#94a3b8">Q1 - Q4 Standardized</text>
+        <g stroke="#243249" stroke-width="1">
+          <line x1="46" y1="235" x2="556" y2="235"/>
+          <line x1="46" y1="285" x2="556" y2="285"/>
+          <line x1="46" y1="335" x2="556" y2="335"/>
+          <line x1="46" y1="385" x2="556" y2="385"/>
+          <line x1="46" y1="435" x2="556" y2="435"/>
+        </g>
+        <!-- Grouped bars -->
+        <g>
+          <rect x="74" y="345" width="26" height="90" rx="4" fill="#3b82f6" fill-opacity="0.75"/>
+          <rect x="104" y="315" width="26" height="120" rx="4" fill="#c9973f"/>
+
+          <rect x="174" y="320" width="26" height="115" rx="4" fill="#3b82f6" fill-opacity="0.75"/>
+          <rect x="204" y="285" width="26" height="150" rx="4" fill="#c9973f"/>
+
+          <rect x="274" y="332" width="26" height="103" rx="4" fill="#3b82f6" fill-opacity="0.75"/>
+          <rect x="304" y="272" width="26" height="163" rx="4" fill="#c9973f"/>
+
+          <rect x="374" y="295" width="26" height="140" rx="4" fill="#3b82f6" fill-opacity="0.75"/>
+          <rect x="404" y="252" width="26" height="183" rx="4" fill="#c9973f"/>
+
+          <rect x="474" y="278" width="26" height="157" rx="4" fill="#3b82f6" fill-opacity="0.75"/>
+          <rect x="504" y="238" width="26" height="197" rx="4" fill="#c9973f"/>
+        </g>
+        <g font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#94a3b8" text-anchor="middle">
+          <text x="102" y="456">Unit A</text>
+          <text x="202" y="456">Unit B</text>
+          <text x="302" y="456">Unit C</text>
+          <text x="402" y="456">Unit D</text>
+          <text x="502" y="456">Unit E</text>
+        </g>
+
+        <!-- Right Panel: Subsidiary Allocation Breakdown -->
+        <rect x="596" y="168" width="300" height="308" rx="10" fill="#162236" stroke="#26354d"/>
+        <text x="616" y="198" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14.5" font-weight="600" fill="#f1f5f9">Subsidiary Feed Status</text>
+        <g transform="translate(616 220)" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">
+          <rect width="260" height="44" rx="7" fill="#121b2d" stroke="#243249"/>
+          <circle cx="18" cy="22" r="5" fill="#34d399"/>
+          <text x="34" y="26" fill="#e2e8f0">Logistics Division</text>
+          <text x="244" y="26" text-anchor="end" fill="#e5b869">32%</text>
+
+          <g transform="translate(0 56)">
+            <rect width="260" height="44" rx="7" fill="#121b2d" stroke="#243249"/>
+            <circle cx="18" cy="22" r="5" fill="#34d399"/>
+            <text x="34" y="26" fill="#e2e8f0">Energy &amp; Trading</text>
+            <text x="244" y="26" text-anchor="end" fill="#e5b869">28%</text>
+          </g>
+          <g transform="translate(0 112)">
+            <rect width="260" height="44" rx="7" fill="#121b2d" stroke="#243249"/>
+            <circle cx="18" cy="22" r="5" fill="#34d399"/>
+            <text x="34" y="26" fill="#e2e8f0">Construction Group</text>
+            <text x="244" y="26" text-anchor="end" fill="#60a5fa">22%</text>
+          </g>
+          <g transform="translate(0 168)">
+            <rect width="260" height="44" rx="7" fill="#121b2d" stroke="#243249"/>
+            <circle cx="18" cy="22" r="5" fill="#34d399"/>
+            <text x="34" y="26" fill="#e2e8f0">Retail &amp; Services</text>
+            <text x="244" y="26" text-anchor="end" fill="#94a3b8">18%</text>
+          </g>
+        </g>
+        
+</svg>

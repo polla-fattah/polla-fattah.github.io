@@ -17,52 +17,40 @@ background: '/img/backgrounds/posts-bg.png'
 <!-- Content Section -->
 <div class="content-section content-section--alt">
   <div class="container">
+    <div class="dir-header-row post-list-header">
+      <h2 class="section-title">Articles &amp; Notes</h2>
+      <span class="dir-count">{{ site.posts.size }} posts</span>
+    </div>
 
-    {% for post in paginator.posts %}
-    <article class="blog-card {% cycle '', 'alt' %}">
-      <div class="meta">
-        <div class="photo" style="background-image: url({{ post.background }})"></div>
-      </div>
-      <div class="description">
-        <h1>{{ post.title }}</h1>
-        <h2>
-          {% if post.subtitle %}
-            {{ post.subtitle }}
-          {% endif %}
-        </h2>
-        <p>{{ post.excerpt }}</p>
-        <p class="read-more">
-          <a href="{{ post.url | relative_url }}">Read&nbsp;More</a>
-        </p>
-      </div>
-    </article>
-    {% endfor %}
+    <div class="post-list">
+      {% for post in paginator.posts %}
+        {% include post-card.html post=post %}
+      {% endfor %}
+    </div>
 
     <!-- Pager -->
     {% if paginator.total_pages > 1 %}
-    <div class="entry-navigation">
-      <div class="container">
-        <div class="nav-buttons">
-          {% if paginator.previous_page %}
-          <a class="btn-pill" href="{{ paginator.previous_page_path | relative_url }}">
-            <i class="fas fa-chevron-left"></i> Newer Posts
-          </a>
-          {% else %}
-          <div></div>
-          {% endif %}
+    <div class="entry-navigation post-pagination">
+      <div class="nav-buttons">
+        {% if paginator.previous_page %}
+        <a class="nav-link-item nav-link-item--prev" href="{{ paginator.previous_page_path | relative_url }}">
+          &larr; Newer Posts
+        </a>
+        {% else %}
+        <span></span>
+        {% endif %}
 
-          <a class="btn-pill btn-pill--secondary" href="/posts/">
-            <i class="fas fa-list"></i> All Posts
-          </a>
+        <span class="nav-link-item nav-link-item--all">
+          Page {{ paginator.page }} of {{ paginator.total_pages }}
+        </span>
 
-          {% if paginator.next_page %}
-          <a class="btn-pill" href="{{ paginator.next_page_path | relative_url }}">
-            Older Posts <i class="fas fa-chevron-right"></i>
-          </a>
-          {% else %}
-          <div></div>
-          {% endif %}
-        </div>
+        {% if paginator.next_page %}
+        <a class="nav-link-item nav-link-item--next" href="{{ paginator.next_page_path | relative_url }}">
+          Older Posts &rarr;
+        </a>
+        {% else %}
+        <span></span>
+        {% endif %}
       </div>
     </div>
     {% endif %}
