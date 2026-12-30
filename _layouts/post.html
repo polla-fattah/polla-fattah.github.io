@@ -3,7 +3,9 @@ layout: default
 ---
 
 {% assign post_bg = page.background | default: '/img/heroes/posts.svg' %}
-<div class="hero hero--post {% if page.background %}has-image{% else %}has-art{% endif %}"
+{% assign post_is_svg = false %}
+{% if post_bg contains '.svg' %}{% assign post_is_svg = true %}{% endif %}
+<div class="hero hero--post {% if page.background and post_is_svg == false %}has-image{% else %}has-art{% endif %}"
      style="--hero-image: url('{{ post_bg }}')">
   <div class="container">
     <div class="hero-content">
