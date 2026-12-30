@@ -51,3 +51,5 @@ Rather than keeping the conversation abstract, I prepared three targeted questio
 Bringing electrical, chemical, mechanical, aviation, and software engineers onto one stage made one point unmistakable: AI is not just a software story. Every engineering discipline is wrestling with the same core tension between letting automated tools handle heavy calculation and keeping human engineers accountable for safety, physical fundamentals, and sound judgment.
 
 Following an active Q&A session with the audience, certificates of appreciation were presented to the moderators and panelists of both panels. You can also read the official Kurdish coverage on the [College of Engineering, Salahaddin University-Erbil website](https://engineering.su.edu.krd/news/koerbaendy-charaenwwsy-yaendazyaran-lae-saerdaemy-zhyry-daestkrd-da){:target="_blank" rel="noopener"}.
+
+{% include image.html url="/img/posts/2026-11-30-destiny-of-engineers-in-the-age-of-ai/group-photo.jpg" description="Group photo of the organizers, moderators, and panelists at the College of Engineering, Salahaddin University-Erbil" %}
